@@ -12,6 +12,7 @@ test('winter snow accumulates on dock and mini player, adapts to mobile and pers
   await expect(snow(page)).toHaveAttribute('data-particle-count', '44');
   await expect(snow(page)).toHaveAttribute('data-snow-target', 'dock');
   await expect.poll(async () => Number(await snow(page).getAttribute('data-snow-depth')), { timeout: 20000 }).toBeGreaterThan(0);
+  const initialDepth = Number(await snow(page).getAttribute('data-snow-depth'));
   const pile = page.getByTestId('seasonal-snow-pile');
   await expect(pile).toHaveCSS('pointer-events', 'none');
   const dock = page.locator('.radio-player-dock:not([aria-hidden="true"])');
@@ -21,6 +22,7 @@ test('winter snow accumulates on dock and mini player, adapts to mobile and pers
   expect(strip.height).toBeLessThanOrEqual(12);
   await dock.getByRole('button', { name: 'Mini player' }).click();
   await expect(snow(page)).toHaveAttribute('data-snow-target', 'mini');
+  await expect.poll(async () => Number(await snow(page).getAttribute('data-snow-depth'))).toBeGreaterThanOrEqual(initialDepth);
   const mini = page.locator('.radio-player-mini');
   const miniBox = await mini.boundingBox();
   const miniStrip = await pile.boundingBox();
@@ -30,6 +32,11 @@ test('winter snow accumulates on dock and mini player, adapts to mobile and pers
   await expect(snow(page)).toHaveAttribute('data-snow-target', 'dock');
   await page.setViewportSize({ width: 375, height: 740 });
   await expect(snow(page)).toHaveAttribute('data-particle-count', '18');
+  await expect.poll(async () => Number(await snow(page).getAttribute('data-snow-depth'))).toBeGreaterThanOrEqual(initialDepth);
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('radio:winter-snow:v1') || '{}').pile?.some(v => v > 0) ?? false)).toBe(true);
+  await page.reload();
+  await expect(snow(page)).toHaveAttribute('data-snow-target', 'dock');
+  await expect.poll(async () => Number(await snow(page).getAttribute('data-snow-depth'))).toBeGreaterThanOrEqual(initialDepth - .1);
   await page.goto('/settings');
   await page.getByRole('switch', { name: /Seasonal effects/ }).click();
   await expect(snow(page)).toHaveCount(0);
@@ -51,4 +58,24 @@ test('system reduced motion and summer disable snow', async ({ page }) => {
   await page.clock.setFixedTime(new Date(2027,6,14,12));
   await page.reload();
   await expect(snow(page)).toHaveCount(0);
+});
+
+test('hidden tab pauses snow without erasing the accumulated bank', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026,11,14,12));
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.addInitScript(() => {
+    localStorage.setItem('radio:winter-snow:v1', JSON.stringify({season:'2026', pile:[2,9,4]}));
+  });
+  await page.goto('/');
+  await expect(snow(page)).toHaveAttribute('data-snow-depth', '9.0');
+  await page.evaluate(() => {
+    Object.defineProperty(document, 'hidden', { configurable: true, value: true });
+    document.dispatchEvent(new Event('visibilitychange'));
+  });
+  await expect(snow(page)).toHaveCount(1);
+  await page.evaluate(() => {
+    Object.defineProperty(document, 'hidden', { configurable: true, value: false });
+    document.dispatchEvent(new Event('visibilitychange'));
+  });
+  await expect(snow(page)).toHaveAttribute('data-snow-depth', '9.0');
 });
