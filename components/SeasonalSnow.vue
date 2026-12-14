@@ -6,7 +6,7 @@
 </template>
 
 <script setup lang="ts">
-import { createSnowSimulation, SNOW_BIN_WIDTH, SNOW_MAX_DEPTH } from '~/utils/snow-accumulation.mjs';
+import { createSnowSimulation, SNOW_BIN_WIDTH, SNOW_MAX_DEPTH, SNOW_STORAGE_KEY, snowSeasonKey, parseSnowSnapshot } from '~/utils/snow-accumulation.mjs';
 
 const snowCanvas = ref<HTMLCanvasElement | null>(null);
 const pileCanvas = ref<HTMLCanvasElement | null>(null);
@@ -20,6 +20,29 @@ let width = 0, height = 0, ratio = 1;
 let snowColor = '#e6f3ff', pileColor = '#e6f3ff', pileShade = '#a9c0df';
 const stripHeight = SNOW_MAX_DEPTH + 3;
 const simulation = createSnowSimulation();
+let season: string | null = null;
+let lastSaved = '';
+let lastSaveTime = 0;
+
+function savePile() {
+  if (!season || !simulation.pile.length) return;
+  const raw = JSON.stringify({ season, pile: simulation.pile.map(v => Math.round(v * 100) / 100) });
+  if (raw === lastSaved) return;
+  try { localStorage.setItem(SNOW_STORAGE_KEY, raw); lastSaved = raw; }
+  catch { /* Storage restrictions must never affect the player. */ }
+}
+
+function onVisibilityChange() {
+  if (document.hidden) {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    lastFrame = 0;
+    savePile();
+  } else if (!frame) {
+    dirty = true;
+    frame = requestAnimationFrame(render);
+  }
+}
 
 function sizeCanvas(canvas: HTMLCanvasElement, w: number, h: number) {
   const pixelWidth = Math.max(1, Math.round(w * ratio));
@@ -83,7 +106,7 @@ function measure() {
 
 function render(now: number) {
   frame = requestAnimationFrame(render);
-  if (document.hidden) { lastFrame = 0; return; }
+  if (document.hidden) { cancelAnimationFrame(frame); frame = 0; lastFrame = 0; return; }
   // Cap at ~30 FPS, with bounded simulation deltas after a slow frame.
   if (lastFrame && now - lastFrame < 32) return;
   const dt = lastFrame ? (now - lastFrame) / 1000 : 0;
@@ -126,16 +149,25 @@ function render(now: number) {
     snow.fill();
   }
   if (measured) canvas.dataset.snowDepth = Math.max(0, ...pile).toFixed(1);
+  if (now - lastSaveTime >= 2000) { savePile(); lastSaveTime = now; }
 }
 
 const invalidate = () => { dirty = true; };
 onMounted(() => {
+  season = snowSeasonKey();
+  try { simulation.restorePile(parseSnowSnapshot(localStorage.getItem(SNOW_STORAGE_KEY), season)); }
+  catch { /* Private browsing can block storage. */ }
+  document.addEventListener('visibilitychange', onVisibilityChange);
+  window.addEventListener('pagehide', savePile);
   observer = new ResizeObserver(invalidate);
   observer.observe(document.documentElement);
   window.addEventListener('resize', invalidate);
-  frame = requestAnimationFrame(render);
+  if (!document.hidden) frame = requestAnimationFrame(render);
 });
 onBeforeUnmount(() => {
+  savePile();
+  document.removeEventListener('visibilitychange', onVisibilityChange);
+  window.removeEventListener('pagehide', savePile);
   cancelAnimationFrame(frame);
   observer?.disconnect();
   window.removeEventListener('resize', invalidate);
