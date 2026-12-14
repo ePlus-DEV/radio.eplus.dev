@@ -745,6 +745,8 @@
     "theme": "Giao diện",
     "motion": "Giảm hiệu ứng chuyển động",
     "motion_hint": "Hạn chế hoạt ảnh và chuyển cảnh không cần thiết.",
+    "seasonal_effects": "Hiệu ứng theo mùa",
+    "seasonal_effects_hint": "Tự động hiển thị trang trí nhẹ nhàng theo mùa.",
     "privacy": "Quyền riêng tư & dữ liệu",
     "privacy_hint": "Cài đặt và lịch sử nghe được lưu trên trình duyệt này.",
     "tracking_hint": "Chỉ ghi nhận thời gian nghe trên thiết bị này.",

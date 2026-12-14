@@ -1,12 +1,8 @@
 #!/usr/bin/env node
-// Reviewable, time-boxed exception for one upstream picomatch advisory.
-// This still rejects every other high/critical advisory, malformed audit
-// responses, registry failures, and security findings after the expiry.
+// Strict production security gate; never bypass high/critical findings.
 import { spawnSync } from 'node:child_process';
 import { appendFile } from 'node:fs/promises';
-import {
-  evaluateProductionAudit, PICOMATCH_ADVISORY, EXCEPTION_EXPIRES_AT,
-} from '../utils/npm-audit-gate.mjs';
+import { evaluateProductionAudit } from '../utils/npm-audit-gate.mjs';
 
 const run = spawnSync('npm', ['audit', '--omit=dev', '--audit-level=high', '--json'], {
   encoding: 'utf8', timeout: 120_000, maxBuffer: 32 * 1024 * 1024,
@@ -26,11 +22,7 @@ const summary = [
   '',
   `- npm audit: ${high} high and ${critical} critical package-level findings`,
   `- Gate: ${result.ok ? 'PASS' : 'FAIL'}`,
-  `- Known upstream advisory: ${PICOMATCH_ADVISORY}`,
-  `- Temporary exception expires: ${EXCEPTION_EXPIRES_AT}`,
-  ...(result.exceptionUsed
-    ? [`- Exception applies to ${result.affectedPackages} transitive findings from this single advisory; the dependency remains vulnerable and must be upgraded after upstream releases a fix.`]
-    : []),
+  ...result.advisories.map(advisory => `- Blocking advisory: ${advisory}`),
   ...(result.reason ? [`- Reason: ${result.reason}`] : []),
   '',
 ].join('\n');

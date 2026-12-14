@@ -54,6 +54,10 @@
               </select>
             </label>
           </div>
+          <button type="button" role="switch" :aria-checked="preferences.seasonalEffects" class="settings-row" @click="preferences.setPreference('seasonalEffects', !preferences.seasonalEffects)">
+            <span class="min-w-0"><span class="settings-label">{{ t('listener_settings.seasonal_effects') }}</span><span class="settings-hint">{{ t('listener_settings.seasonal_effects_hint') }}</span></span>
+            <span :class="toggleClass(preferences.seasonalEffects)" class="settings-switch" aria-hidden="true"><span class="settings-switch-thumb" /></span>
+          </button>
           <button type="button" role="switch" :aria-checked="preferences.reduceMotion" class="settings-row" @click="preferences.setPreference('reduceMotion', !preferences.reduceMotion)">
             <span class="min-w-0"><span class="settings-label">{{ t('listener_settings.motion') }}</span><span class="settings-hint">{{ t('listener_settings.motion_hint') }}</span></span>
             <span :class="toggleClass(preferences.reduceMotion)" class="settings-switch" aria-hidden="true"><span class="settings-switch-thumb" /></span>
