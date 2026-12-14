@@ -745,6 +745,8 @@
     "theme": "テーマ",
     "motion": "アニメーションを減らす",
     "motion_hint": "装飾的な動きや切り替え効果を抑えます。",
+    "seasonal_effects": "季節のエフェクト",
+    "seasonal_effects_hint": "季節に合わせた控えめな装飾を自動表示します。",
     "privacy": "プライバシーとローカルデータ",
     "privacy_hint": "設定や再生履歴はこのブラウザーに保存されます。",
     "tracking_hint": "この端末での再生時間のみ記録します。",

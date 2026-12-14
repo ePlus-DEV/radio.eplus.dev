@@ -745,6 +745,8 @@
     "theme": "主題",
     "motion": "減少動畫",
     "motion_hint": "減少裝飾動畫與過渡效果。",
+    "seasonal_effects": "季節效果",
+    "seasonal_effects_hint": "自動顯示柔和的季節性裝飾。",
     "privacy": "隱私與本機資料",
     "privacy_hint": "設定與收聽紀錄保存在目前瀏覽器。",
     "tracking_hint": "僅在本裝置記錄收聽時間。",

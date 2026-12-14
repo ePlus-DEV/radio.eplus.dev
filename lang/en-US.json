@@ -745,6 +745,8 @@
     "theme": "Theme",
     "motion": "Reduce animations",
     "motion_hint": "Limit decorative motion and transitions.",
+    "seasonal_effects": "Seasonal effects",
+    "seasonal_effects_hint": "Show gentle seasonal decorations automatically.",
     "privacy": "Privacy & local data",
     "privacy_hint": "These preferences and your listening history stay in this browser.",
     "tracking_hint": "Record listening time only on this device.",
