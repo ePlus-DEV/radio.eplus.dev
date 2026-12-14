@@ -1,15 +1,35 @@
 import { test, expect } from '@playwright/test';
 
 const snow = page => page.getByTestId('seasonal-snow');
-test('winter snow is decorative, adapts to mobile and persists opt-out', async ({ page }) => {
+test('winter snow accumulates on dock and mini player, adapts to mobile and persists opt-out', async ({ page }) => {
+  test.setTimeout(60000);
   await page.clock.setFixedTime(new Date(2026,11,14,12));
   await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto('/');
   await expect(snow(page)).toBeVisible();
   await expect(snow(page)).toHaveCSS('pointer-events', 'none');
-  await expect(snow(page).locator('span:visible')).toHaveCount(44);
+  await expect(snow(page)).toHaveAttribute('data-particle-count', '44');
+  await expect(snow(page)).toHaveAttribute('data-snow-target', 'dock');
+  await expect.poll(async () => Number(await snow(page).getAttribute('data-snow-depth')), { timeout: 20000 }).toBeGreaterThan(0);
+  const pile = page.getByTestId('seasonal-snow-pile');
+  await expect(pile).toHaveCSS('pointer-events', 'none');
+  const dock = page.locator('.radio-player-dock:not([aria-hidden="true"])');
+  const before = await dock.boundingBox();
+  const strip = await pile.boundingBox();
+  expect(Math.abs(strip.y + strip.height - before.y)).toBeLessThan(2);
+  expect(strip.height).toBeLessThanOrEqual(12);
+  await dock.getByRole('button', { name: 'Mini player' }).click();
+  await expect(snow(page)).toHaveAttribute('data-snow-target', 'mini');
+  const mini = page.locator('.radio-player-mini');
+  const miniBox = await mini.boundingBox();
+  const miniStrip = await pile.boundingBox();
+  expect(Math.abs(miniStrip.y + miniStrip.height - miniBox.y)).toBeLessThan(2);
+  expect(miniStrip.width).toBeLessThan(miniBox.width);
+  await mini.getByRole('button', { name: 'Return to dock' }).click();
+  await expect(snow(page)).toHaveAttribute('data-snow-target', 'dock');
   await page.setViewportSize({ width: 375, height: 740 });
-  await expect(snow(page).locator('span:visible')).toHaveCount(18);
+  await expect(snow(page)).toHaveAttribute('data-particle-count', '18');
   await page.goto('/settings');
   await page.getByRole('switch', { name: /Seasonal effects/ }).click();
   await expect(snow(page)).toHaveCount(0);
