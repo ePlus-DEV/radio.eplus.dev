@@ -1,0 +1,84 @@
+/** Pure viewport-space snow simulation; no DOM or playback dependencies. */
+export const SNOW_MAX_DEPTH = 9;
+export const SNOW_BIN_WIDTH = 6;
+const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+export const snowParticleCount = width => width < 768 ? 18 : 44;
+export const SNOW_STORAGE_KEY = 'radio:winter-snow:v1';
+const MAX_SAVED_BINS = 2048;
+
+// December belongs to the same winter as the following January and February.
+export function snowSeasonKey(date = new Date()) {
+  const month = date.getMonth();
+  return month === 11 ? String(date.getFullYear()) : month < 2 ? String(date.getFullYear() - 1) : null;
+}
+
+export function parseSnowSnapshot(raw, season) {
+  if (!season) return [];
+  try {
+    const value = typeof raw === 'string' ? JSON.parse(raw) : raw;
+    if (value?.season !== season || !Array.isArray(value.pile) || value.pile.length > MAX_SAVED_BINS) return [];
+    if (!value.pile.every(v => typeof v === 'number' && Number.isFinite(v))) return [];
+    return value.pile.map(v => clamp(v, 0, SNOW_MAX_DEPTH));
+  } catch { return []; }
+}
+
+// Remap the bank along the new edge; retain peaks when shrinking the surface.
+function resizePile(pile, bins) {
+  if (!pile.length) return Array(bins).fill(0);
+  if (pile.length === bins) return pile;
+  return Array.from({ length: bins }, (_, i) => {
+    const start = Math.floor(i * pile.length / bins);
+    const end = Math.min(pile.length, Math.ceil((i + 1) * pile.length / bins));
+    return Math.max(...pile.slice(start, end));
+  });
+}
+
+export function createSnowSimulation(random = Math.random) {
+  let width = 0, height = 0, surface = null, pile = [], particles = [];
+  const spawn = (initial = false) => ({
+    x: random() * width, y: initial ? random() * height : -8,
+    radius: 1 + random() * 1.6, speed: 42 + random() * 50,
+    phase: random() * Math.PI * 2, alpha: .30 + random() * .48,
+  });
+  function resize(nextWidth, nextHeight) {
+    if (width === nextWidth && height === nextHeight) return;
+    width = nextWidth; height = nextHeight;
+    particles = Array.from({ length: snowParticleCount(width) }, () => spawn(true));
+  }
+  function setSurface(next) {
+    // A hidden dock or fullscreen player is not a reason to erase its snow.
+    if (next) {
+      const bins = Math.min(MAX_SAVED_BINS, Math.max(1, Math.ceil((next.right - next.left) / SNOW_BIN_WIDTH)));
+      pile = resizePile(pile, bins);
+    }
+    surface = next;
+  }
+  function restorePile(values) {
+    pile = values.slice(0, MAX_SAVED_BINS).map(v => clamp(v, 0, SNOW_MAX_DEPTH));
+    if (surface) setSurface(surface);
+  }
+  function step(seconds) {
+    const dt = clamp(seconds, 0, .1);
+    for (const flake of particles) {
+      const previousY = flake.y;
+      flake.phase += dt * 1.3;
+      flake.x += Math.sin(flake.phase) * 12 * dt;
+      flake.y += flake.speed * dt;
+      if (flake.x < -4) flake.x = width + 4;
+      if (flake.x > width + 4) flake.x = -4;
+      if (surface && flake.x >= surface.left && flake.x < surface.right) {
+        const bin = clamp(Math.floor((flake.x - surface.left) / SNOW_BIN_WIDTH), 0, pile.length - 1);
+        const edge = surface.top - pile[bin];
+        if (previousY + flake.radius <= edge && flake.y + flake.radius >= edge) {
+          for (let offset = -3; offset <= 3; offset++) {
+            const i = bin + offset;
+            if (i >= 0 && i < pile.length) pile[i] = Math.min(SNOW_MAX_DEPTH, pile[i] + (2.6 - Math.abs(offset) * .65));
+          }
+          Object.assign(flake, spawn());
+        }
+      }
+      if (flake.y > height + 8) Object.assign(flake, spawn());
+    }
+  }
+  return { resize, setSurface, restorePile, step, get particles() { return particles; }, get pile() { return pile; }, get surface() { return surface; } };
+}

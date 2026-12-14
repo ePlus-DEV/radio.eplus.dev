@@ -2,7 +2,7 @@
   <UApp :locale="uiLocale" :toaster="null">
   <NuxtLoadingIndicator color="#f43f5e" :height="3" :throttle="150" />
   <div :class="{ 'radio-winter': seasonalWinter, 'radio-shell-queue': clientReady && playback.station && playback.queueOpen, 'radio-shell-player-mini': clientReady && playback.playerMini, 'radio-stats-shell': clientReady && route.path === '/library' && route.hash === '#stats' }" class="radio-shell min-h-screen w-full overflow-x-clip bg-[var(--radio-page-bg)] text-[var(--radio-text)] transition-colors">
-    <ClientOnly><SeasonalSnow v-if="seasonalWinter && seasonalVisible" /></ClientOnly>
+    <ClientOnly><SeasonalSnow v-if="seasonalWinter" /></ClientOnly>
     <AppHeader />
     <div class="radio-app-content mx-auto w-full max-w-[1920px] xl:grid xl:grid-cols-[224px_minmax(0,1fr)] xl:gap-6 xl:px-6">
       <AppSidebar />
@@ -63,7 +63,7 @@ import { usePlaybackStore } from '~/stores/playback';
 import { useOnlinePresence } from '~/composables/useOnlinePresence';
 import { buildPlaybackTitleTemplate } from '~/utils/playback-tab-title.mjs';
 const playback = usePlaybackStore();
-const { winter: seasonalWinter, visible: seasonalVisible } = useSeasonalEffects();
+const { winter: seasonalWinter } = useSeasonalEffects();
 // Global online presence survives route changes and is independent of audio playback.
 useOnlinePresence();
 const router = useRouter();
