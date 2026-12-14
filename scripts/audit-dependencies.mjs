@@ -1,7 +1,5 @@
 #!/usr/bin/env node
-// A full, non-silenced audit report. The separate CI production audit gate
-// fails on unapproved high/critical advisories; one known upstream picomatch
-// advisory is temporarily exempted and clearly reported until 2026-12-01.
+// A full, non-silenced audit report; the separate production gate rejects high/critical findings.
 import { spawnSync } from 'node:child_process';
 import { mkdir, writeFile, appendFile } from 'node:fs/promises';
 import { summarizeNpmAudit } from '../utils/npm-audit-report.mjs';

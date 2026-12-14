@@ -6,6 +6,7 @@ export const DEFAULT_LISTENER_PREFERENCES = Object.freeze({
   restoreStation: true,
   rememberVolume: true,
   reduceMotion: false,
+  seasonalEffects: true,
 });
 export const parseListenerPreferences = (raw) => {
   let data;

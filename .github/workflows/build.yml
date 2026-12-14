@@ -160,9 +160,7 @@ jobs:
           retention-days: 14
           if-no-files-found: error
 
-      # Keep high/critical findings blocking except a single explicitly
-      # identified, time-limited upstream picomatch advisory without a patch.
-      # The gate fails closed for unrelated advisories and audit errors.
+      # Keep all high/critical findings blocking; fail closed on audit errors.
       - name: "Audit production npm dependencies (high/critical)"
         if: steps.current.outputs.run == 'true'
         run: node scripts/check-production-audit.mjs

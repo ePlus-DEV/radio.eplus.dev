@@ -546,3 +546,16 @@ html.dark .radio-stats-shell .radio-player-dock {
   .country-marquee-viewport { @apply block min-w-0 w-full overflow-hidden whitespace-nowrap; }
   .country-marquee-content { @apply inline-block whitespace-nowrap; }
 }
+
+/* Seasonal decoration is client-gated; keep shared theme and player untouched. */
+:root, html.light, html[data-theme="light"] {
+  --radio-snow-color: #647fa3;
+  --radio-winter-glow: rgb(125 170 220 / .17);
+}
+html.dark, html[data-theme="dark"] {
+  --radio-snow-color: #e6f3ff;
+  --radio-winter-glow: rgb(100 160 220 / .14);
+}
+.radio-winter .radio-hero {
+  background: radial-gradient(ellipse at 90% 0%, var(--radio-winter-glow), transparent 70%);
+}

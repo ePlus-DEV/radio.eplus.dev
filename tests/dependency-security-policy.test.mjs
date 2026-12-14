@@ -43,9 +43,9 @@ test('PR CI audits the entire installed production tree for high or critical adv
   assert.ok(script.includes("'--omit=dev', '--audit-level=high', '--json'"),
     'audit the complete production dependency tree');
   assert.ok(script.includes('evaluateProductionAudit'),
-    'only approved security findings may be exempted');
-  assert.ok(gate.includes('2026-12-01T00:00:00.000Z'),
-    'temporary exception must have an explicit expiry');
+    'strict gate must evaluate all security findings');
+  assert.doesNotMatch(gate, /EXCEPTION_EXPIRES_AT|exceptionUsed/,
+    'withdrawn advisory must not leave a persistent bypass');
   assert.doesNotMatch(ci, /npm audit[^\n]*(?:\|\|\s*true|continue-on-error)/,
     'do not ignore high-severity security audit failures');
   assert.match(ci, /steps\.current\.outputs\.run == 'true'/,

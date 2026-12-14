@@ -14,12 +14,12 @@ test('patched Vue I18n tree does not include unsupported/vulnerable v10 copies',
   assert.equal(manifest.overrides['@intlify/vue-i18n-extensions'], '9.0.0');
   assert.equal(lock.packages['node_modules/@intlify/vue-i18n-extensions']?.version, '9.0.0');
   for (const pkg of required) {
-    assert.equal(manifest.overrides[pkg], '11.4.14');
+    assert.equal(manifest.overrides[pkg], '11.4.27');
     const installed = Object.entries(lock.packages)
       .filter(([path]) => path.endsWith('/node_modules/' + pkg) || path === 'node_modules/' + pkg);
     assert.ok(installed.length, 'Package missing: ' + pkg);
     for (const [path, entry] of installed) {
-      assert.equal(entry.version, '11.4.14', 'Unpatched package: ' + path);
+      assert.equal(entry.version, '11.4.27', 'Unpatched package: ' + path);
     }
   }
 });
@@ -56,5 +56,20 @@ test('redirect client must be patched to prevent cross-origin credential forward
   assert.ok(resolved.length);
   for (const [path, entry] of resolved) {
     assert.equal(entry.version, '1.16.2', 'Unpatched package: ' + path);
+  }
+});
+
+test('December security updates pin every resolved affected package', async () => {
+  const manifest = JSON.parse(await read('package.json'));
+  const lock = JSON.parse(await read('package-lock.json'));
+  for (const [name, version] of Object.entries({ 'cross-spawn': '7.1.2', tar: '8.1.8', ws: '8.23.2' })) {
+    assert.equal(manifest.overrides[name], version);
+    const entries = Object.entries(lock.packages).filter(([path]) =>
+      path === 'node_modules/' + name || path.endsWith('/node_modules/' + name));
+    assert.ok(entries.length, name);
+    for (const [path, entry] of entries) {
+      assert.equal(entry.version, version, path);
+      assert.match(entry.integrity, /^sha512-/);
+    }
   }
 });
