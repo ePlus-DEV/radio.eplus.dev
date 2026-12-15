@@ -1,10 +1,26 @@
 /** Pure viewport-space snow simulation; no DOM or playback dependencies. */
+import { DEFAULT_SNOW_WEATHER, normalizeSnowWeather, snowMeltMultiplier } from './snow-weather.mjs';
 export const SNOW_MAX_DEPTH = 9;
 export const SNOW_BIN_WIDTH = 6;
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
 export const snowParticleCount = width => width < 768 ? 18 : 44;
 export const SNOW_STORAGE_KEY = 'radio:winter-snow:v1';
 const MAX_SAVED_BINS = 2048;
+
+// A stable, multi-scale drift profile: even a fully saturated bank has
+// rounded crests and valleys. Coordinates are normalized across the player.
+export function snowDepthLimit(index, bins) {
+  const x = (index + .5) / Math.max(1, bins);
+  return clamp(6.15 + 1.85 * Math.sin(x * Math.PI * 2 * 5 + .65)
+    + .85 * Math.sin(x * Math.PI * 2 * 11 + 1.7)
+    + .35 * Math.sin(x * Math.PI * 2 * 19 + .2), 3.2, SNOW_MAX_DEPTH);
+}
+
+// Exposed patches melt at different rates (roughly 2–5 px/min of active time).
+function meltRate(index, bins) {
+  const x = (index + .5) / Math.max(1, bins);
+  return .035 + .045 * (.5 + .5 * Math.sin(x * Math.PI * 2 * 7 + 2.1));
+}
 
 // December belongs to the same winter as the following January and February.
 export function snowSeasonKey(date = new Date()) {
@@ -22,19 +38,44 @@ export function parseSnowSnapshot(raw, season) {
   } catch { return []; }
 }
 
-// Remap the bank along the new edge; retain peaks when shrinking the surface.
+// Resample the bank on resize. Average overlapping bins when shrinking,
+// interpolate when expanding, so repeated resizing cannot inflate the snow.
 function resizePile(pile, bins) {
   if (!pile.length) return Array(bins).fill(0);
   if (pile.length === bins) return pile;
   return Array.from({ length: bins }, (_, i) => {
-    const start = Math.floor(i * pile.length / bins);
-    const end = Math.min(pile.length, Math.ceil((i + 1) * pile.length / bins));
-    return Math.max(...pile.slice(start, end));
+    if (bins >= pile.length) {
+      const x = clamp((i + .5) * pile.length / bins - .5, 0, pile.length - 1);
+      const left = Math.floor(x);
+      return pile[left] + (pile[Math.min(left + 1, pile.length - 1)] - pile[left]) * (x - left);
+    }
+    const start = i * pile.length / bins;
+    const end = (i + 1) * pile.length / bins;
+    let sum = 0;
+    for (let j = Math.floor(start); j < Math.ceil(end) && j < pile.length; j++) {
+      sum += pile[j] * Math.max(0, Math.min(end, j + 1) - Math.max(start, j));
+    }
+    return sum / (end - start);
   });
 }
 
 export function createSnowSimulation(random = Math.random) {
   let width = 0, height = 0, surface = null, pile = [], particles = [];
+  let limits = [], meltRates = [];
+  let weather = { ...DEFAULT_SNOW_WEATHER };
+  let windSlope = 0, meltMultiplier = 1;
+  function setWeather(patch) {
+    weather = normalizeSnowWeather({ ...weather, ...patch });
+    windSlope = Math.tan(weather.snowWind * Math.PI / 180);
+    meltMultiplier = snowMeltMultiplier(weather.snowTemperature);
+  }
+  function fitPile(bins) {
+    if (limits.length !== bins) {
+      limits = Array.from({ length: bins }, (_, i) => snowDepthLimit(i, bins));
+      meltRates = Array.from({ length: bins }, (_, i) => meltRate(i, bins));
+    }
+    pile = resizePile(pile, bins).map((v, i) => Math.min(v, limits[i]));
+  }
   const spawn = (initial = false) => ({
     x: random() * width, y: initial ? random() * height : -8,
     radius: 1 + random() * 1.6, speed: 42 + random() * 50,
@@ -49,30 +90,35 @@ export function createSnowSimulation(random = Math.random) {
     // A hidden dock or fullscreen player is not a reason to erase its snow.
     if (next) {
       const bins = Math.min(MAX_SAVED_BINS, Math.max(1, Math.ceil((next.right - next.left) / SNOW_BIN_WIDTH)));
-      pile = resizePile(pile, bins);
+      if (pile.length !== bins || limits.length !== bins) fitPile(bins);
     }
     surface = next;
   }
   function restorePile(values) {
     pile = values.slice(0, MAX_SAVED_BINS).map(v => clamp(v, 0, SNOW_MAX_DEPTH));
-    if (surface) setSurface(surface);
+    if (surface) fitPile(Math.min(MAX_SAVED_BINS, Math.max(1, Math.ceil((surface.right - surface.left) / SNOW_BIN_WIDTH))));
   }
   function step(seconds) {
     const dt = clamp(seconds, 0, .1);
+    // Only active visible-player time melts snow; hidden tabs are paused by the component.
+    if (surface) for (let i = 0; i < pile.length; i++) {
+      pile[i] = Math.max(0, pile[i] - meltRates[i] * meltMultiplier * dt);
+    }
     for (const flake of particles) {
       const previousY = flake.y;
       flake.phase += dt * 1.3;
-      flake.x += Math.sin(flake.phase) * 12 * dt;
-      flake.y += flake.speed * dt;
+      const fallVelocity = flake.speed * weather.snowSpeed;
+      flake.x += (Math.sin(flake.phase) * 12 + fallVelocity * windSlope) * dt;
+      flake.y += fallVelocity * dt;
       if (flake.x < -4) flake.x = width + 4;
       if (flake.x > width + 4) flake.x = -4;
       if (surface && flake.x >= surface.left && flake.x < surface.right) {
         const bin = clamp(Math.floor((flake.x - surface.left) / SNOW_BIN_WIDTH), 0, pile.length - 1);
         const edge = surface.top - pile[bin];
-        if (previousY + flake.radius <= edge && flake.y + flake.radius >= edge) {
+        if (previousY + flake.radius <= surface.top && flake.y + flake.radius >= edge) {
           for (let offset = -3; offset <= 3; offset++) {
             const i = bin + offset;
-            if (i >= 0 && i < pile.length) pile[i] = Math.min(SNOW_MAX_DEPTH, pile[i] + (2.6 - Math.abs(offset) * .65));
+            if (i >= 0 && i < pile.length) pile[i] = Math.min(limits[i], pile[i] + (2.6 - Math.abs(offset) * .65));
           }
           Object.assign(flake, spawn());
         }
@@ -80,5 +126,5 @@ export function createSnowSimulation(random = Math.random) {
       if (flake.y > height + 8) Object.assign(flake, spawn());
     }
   }
-  return { resize, setSurface, restorePile, step, get particles() { return particles; }, get pile() { return pile; }, get surface() { return surface; } };
+  return { resize, setSurface, restorePile, setWeather, step, get weather() { return { ...weather }; }, get particles() { return particles; }, get pile() { return pile; }, get surface() { return surface; } };
 }

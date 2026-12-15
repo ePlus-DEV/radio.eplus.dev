@@ -6,6 +6,7 @@
 </template>
 
 <script setup lang="ts">
+import { useListenerPreferencesStore } from '~/stores/listenerPreferences';
 import { createSnowSimulation, SNOW_BIN_WIDTH, SNOW_MAX_DEPTH, SNOW_STORAGE_KEY, snowSeasonKey, parseSnowSnapshot } from '~/utils/snow-accumulation.mjs';
 
 const snowCanvas = ref<HTMLCanvasElement | null>(null);
@@ -20,6 +21,12 @@ let width = 0, height = 0, ratio = 1;
 let snowColor = '#e6f3ff', pileColor = '#e6f3ff', pileShade = '#a9c0df';
 const stripHeight = SNOW_MAX_DEPTH + 3;
 const simulation = createSnowSimulation();
+const preferences = useListenerPreferencesStore();
+watch(() => [preferences.snowWind, preferences.snowSpeed, preferences.snowTemperature] as const,
+  ([snowWind, snowSpeed, snowTemperature]) => {
+    simulation.setWeather({ snowWind, snowSpeed, snowTemperature });
+    dirty = true;
+  }, { immediate: true });
 let season: string | null = null;
 let lastSaved = '';
 let lastSaveTime = 0;
@@ -102,6 +109,10 @@ function measure() {
     }
   }
   canvas.dataset.particleCount = String(simulation.particles.length);
+  const weather = simulation.weather;
+  canvas.dataset.snowWind = String(weather.snowWind);
+  canvas.dataset.snowSpeed = String(weather.snowSpeed);
+  canvas.dataset.snowTemperature = String(weather.snowTemperature);
 }
 
 function render(now: number) {
@@ -140,15 +151,29 @@ function render(now: number) {
     snow.fillStyle = gradient;
     snow.beginPath();
     snow.moveTo(0, stripHeight);
-    for (let i = 0; i < pile.length; i++) {
-      const x = Math.min(w, (i + .5) * SNOW_BIN_WIDTH);
-      snow.lineTo(x, stripHeight - pile[i]);
+    // Smooth adjacent bins into rounded snow drifts rather than a polygonal edge.
+    const points = pile.map((depth, i) => ({
+      x: Math.min(w, (i + .5) * SNOW_BIN_WIDTH),
+      y: stripHeight - depth,
+    }));
+    if (points.length) {
+      snow.lineTo(0, points[0].y);
+      snow.lineTo(points[0].x, points[0].y);
+      for (let i = 0; i < points.length - 1; i++) {
+        const a = points[i], b = points[i + 1];
+        snow.quadraticCurveTo(a.x, a.y, (a.x + b.x) / 2, (a.y + b.y) / 2);
+      }
+      const last = points[points.length - 1];
+      snow.quadraticCurveTo(last.x, last.y, w, last.y);
     }
     snow.lineTo(w, stripHeight);
     snow.closePath();
     snow.fill();
   }
-  if (measured) canvas.dataset.snowDepth = Math.max(0, ...pile).toFixed(1);
+  if (measured) {
+    canvas.dataset.snowDepth = Math.max(0, ...pile).toFixed(1);
+    canvas.dataset.snowRelief = (pile.length ? Math.max(...pile) - Math.min(...pile) : 0).toFixed(1);
+  }
   if (now - lastSaveTime >= 2000) { savePile(); lastSaveTime = now; }
 }
 
