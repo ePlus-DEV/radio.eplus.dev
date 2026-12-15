@@ -6,6 +6,10 @@ const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
 export const snowParticleCount = width => width < 768 ? 18 : 44;
 export const SNOW_STORAGE_KEY = 'radio:winter-snow:v1';
 const MAX_SAVED_BINS = 2048;
+export const SNOW_PLOW_THRESHOLD = 3.8;
+export const SNOW_PLOW_INITIAL_DELAY = 20;
+export const SNOW_PLOW_COOLDOWN = 90;
+export const SNOW_PLOW_LENGTH = 76; // Projected 3D model must fully exit the strip.
 
 // A stable, multi-scale drift profile: even a fully saturated bank has
 // rounded crests and valleys. Coordinates are normalized across the player.
@@ -64,6 +68,41 @@ export function createSnowSimulation(random = Math.random) {
   let limits = [], meltRates = [];
   let weather = { ...DEFAULT_SNOW_WEATHER };
   let windSlope = 0, meltMultiplier = 1;
+  let plowEnabled = true, plow = null, plowCooldown = SNOW_PLOW_INITIAL_DELAY, nextDirection = 1;
+  function setPlowEnabled(enabled) {
+    plowEnabled = Boolean(enabled);
+    if (!plowEnabled) {
+      plow = null;
+      plowCooldown = SNOW_PLOW_INITIAL_DELAY;
+    }
+  }
+  function stepPlow(dt) {
+    if (!plowEnabled || !surface || !pile.length || dt <= 0) return;
+    const span = surface.right - surface.left;
+    if (span < 60) return;
+    if (!plow) {
+      plowCooldown = Math.max(0, plowCooldown - dt);
+      if (plowCooldown > 1e-8) return;
+      const average = pile.reduce((sum, depth) => sum + depth, 0) / pile.length;
+      if (average < SNOW_PLOW_THRESHOLD) return;
+      plow = { distance: 0, direction: nextDirection, span, kind: surface.kind, cleared: 0 };
+      nextDirection *= -1;
+    }
+    // Clear only the new bins swept by the front blade, never the whole bank.
+    // The truck travels off the far edge before it disappears.
+    const velocity = clamp(span / 10, 65, 135);
+    plow.distance = Math.min(span + SNOW_PLOW_LENGTH, plow.distance + velocity * dt);
+    const swept = Math.min(pile.length, Math.floor(plow.distance / span * pile.length));
+    for (let n = plow.cleared; n < swept; n++) {
+      const i = plow.direction === 1 ? n : pile.length - 1 - n;
+      pile[i] = Math.min(pile[i], .25 + .35 * (.5 + .5 * Math.sin(i * .73)));
+    }
+    plow.cleared = swept;
+    if (plow.distance >= span + SNOW_PLOW_LENGTH) {
+      plow = null;
+      plowCooldown = SNOW_PLOW_COOLDOWN;
+    }
+  }
   function setWeather(patch) {
     weather = normalizeSnowWeather({ ...weather, ...patch });
     windSlope = Math.tan(weather.snowWind * Math.PI / 180);
@@ -91,6 +130,12 @@ export function createSnowSimulation(random = Math.random) {
     if (next) {
       const bins = Math.min(MAX_SAVED_BINS, Math.max(1, Math.ceil((next.right - next.left) / SNOW_BIN_WIDTH)));
       if (pile.length !== bins || limits.length !== bins) fitPile(bins);
+    }
+    // Preserve a paused vehicle if the same player returns, but cancel a
+    // pass on a different geometry; the cleared snow is never restored.
+    if (next && plow && (plow.kind !== next.kind || Math.abs(plow.span - (next.right - next.left)) > .5)) {
+      plow = null;
+      plowCooldown = SNOW_PLOW_INITIAL_DELAY;
     }
     surface = next;
   }
@@ -125,6 +170,8 @@ export function createSnowSimulation(random = Math.random) {
       }
       if (flake.y > height + 8) Object.assign(flake, spawn());
     }
+    stepPlow(dt);
   }
-  return { resize, setSurface, restorePile, setWeather, step, get weather() { return { ...weather }; }, get particles() { return particles; }, get pile() { return pile; }, get surface() { return surface; } };
+  return { resize, setSurface, restorePile, setWeather, setPlowEnabled, step,
+    get plow() { return plow && surface ? { x: plow.direction === 1 ? plow.distance : plow.span - plow.distance, direction: plow.direction, distance: plow.distance } : null; }, get weather() { return { ...weather }; }, get particles() { return particles; }, get pile() { return pile; }, get surface() { return surface; } };
 }

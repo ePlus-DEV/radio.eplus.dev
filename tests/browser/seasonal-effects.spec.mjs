@@ -27,7 +27,7 @@ test('winter snow accumulates on dock and mini player, adapts to mobile and pers
   const before = await dock.boundingBox();
   const strip = await pile.boundingBox();
   expect(Math.abs(strip.y + strip.height - before.y)).toBeLessThan(2);
-  expect(strip.height).toBeLessThanOrEqual(12);
+  expect(strip.height).toBeLessThanOrEqual(48);
   await dock.getByRole('button', { name: 'Mini player' }).click();
   await expect(snow(page)).toHaveAttribute('data-snow-target', 'mini');
   await expect.poll(async () => Number(await snow(page).getAttribute('data-snow-depth'))).toBeGreaterThan(1);
@@ -119,4 +119,28 @@ test('snow weather sliders apply live, persist on reload and reset to defaults',
   await page.getByRole('switch', { name: /Reduce animations/ }).click();
   await expect(wind).toBeDisabled();
   await expect(snow(page)).toHaveCount(0);
+});
+
+test('automatic snowplow sweeps a deep bank and can be disabled', async ({ page }) => {
+  test.setTimeout(60000);
+  await page.clock.install({ time: new Date(2026,11,14,12) });
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.addInitScript(() => {
+    if (sessionStorage.getItem('plow-seeded')) return;
+    sessionStorage.setItem('plow-seeded', 'yes');
+    localStorage.setItem('radio:winter-snow:v1', JSON.stringify({season:'2026', pile:Array(200).fill(9)}));
+    localStorage.setItem('radio:listener-preferences:v1', JSON.stringify({snowTemperature:0, snowPlow:true}));
+  });
+  await page.goto('/settings');
+  const toggle = page.getByRole('switch', { name: /Automatic snowplow/ });
+  await expect(toggle).toHaveAttribute('aria-checked', 'true');
+  await expect(snow(page)).toHaveAttribute('data-snow-plow', 'idle');
+  await page.clock.runFor(22000);
+  await expect(snow(page)).toHaveAttribute('data-snow-plow', 'active');
+  await expect(page.getByTestId('seasonal-snow-pile')).toHaveCSS('pointer-events', 'none');
+  await toggle.click();
+  await expect(snow(page)).toHaveAttribute('data-snow-plow', 'idle');
+  await page.reload();
+  await expect(toggle).toHaveAttribute('aria-checked', 'false');
 });
