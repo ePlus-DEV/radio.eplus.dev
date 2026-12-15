@@ -14,7 +14,11 @@ test('winter snow accumulates on dock and mini player, adapts to mobile and pers
   await expect.poll(async () => Number(await snow(page).getAttribute('data-snow-depth')), { timeout: 20000 }).toBeGreaterThan(0);
   // Depth can decrease naturally due to melting and resampling. Seed a broad
   // bank for persistence checks rather than comparing a single fragile peak.
-  await page.evaluate(() => localStorage.setItem('radio:winter-snow:v1', JSON.stringify({season:'2026', pile:Array(200).fill(9)})));
+  await page.addInitScript(() => {
+    if (sessionStorage.getItem('snow-regression-seeded')) return;
+    sessionStorage.setItem('snow-regression-seeded', 'true');
+    localStorage.setItem('radio:winter-snow:v1', JSON.stringify({season:'2026', pile:Array(200).fill(9)}));
+  });
   await page.reload();
   await expect.poll(async () => Number(await snow(page).getAttribute('data-snow-relief'))).toBeGreaterThan(3);
   const pile = page.getByTestId('seasonal-snow-pile');
