@@ -108,3 +108,41 @@ test('long continuous snowfall never levels the bank into a uniform strip', () =
   assert.ok(relief(snow.pile) >= 3);
   assert.ok(snow.pile.every((v, i) => v >= 0 && v <= snowDepthLimit(i, snow.pile.length)));
 });
+
+test('wind and fall speed change the current particles without resetting the bank', () => {
+  const snow = createSnowSimulation(() => .5);
+  snow.resize(1200, 800);
+  snow.setSurface(dock());
+  snow.restorePile(Array(200).fill(2));
+  const bank = [...snow.pile];
+  const flake = snow.particles[0];
+  const move = (wind, speed) => {
+    Object.assign(flake, { x: 600, y: 100, speed: 60, phase: 0 });
+    snow.setWeather({ snowWind: wind, snowSpeed: speed, snowTemperature: 0 });
+    snow.step(.1);
+    return [flake.x - 600, flake.y - 100];
+  };
+  const left = move(-60, 1), right = move(60, 1), fast = move(0, 2), slow = move(0, .5);
+  assert.ok(left[0] < 0 && right[0] > 0);
+  assert.ok(fast[1] > slow[1] * 3.9);
+  assert.deepEqual(snow.pile, bank);
+});
+
+test('temperature controls melting without clearing the existing snow', () => {
+  const measure = temperature => {
+    const snow = createSnowSimulation(() => .5);
+    snow.resize(1200, 800);
+    snow.setSurface(dock());
+    snow.restorePile(Array(200).fill(3));
+    snow.setWeather({ snowTemperature: temperature });
+    for (let i = 0; i < 100; i++) {
+      for (const f of snow.particles) Object.assign(f, { y: -100, speed: 0 });
+      snow.step(.1);
+    }
+    return mean(snow.pile);
+  };
+  assert.equal(measure(-10), 3);
+  assert.equal(measure(0), 3);
+  assert.ok(measure(2) < 3);
+  assert.ok(measure(15) < measure(2));
+});

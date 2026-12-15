@@ -28,5 +28,25 @@ test('all supported locales include both seasonal settings strings', async () =>
     const messages = JSON.parse(await readFile(new URL('../lang/'+locale+'.json',import.meta.url),'utf8'));
     assert.ok(messages.listener_settings.seasonal_effects);
     assert.ok(messages.listener_settings.seasonal_effects_hint);
+    for (const key of ['snow_title','snow_hint','snow_wind','snow_left','snow_right','snow_speed','snow_temperature','snow_temperature_hint','snow_reset']) {
+      assert.ok(messages.listener_settings[key]?.trim(), locale + ': ' + key);
+    }
   }
+});
+
+test('numeric snow controls migrate, clamp, snap to steps and reject invalid types', () => {
+  const legacy = parseListenerPreferences('{"seasonalEffects":false}');
+  assert.equal(legacy.seasonalEffects, false);
+  assert.equal(legacy.snowWind, 0);
+  assert.equal(legacy.snowSpeed, 1);
+  assert.equal(legacy.snowTemperature, 2);
+  const limits = parseListenerPreferences({snowWind: -999, snowSpeed: 7, snowTemperature: 99});
+  assert.equal(limits.snowWind, -60);
+  assert.equal(limits.snowSpeed, 2);
+  assert.equal(limits.snowTemperature, 15);
+  const invalid = parseListenerPreferences({snowWind: '50', snowSpeed: NaN, snowTemperature: true});
+  assert.equal(invalid.snowWind, 0);
+  assert.equal(invalid.snowSpeed, 1);
+  assert.equal(invalid.snowTemperature, 2);
+  assert.equal(parseListenerPreferences({snowSpeed: 1.36}).snowSpeed, 1.4);
 });

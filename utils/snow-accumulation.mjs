@@ -1,4 +1,5 @@
 /** Pure viewport-space snow simulation; no DOM or playback dependencies. */
+import { DEFAULT_SNOW_WEATHER, normalizeSnowWeather, snowMeltMultiplier } from './snow-weather.mjs';
 export const SNOW_MAX_DEPTH = 9;
 export const SNOW_BIN_WIDTH = 6;
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
@@ -61,6 +62,13 @@ function resizePile(pile, bins) {
 export function createSnowSimulation(random = Math.random) {
   let width = 0, height = 0, surface = null, pile = [], particles = [];
   let limits = [], meltRates = [];
+  let weather = { ...DEFAULT_SNOW_WEATHER };
+  let windSlope = 0, meltMultiplier = 1;
+  function setWeather(patch) {
+    weather = normalizeSnowWeather({ ...weather, ...patch });
+    windSlope = Math.tan(weather.snowWind * Math.PI / 180);
+    meltMultiplier = snowMeltMultiplier(weather.snowTemperature);
+  }
   function fitPile(bins) {
     if (limits.length !== bins) {
       limits = Array.from({ length: bins }, (_, i) => snowDepthLimit(i, bins));
@@ -94,13 +102,14 @@ export function createSnowSimulation(random = Math.random) {
     const dt = clamp(seconds, 0, .1);
     // Only active visible-player time melts snow; hidden tabs are paused by the component.
     if (surface) for (let i = 0; i < pile.length; i++) {
-      pile[i] = Math.max(0, pile[i] - meltRates[i] * dt);
+      pile[i] = Math.max(0, pile[i] - meltRates[i] * meltMultiplier * dt);
     }
     for (const flake of particles) {
       const previousY = flake.y;
       flake.phase += dt * 1.3;
-      flake.x += Math.sin(flake.phase) * 12 * dt;
-      flake.y += flake.speed * dt;
+      const fallVelocity = flake.speed * weather.snowSpeed;
+      flake.x += (Math.sin(flake.phase) * 12 + fallVelocity * windSlope) * dt;
+      flake.y += fallVelocity * dt;
       if (flake.x < -4) flake.x = width + 4;
       if (flake.x > width + 4) flake.x = -4;
       if (surface && flake.x >= surface.left && flake.x < surface.right) {
@@ -117,5 +126,5 @@ export function createSnowSimulation(random = Math.random) {
       if (flake.y > height + 8) Object.assign(flake, spawn());
     }
   }
-  return { resize, setSurface, restorePile, step, get particles() { return particles; }, get pile() { return pile; }, get surface() { return surface; } };
+  return { resize, setSurface, restorePile, setWeather, step, get weather() { return { ...weather }; }, get particles() { return particles; }, get pile() { return pile; }, get surface() { return surface; } };
 }

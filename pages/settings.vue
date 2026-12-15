@@ -58,6 +58,21 @@
             <span class="min-w-0"><span class="settings-label">{{ t('listener_settings.seasonal_effects') }}</span><span class="settings-hint">{{ t('listener_settings.seasonal_effects_hint') }}</span></span>
             <span :class="toggleClass(preferences.seasonalEffects)" class="settings-switch" aria-hidden="true"><span class="settings-switch-thumb" /></span>
           </button>
+          <fieldset v-if="preferences.seasonalEffects" class="snow-settings space-y-3 rounded-2xl border border-[var(--radio-border)] p-3 sm:p-4" :disabled="preferences.reduceMotion">
+            <legend class="px-1 text-sm font-semibold text-[var(--radio-text)]">{{ t('listener_settings.snow_title') }}</legend>
+            <p class="settings-hint !mt-0">{{ t('listener_settings.snow_hint') }}</p>
+            <div v-for="control in snowControls" :key="control.key" class="space-y-1">
+              <label :for="'settings-' + control.key" class="flex items-center justify-between gap-2 text-sm font-semibold">
+                <span>{{ t(control.label) }}</span>
+                <output :for="'settings-' + control.key" class="tabular-nums text-[var(--radio-text-muted)]">{{ formatSnowValue(control.key) }}</output>
+              </label>
+              <input :id="'settings-' + control.key" type="range" class="snow-range" :min="control.min" :max="control.max" :step="control.step"
+                :value="preferences[control.key]" :aria-valuetext="formatSnowValue(control.key)" @input="onSnowInput(control.key, $event)" />
+              <div v-if="control.key === 'snowWind'" class="flex justify-between text-xs text-[var(--radio-text-muted)]"><span>{{ t('listener_settings.snow_left') }}</span><span>0°</span><span>{{ t('listener_settings.snow_right') }}</span></div>
+              <p v-if="control.key === 'snowTemperature'" class="settings-hint">{{ t('listener_settings.snow_temperature_hint') }}</p>
+            </div>
+            <UButton type="button" color="neutral" variant="outline" icon="i-lucide-rotate-ccw" class="min-h-10" @click="preferences.setSnowWeather(DEFAULT_SNOW_WEATHER)">{{ t('listener_settings.snow_reset') }}</UButton>
+          </fieldset>
           <button type="button" role="switch" :aria-checked="preferences.reduceMotion" class="settings-row" @click="preferences.setPreference('reduceMotion', !preferences.reduceMotion)">
             <span class="min-w-0"><span class="settings-label">{{ t('listener_settings.motion') }}</span><span class="settings-hint">{{ t('listener_settings.motion_hint') }}</span></span>
             <span :class="toggleClass(preferences.reduceMotion)" class="settings-switch" aria-hidden="true"><span class="settings-switch-thumb" /></span>
@@ -113,6 +128,7 @@
 
 <script setup lang="ts">
 import { useListenerPreferencesStore } from '~/stores/listenerPreferences';
+import { DEFAULT_SNOW_WEATHER, SNOW_WEATHER_RANGES } from '~/utils/snow-weather.mjs';
 import { useListeningDurationStore } from '~/stores/listeningDuration';
 import { useOnlineDurationStore } from '~/stores/onlineDuration';
 import { useListeningStore } from '~/stores/listening';
@@ -127,6 +143,21 @@ const listening = useListeningStore();
 const clearHistoryOpen = ref(false);
 const clearStatsOpen = ref(false);
 
+type SnowKey = keyof typeof DEFAULT_SNOW_WEATHER;
+const snowControls = [
+  { key: 'snowWind', label: 'listener_settings.snow_wind', ...SNOW_WEATHER_RANGES.snowWind },
+  { key: 'snowSpeed', label: 'listener_settings.snow_speed', ...SNOW_WEATHER_RANGES.snowSpeed },
+  { key: 'snowTemperature', label: 'listener_settings.snow_temperature', ...SNOW_WEATHER_RANGES.snowTemperature },
+] as const;
+const formatSnowValue = (key: SnowKey) => {
+  const value = preferences[key];
+  if (key === 'snowWind') return (value > 0 ? '+' : '') + value + '°';
+  if (key === 'snowSpeed') return value.toFixed(1) + '×';
+  return value + '°C';
+};
+const onSnowInput = (key: SnowKey, event: Event) => {
+  preferences.setSnowWeather({ [key]: (event.target as HTMLInputElement).valueAsNumber });
+};
 const toggleClass = (value: boolean): string => value ? 'settings-switch-on' : 'settings-switch-off';
 const onThemeChange = (event: Event) => {
   const value = (event.target as HTMLSelectElement).value;
@@ -162,4 +193,7 @@ useHead(() => ({
 .settings-switch-thumb { position: absolute; left: .125rem; top: .125rem; height: 1.25rem; width: 1.25rem; border-radius: 9999px; background: #fff; box-shadow: 0 1px 3px #0003; transition: transform .2s; }
 .settings-switch-on .settings-switch-thumb { transform: translateX(1.25rem); }
 .settings-select { width: 100%; min-height: 2.75rem; border: 1px solid var(--radio-border); border-radius: .75rem; background: var(--radio-surface-soft); color: var(--radio-text); padding: 0 .75rem; cursor: pointer; }
+ .snow-range { display: block; width: 100%; min-height: 2rem; accent-color: #f43f5e; cursor: pointer; }
+.snow-range:focus-visible { outline: 2px solid #f43f5e; outline-offset: 3px; border-radius: .5rem; }
+.snow-settings:disabled { opacity: .55; }
 </style>
