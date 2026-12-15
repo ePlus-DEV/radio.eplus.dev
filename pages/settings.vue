@@ -71,6 +71,10 @@
               <div v-if="control.key === 'snowWind'" class="flex justify-between text-xs text-[var(--radio-text-muted)]"><span>{{ t('listener_settings.snow_left') }}</span><span>0°</span><span>{{ t('listener_settings.snow_right') }}</span></div>
               <p v-if="control.key === 'snowTemperature'" class="settings-hint">{{ t('listener_settings.snow_temperature_hint') }}</p>
             </div>
+            <button type="button" role="switch" :aria-checked="preferences.snowPlow" class="settings-row" @click="preferences.setPreference('snowPlow', !preferences.snowPlow)">
+              <span class="min-w-0"><span class="settings-label">{{ t('listener_settings.snow_plow') }}</span><span class="settings-hint">{{ t('listener_settings.snow_plow_hint') }}</span></span>
+              <span :class="toggleClass(preferences.snowPlow)" class="settings-switch" aria-hidden="true"><span class="settings-switch-thumb" /></span>
+            </button>
             <UButton type="button" color="neutral" variant="outline" icon="i-lucide-rotate-ccw" class="min-h-10" @click="preferences.setSnowWeather(DEFAULT_SNOW_WEATHER)">{{ t('listener_settings.snow_reset') }}</UButton>
           </fieldset>
           <button type="button" role="switch" :aria-checked="preferences.reduceMotion" class="settings-row" @click="preferences.setPreference('reduceMotion', !preferences.reduceMotion)">

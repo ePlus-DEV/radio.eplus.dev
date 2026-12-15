@@ -28,7 +28,7 @@ test('all supported locales include both seasonal settings strings', async () =>
     const messages = JSON.parse(await readFile(new URL('../lang/'+locale+'.json',import.meta.url),'utf8'));
     assert.ok(messages.listener_settings.seasonal_effects);
     assert.ok(messages.listener_settings.seasonal_effects_hint);
-    for (const key of ['snow_title','snow_hint','snow_wind','snow_left','snow_right','snow_speed','snow_temperature','snow_temperature_hint','snow_reset']) {
+    for (const key of ['snow_title','snow_hint','snow_wind','snow_left','snow_right','snow_speed','snow_temperature','snow_temperature_hint','snow_reset','snow_plow','snow_plow_hint']) {
       assert.ok(messages.listener_settings[key]?.trim(), locale + ': ' + key);
     }
   }
@@ -49,4 +49,10 @@ test('numeric snow controls migrate, clamp, snap to steps and reject invalid typ
   assert.equal(invalid.snowSpeed, 1);
   assert.equal(invalid.snowTemperature, 2);
   assert.equal(parseListenerPreferences({snowSpeed: 1.36}).snowSpeed, 1.4);
+});
+
+test('automatic snowplow defaults on and preserves explicit opt-out', () => {
+  assert.equal(parseListenerPreferences('{}').snowPlow, true);
+  assert.equal(parseListenerPreferences({snowPlow:false}).snowPlow, false);
+  assert.equal(parseListenerPreferences({snowPlow:'false'}).snowPlow, true);
 });

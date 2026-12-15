@@ -755,6 +755,8 @@
     "snow_speed": "Fall speed",
     "snow_temperature": "Temperature",
     "snow_temperature_hint": "Below or at 0°C, accumulated snow does not melt. Warmer settings melt it faster.",
+    "snow_plow": "Automatic snowplow",
+    "snow_plow_hint": "A small snowplow clears the player edge when enough snow accumulates.",
     "snow_reset": "Reset snow settings",
     "privacy": "Privacy & local data",
     "privacy_hint": "These preferences and your listening history stay in this browser.",

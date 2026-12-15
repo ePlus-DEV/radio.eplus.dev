@@ -755,6 +755,8 @@
     "snow_speed": "Tốc độ rơi",
     "snow_temperature": "Nhiệt độ",
     "snow_temperature_hint": "Từ 0°C trở xuống, tuyết tích tụ không tan. Nhiệt độ càng cao, tuyết càng tan nhanh.",
+    "snow_plow": "Xe ủi tuyết tự động",
+    "snow_plow_hint": "Xe ủi nhỏ chạy dọc mép trình phát khi tuyết tích tụ đủ dày.",
     "snow_reset": "Khôi phục cài đặt tuyết",
     "privacy": "Quyền riêng tư & dữ liệu",
     "privacy_hint": "Cài đặt và lịch sử nghe được lưu trên trình duyệt này.",

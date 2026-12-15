@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createSnowSimulation, snowParticleCount, SNOW_MAX_DEPTH, snowSeasonKey, parseSnowSnapshot, snowDepthLimit } from '../utils/snow-accumulation.mjs';
+import { createSnowSimulation, snowParticleCount, SNOW_MAX_DEPTH, snowSeasonKey, parseSnowSnapshot, snowDepthLimit, SNOW_PLOW_INITIAL_DELAY, SNOW_PLOW_COOLDOWN } from '../utils/snow-accumulation.mjs';
 
 const mean = values => values.reduce((a, b) => a + b, 0) / values.length;
 const relief = values => Math.max(...values) - Math.min(...values);
@@ -101,6 +101,7 @@ test('long continuous snowfall never levels the bank into a uniform strip', () =
   let seed = 492;
   const random = () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296);
   const snow = createSnowSimulation(random);
+  snow.setPlowEnabled(false); // Isolate natural drift and melting from mechanical clearing.
   snow.resize(1280, 800);
   snow.setSurface(dock(1280));
   for (let i = 0; i < 18000; i++) snow.step(1 / 30);
@@ -145,4 +146,74 @@ test('temperature controls melting without clearing the existing snow', () => {
   assert.equal(measure(0), 3);
   assert.ok(measure(2) < 3);
   assert.ok(measure(15) < measure(2));
+});
+
+function filledPlowBank(width = 1200, depth = 9) {
+  const snow = createSnowSimulation(() => .5);
+  snow.resize(width, 800);
+  snow.setSurface(dock(width));
+  snow.restorePile(Array(200).fill(depth));
+  snow.setWeather({ snowTemperature: 0 });
+  for (const f of snow.particles) Object.assign(f, { y: -100, speed: 0 });
+  return snow;
+}
+function advanceSnow(snow, seconds) {
+  for (let i = 0; i < Math.round(seconds * 10); i++) snow.step(.1);
+}
+
+test('snowplow waits for deep snow and clears progressively without resetting the entire bank', () => {
+  const thin = filledPlowBank(1200, 2);
+  advanceSnow(thin, SNOW_PLOW_INITIAL_DELAY + 5);
+  assert.equal(thin.plow, null);
+  const snow = filledPlowBank();
+  const original = [...snow.pile];
+  advanceSnow(snow, SNOW_PLOW_INITIAL_DELAY - 1);
+  assert.equal(snow.plow, null);
+  assert.deepEqual(snow.pile, original);
+  advanceSnow(snow, 3);
+  assert.ok(snow.plow && snow.plow.direction === 1);
+  assert.ok(snow.pile.slice(0, 15).every(v => v <= .6));
+  assert.deepEqual(snow.pile.slice(-30), original.slice(-30));
+  advanceSnow(snow, 13);
+  assert.equal(snow.plow, null);
+  assert.ok(snow.pile.every(v => v <= .6));
+  snow.restorePile(Array(200).fill(9));
+  advanceSnow(snow, SNOW_PLOW_COOLDOWN - 6);
+  assert.equal(snow.plow, null);
+  advanceSnow(snow, 7);
+  assert.ok(snow.plow && snow.plow.direction === -1);
+  assert.ok(snow.pile.slice(-10).every(v => v <= .6));
+  assert.ok(snow.pile[0] > 1);
+});
+
+test('snowplow pauses on a hidden surface and resumes, or stops when disabled or resized', () => {
+  const snow = filledPlowBank(375);
+  advanceSnow(snow, SNOW_PLOW_INITIAL_DELAY + 1);
+  assert.ok(snow.plow);
+  const position = snow.plow.x;
+  const before = [...snow.pile];
+  snow.setSurface(null);
+  advanceSnow(snow, 10);
+  assert.equal(snow.plow, null);
+  assert.deepEqual(snow.pile, before);
+  snow.setSurface(dock(375));
+  assert.equal(snow.plow.x, position);
+  snow.setSurface({ kind: 'mini', left: 20, right: 260, top: 500 });
+  assert.equal(snow.plow, null);
+  assert.ok(snow.pile.some(v => v > 1));
+  snow.setPlowEnabled(false);
+  const preserved = [...snow.pile];
+  advanceSnow(snow, 120);
+  assert.equal(snow.plow, null);
+  assert.deepEqual(snow.pile, preserved);
+});
+
+test('snow can accumulate again after a plow pass', () => {
+  const snow = filledPlowBank();
+  advanceSnow(snow, SNOW_PLOW_INITIAL_DELAY + 14);
+  assert.equal(snow.plow, null);
+  const before = mean(snow.pile);
+  Object.assign(snow.particles[0], { x: 600, y: 693, radius: 2, speed: 80 });
+  snow.step(.1);
+  assert.ok(mean(snow.pile) > before);
 });
