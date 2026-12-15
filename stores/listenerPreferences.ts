@@ -5,7 +5,10 @@ import {
   parseListenerPreferences,
 } from '~/utils/listener-preferences.mjs';
 
-type PreferenceKey = keyof typeof DEFAULT_LISTENER_PREFERENCES;
+import { DEFAULT_SNOW_WEATHER, normalizeSnowWeather } from '~/utils/snow-weather.mjs';
+
+type SnowPreferenceKey = keyof typeof DEFAULT_SNOW_WEATHER;
+type PreferenceKey = Exclude<keyof typeof DEFAULT_LISTENER_PREFERENCES, SnowPreferenceKey>;
 
 export const useListenerPreferencesStore = defineStore('listenerPreferences', {
   state: () => ({ ...DEFAULT_LISTENER_PREFERENCES, ready: false }),
@@ -30,11 +33,19 @@ export const useListenerPreferencesStore = defineStore('listenerPreferences', {
       this.hydrate();
       this[key] = Boolean(enabled) as never;
       this.applyMotion();
+      this.persist();
+    },
+    setSnowWeather(patch: Partial<Record<SnowPreferenceKey, number>>) {
+      this.hydrate();
+      Object.assign(this, normalizeSnowWeather({ snowWind: this.snowWind, snowSpeed: this.snowSpeed, snowTemperature: this.snowTemperature, ...patch }));
+      this.persist();
+    },
+    persist() {
       if (import.meta.client) {
         try {
           localStorage.setItem(LISTENER_PREFERENCES_KEY, JSON.stringify(
             Object.fromEntries(Object.keys(DEFAULT_LISTENER_PREFERENCES).map(name =>
-              [name, this[name as PreferenceKey]])),
+              [name, this[name as keyof typeof DEFAULT_LISTENER_PREFERENCES]])),
           ));
         } catch { /* Preference still applies to the current session. */ }
       }

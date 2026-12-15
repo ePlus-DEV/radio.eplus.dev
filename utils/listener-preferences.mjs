@@ -1,4 +1,5 @@
 /** Only new listener controls belong here. Existing library/audio/theme/i18n data are preserved. */
+import { DEFAULT_SNOW_WEATHER, normalizeSnowWeather } from './snow-weather.mjs';
 export const LISTENER_PREFERENCES_KEY = 'radio:listener-preferences:v1';
 export const DEFAULT_LISTENER_PREFERENCES = Object.freeze({
   resumeLive: true,
@@ -7,6 +8,7 @@ export const DEFAULT_LISTENER_PREFERENCES = Object.freeze({
   rememberVolume: true,
   reduceMotion: false,
   seasonalEffects: true,
+  ...DEFAULT_SNOW_WEATHER,
 });
 export const parseListenerPreferences = (raw) => {
   let data;
@@ -15,8 +17,11 @@ export const parseListenerPreferences = (raw) => {
   if (!data || typeof data !== 'object' || Array.isArray(data)) {
     return { ...DEFAULT_LISTENER_PREFERENCES };
   }
-  return Object.fromEntries(Object.entries(DEFAULT_LISTENER_PREFERENCES).map(([key, value]) =>
-    [key, typeof data[key] === 'boolean' ? data[key] : value]));
+  return {
+    ...Object.fromEntries(Object.entries(DEFAULT_LISTENER_PREFERENCES).filter(([, value]) => typeof value === 'boolean').map(([key, value]) =>
+      [key, typeof data[key] === 'boolean' ? data[key] : value])),
+    ...normalizeSnowWeather(data),
+  };
 };
 export const shouldReconnectToLive = ({ resumeLive, hasPaused, activeSource }) =>
   Boolean(resumeLive && hasPaused && activeSource);

@@ -6,6 +6,7 @@
 </template>
 
 <script setup lang="ts">
+import { useListenerPreferencesStore } from '~/stores/listenerPreferences';
 import { createSnowSimulation, SNOW_BIN_WIDTH, SNOW_MAX_DEPTH, SNOW_STORAGE_KEY, snowSeasonKey, parseSnowSnapshot } from '~/utils/snow-accumulation.mjs';
 
 const snowCanvas = ref<HTMLCanvasElement | null>(null);
@@ -20,6 +21,12 @@ let width = 0, height = 0, ratio = 1;
 let snowColor = '#e6f3ff', pileColor = '#e6f3ff', pileShade = '#a9c0df';
 const stripHeight = SNOW_MAX_DEPTH + 3;
 const simulation = createSnowSimulation();
+const preferences = useListenerPreferencesStore();
+watch(() => [preferences.snowWind, preferences.snowSpeed, preferences.snowTemperature] as const,
+  ([snowWind, snowSpeed, snowTemperature]) => {
+    simulation.setWeather({ snowWind, snowSpeed, snowTemperature });
+    dirty = true;
+  }, { immediate: true });
 let season: string | null = null;
 let lastSaved = '';
 let lastSaveTime = 0;
@@ -102,6 +109,10 @@ function measure() {
     }
   }
   canvas.dataset.particleCount = String(simulation.particles.length);
+  const weather = simulation.weather;
+  canvas.dataset.snowWind = String(weather.snowWind);
+  canvas.dataset.snowSpeed = String(weather.snowSpeed);
+  canvas.dataset.snowTemperature = String(weather.snowTemperature);
 }
 
 function render(now: number) {

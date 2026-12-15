@@ -89,3 +89,34 @@ test('hidden tab pauses snow without erasing the accumulated bank', async ({ pag
   await expect.poll(async () => Number(await snow(page).getAttribute('data-snow-depth'))).toBeGreaterThan(5);
   await expect.poll(async () => Number(await snow(page).getAttribute('data-snow-relief'))).toBeGreaterThan(3);
 });
+
+test('snow weather sliders apply live, persist on reload and reset to defaults', async ({ page }) => {
+  await page.clock.setFixedTime(new Date(2026,11,14,12));
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/settings');
+  const wind = page.locator('#settings-snowWind');
+  const speed = page.locator('#settings-snowSpeed');
+  const temperature = page.locator('#settings-snowTemperature');
+  await expect(snow(page)).toHaveAttribute('data-snow-wind', '0');
+  await wind.focus();
+  await wind.press('Home');
+  await speed.focus();
+  await speed.press('End');
+  await temperature.focus();
+  await temperature.press('Home');
+  await expect(snow(page)).toHaveAttribute('data-snow-wind', '-60');
+  await expect(snow(page)).toHaveAttribute('data-snow-speed', '2');
+  await expect(snow(page)).toHaveAttribute('data-snow-temperature', '-10');
+  await page.reload();
+  await expect(wind).toHaveValue('-60');
+  await expect(speed).toHaveValue('2');
+  await expect(temperature).toHaveValue('-10');
+  await expect(snow(page)).toHaveAttribute('data-snow-temperature', '-10');
+  await page.getByRole('button', { name: 'Reset snow settings' }).click();
+  await expect(snow(page)).toHaveAttribute('data-snow-wind', '0');
+  await expect(snow(page)).toHaveAttribute('data-snow-speed', '1');
+  await expect(snow(page)).toHaveAttribute('data-snow-temperature', '2');
+  await page.getByRole('switch', { name: /Reduce animations/ }).click();
+  await expect(wind).toBeDisabled();
+  await expect(snow(page)).toHaveCount(0);
+});
