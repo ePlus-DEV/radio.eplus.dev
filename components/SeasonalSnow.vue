@@ -9,6 +9,8 @@
 import { useListenerPreferencesStore } from '~/stores/listenerPreferences';
 import { createSnowSimulation, SNOW_BIN_WIDTH, SNOW_MAX_DEPTH, SNOW_STORAGE_KEY, snowSeasonKey, parseSnowSnapshot } from '~/utils/snow-accumulation.mjs';
 
+import { projectSnowPlow, PLOW_MODEL_WIDTH, PLOW_MODEL_HEIGHT, PLOW_MODEL_FRAMES } from '~/utils/snowplow-model.mjs';
+
 const snowCanvas = ref<HTMLCanvasElement | null>(null);
 const pileCanvas = ref<HTMLCanvasElement | null>(null);
 let frame = 0;
@@ -19,7 +21,7 @@ let lastFrame = 0;
 let lastMeasure = -Infinity;
 let width = 0, height = 0, ratio = 1;
 let snowColor = '#e6f3ff', pileColor = '#e6f3ff', pileShade = '#a9c0df';
-const stripHeight = Math.max(SNOW_MAX_DEPTH + 3, 38);
+const stripHeight = Math.max(SNOW_MAX_DEPTH + 3, PLOW_MODEL_HEIGHT);
 const simulation = createSnowSimulation();
 const preferences = useListenerPreferencesStore();
 watch(() => preferences.snowPlow, enabled => { simulation.setPlowEnabled(enabled); dirty = true; }, { immediate: true });
@@ -116,12 +118,39 @@ function measure() {
   canvas.dataset.snowTemperature = String(weather.snowTemperature);
 }
 
-// Tiny original vector truck, drawn in the same clipped player-edge canvas.
+// Cache eight wheel/beacon frames at 2× resolution, only on first use.
+const plowSprites = new Map<number, HTMLCanvasElement>();
+function getPlowSprite(index: number) {
+  const cached = plowSprites.get(index);
+  if (cached) return cached;
+  const sprite = document.createElement('canvas');
+  sprite.width = PLOW_MODEL_WIDTH * 2;
+  sprite.height = PLOW_MODEL_HEIGHT * 2;
+  const ctx = sprite.getContext('2d');
+  if (!ctx) return null;
+  ctx.scale(2, 2);
+  ctx.translate(PLOW_MODEL_WIDTH, PLOW_MODEL_HEIGHT);
+  for (const face of projectSnowPlow(index)) {
+    ctx.fillStyle = face.color;
+    ctx.beginPath();
+    face.points.forEach(([x, y]: number[], i: number) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+    ctx.closePath();
+    ctx.fill();
+  }
+  plowSprites.set(index, sprite);
+  return sprite;
+}
+
 function drawSnowPlow(ctx: CanvasRenderingContext2D, x: number, direction: number, distance: number) {
   ctx.save();
-  ctx.translate(x, stripHeight - 1);
+  ctx.translate(x, stripHeight);
   ctx.scale(direction, 1);
-  // Snow powder pushed by the blade; bounded, purely decorative particles.
+  ctx.fillStyle = 'rgba(15,23,42,.24)';
+  ctx.beginPath();
+  ctx.ellipse(-34, -2, 29, 2, 0, 0, Math.PI * 2);
+  ctx.fill();
+  const sprite = getPlowSprite(Math.floor(distance / 4) % PLOW_MODEL_FRAMES);
+  if (sprite) ctx.drawImage(sprite, -PLOW_MODEL_WIDTH, -PLOW_MODEL_HEIGHT, PLOW_MODEL_WIDTH, PLOW_MODEL_HEIGHT);
   for (let i = 0; i < 7; i++) {
     const phase = (distance * .07 + i / 7) % 1;
     ctx.globalAlpha = .8 * (1 - phase);
@@ -130,34 +159,6 @@ function drawSnowPlow(ctx: CanvasRenderingContext2D, x: number, direction: numbe
     ctx.arc(2 + phase * 12, -3 - Math.sin(phase * Math.PI) * (5 + i % 3 * 2), 1.1 + i % 2 * .4, 0, Math.PI * 2);
     ctx.fill();
   }
-  ctx.globalAlpha = 1;
-  // Wheels and hubs.
-  for (const center of [-42, -16]) {
-    ctx.fillStyle = '#1f2937';
-    ctx.beginPath(); ctx.arc(center, -5, 5, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = '#cbd5e1';
-    ctx.beginPath(); ctx.arc(center, -5, 2, 0, Math.PI * 2); ctx.fill();
-  }
-  // Chassis, rear equipment, cab, windshield and amber beacon.
-  ctx.fillStyle = '#475569'; ctx.fillRect(-49, -12, 39, 5);
-  ctx.fillStyle = '#f59e0b'; ctx.fillRect(-49, -23, 21, 11);
-  ctx.fillStyle = '#d97706'; ctx.fillRect(-47, -21, 17, 3);
-  ctx.fillStyle = '#fbbf24';
-  ctx.beginPath(); ctx.moveTo(-28, -12); ctx.lineTo(-28, -28);
-  ctx.lineTo(-18, -28); ctx.lineTo(-10, -19); ctx.lineTo(-10, -12); ctx.closePath(); ctx.fill();
-  ctx.fillStyle = '#334155';
-  ctx.beginPath(); ctx.moveTo(-25, -25); ctx.lineTo(-19, -25); ctx.lineTo(-14, -19); ctx.lineTo(-25, -19); ctx.closePath(); ctx.fill();
-  ctx.fillStyle = '#fff7c2'; ctx.fillRect(-12, -16, 3, 3);
-  ctx.fillStyle = Math.floor(distance / 18) % 2 ? '#fde68a' : '#f59e0b';
-  ctx.fillRect(-24, -31, 6, 3);
-  // Angled blade with a steel edge, aligned to the cleared portion of the bank.
-  ctx.strokeStyle = '#475569'; ctx.lineWidth = 2;
-  ctx.beginPath(); ctx.moveTo(-11, -10); ctx.lineTo(-5, -6); ctx.stroke();
-  ctx.fillStyle = '#f97316';
-  ctx.beginPath(); ctx.moveTo(-8, -13); ctx.quadraticCurveTo(-9, -4, 0, -1);
-  ctx.lineTo(-1, -4); ctx.lineTo(-3, -13); ctx.closePath(); ctx.fill();
-  ctx.strokeStyle = '#e2e8f0'; ctx.lineWidth = 1.3;
-  ctx.beginPath(); ctx.moveTo(-8, -2); ctx.lineTo(0, -1); ctx.stroke();
   ctx.restore();
 }
 

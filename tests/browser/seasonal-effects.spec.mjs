@@ -27,7 +27,7 @@ test('winter snow accumulates on dock and mini player, adapts to mobile and pers
   const before = await dock.boundingBox();
   const strip = await pile.boundingBox();
   expect(Math.abs(strip.y + strip.height - before.y)).toBeLessThan(2);
-  expect(strip.height).toBeLessThanOrEqual(38);
+  expect(strip.height).toBeLessThanOrEqual(48);
   await dock.getByRole('button', { name: 'Mini player' }).click();
   await expect(snow(page)).toHaveAttribute('data-snow-target', 'mini');
   await expect.poll(async () => Number(await snow(page).getAttribute('data-snow-depth'))).toBeGreaterThan(1);

@@ -9,7 +9,7 @@ const MAX_SAVED_BINS = 2048;
 export const SNOW_PLOW_THRESHOLD = 3.8;
 export const SNOW_PLOW_INITIAL_DELAY = 20;
 export const SNOW_PLOW_COOLDOWN = 90;
-export const SNOW_PLOW_LENGTH = 52;
+export const SNOW_PLOW_LENGTH = 76; // Projected 3D model must fully exit the strip.
 
 // A stable, multi-scale drift profile: even a fully saturated bank has
 // rounded crests and valleys. Coordinates are normalized across the player.
