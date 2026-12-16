@@ -9,6 +9,8 @@
 import { useListenerPreferencesStore } from '~/stores/listenerPreferences';
 import { createSnowSimulation, SNOW_BIN_WIDTH, SNOW_MAX_DEPTH, SNOW_STORAGE_KEY, snowSeasonKey, parseSnowSnapshot } from '~/utils/snow-accumulation.mjs';
 
+import { projectSnowPlow, PLOW_MODEL_WIDTH, PLOW_MODEL_HEIGHT, PLOW_MODEL_FRAMES } from '~/utils/snowplow-model.mjs';
+
 const snowCanvas = ref<HTMLCanvasElement | null>(null);
 const pileCanvas = ref<HTMLCanvasElement | null>(null);
 let frame = 0;
@@ -19,9 +21,10 @@ let lastFrame = 0;
 let lastMeasure = -Infinity;
 let width = 0, height = 0, ratio = 1;
 let snowColor = '#e6f3ff', pileColor = '#e6f3ff', pileShade = '#a9c0df';
-const stripHeight = SNOW_MAX_DEPTH + 3;
+const stripHeight = Math.max(SNOW_MAX_DEPTH + 3, PLOW_MODEL_HEIGHT);
 const simulation = createSnowSimulation();
 const preferences = useListenerPreferencesStore();
+watch(() => preferences.snowPlow, enabled => { simulation.setPlowEnabled(enabled); dirty = true; }, { immediate: true });
 watch(() => [preferences.snowWind, preferences.snowSpeed, preferences.snowTemperature] as const,
   ([snowWind, snowSpeed, snowTemperature]) => {
     simulation.setWeather({ snowWind, snowSpeed, snowTemperature });
@@ -115,6 +118,50 @@ function measure() {
   canvas.dataset.snowTemperature = String(weather.snowTemperature);
 }
 
+// Cache eight wheel/beacon frames at 2× resolution, only on first use.
+const plowSprites = new Map<number, HTMLCanvasElement>();
+function getPlowSprite(index: number) {
+  const cached = plowSprites.get(index);
+  if (cached) return cached;
+  const sprite = document.createElement('canvas');
+  sprite.width = PLOW_MODEL_WIDTH * 2;
+  sprite.height = PLOW_MODEL_HEIGHT * 2;
+  const ctx = sprite.getContext('2d');
+  if (!ctx) return null;
+  ctx.scale(2, 2);
+  ctx.translate(PLOW_MODEL_WIDTH, PLOW_MODEL_HEIGHT);
+  for (const face of projectSnowPlow(index)) {
+    ctx.fillStyle = face.color;
+    ctx.beginPath();
+    face.points.forEach(([x, y]: number[], i: number) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y));
+    ctx.closePath();
+    ctx.fill();
+  }
+  plowSprites.set(index, sprite);
+  return sprite;
+}
+
+function drawSnowPlow(ctx: CanvasRenderingContext2D, x: number, direction: number, distance: number) {
+  ctx.save();
+  ctx.translate(x, stripHeight);
+  ctx.scale(direction, 1);
+  ctx.fillStyle = 'rgba(15,23,42,.24)';
+  ctx.beginPath();
+  ctx.ellipse(-34, -2, 29, 2, 0, 0, Math.PI * 2);
+  ctx.fill();
+  const sprite = getPlowSprite(Math.floor(distance / 4) % PLOW_MODEL_FRAMES);
+  if (sprite) ctx.drawImage(sprite, -PLOW_MODEL_WIDTH, -PLOW_MODEL_HEIGHT, PLOW_MODEL_WIDTH, PLOW_MODEL_HEIGHT);
+  for (let i = 0; i < 7; i++) {
+    const phase = (distance * .07 + i / 7) % 1;
+    ctx.globalAlpha = .8 * (1 - phase);
+    ctx.fillStyle = pileColor;
+    ctx.beginPath();
+    ctx.arc(2 + phase * 12, -3 - Math.sin(phase * Math.PI) * (5 + i % 3 * 2), 1.1 + i % 2 * .4, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.restore();
+}
+
 function render(now: number) {
   frame = requestAnimationFrame(render);
   if (document.hidden) { cancelAnimationFrame(frame); frame = 0; lastFrame = 0; return; }
@@ -169,8 +216,11 @@ function render(now: number) {
     snow.lineTo(w, stripHeight);
     snow.closePath();
     snow.fill();
+    const plow = simulation.plow;
+    if (plow) drawSnowPlow(snow, plow.x, plow.direction, plow.distance);
   }
   if (measured) {
+    canvas.dataset.snowPlow = simulation.plow ? 'active' : 'idle';
     canvas.dataset.snowDepth = Math.max(0, ...pile).toFixed(1);
     canvas.dataset.snowRelief = (pile.length ? Math.max(...pile) - Math.min(...pile) : 0).toFixed(1);
   }

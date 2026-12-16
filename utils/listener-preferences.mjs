@@ -8,6 +8,7 @@ export const DEFAULT_LISTENER_PREFERENCES = Object.freeze({
   rememberVolume: true,
   reduceMotion: false,
   seasonalEffects: true,
+  snowPlow: true,
   ...DEFAULT_SNOW_WEATHER,
 });
 export const parseListenerPreferences = (raw) => {

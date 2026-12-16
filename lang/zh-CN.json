@@ -755,6 +755,8 @@
     "snow_speed": "下落速度",
     "snow_temperature": "温度",
     "snow_temperature_hint": "0°C及以下积雪不会融化。温度越高，融化越快。",
+    "snow_plow": "自动除雪车",
+    "snow_plow_hint": "积雪达到一定厚度时，小型除雪车会清理播放器边缘。",
     "snow_reset": "重置雪花设置",
     "privacy": "隐私与本地数据",
     "privacy_hint": "设置和收听记录保存在当前浏览器。",

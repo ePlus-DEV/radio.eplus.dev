@@ -755,6 +755,8 @@
     "snow_speed": "Vitesse de chute",
     "snow_temperature": "Température",
     "snow_temperature_hint": "À 0°C ou moins, la neige accumulée ne fond pas. Plus il fait chaud, plus elle fond vite.",
+    "snow_plow": "Chasse-neige automatique",
+    "snow_plow_hint": "Un petit chasse-neige dégage le bord du lecteur lorsque la neige s’accumule.",
     "snow_reset": "Réinitialiser les réglages de la neige",
     "privacy": "Confidentialité et données locales",
     "privacy_hint": "Vos réglages et votre historique restent dans ce navigateur.",
