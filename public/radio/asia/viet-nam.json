@@ -1116,7 +1116,7 @@
     "title": "Radio Bình Định",
     "type": "application/x-mpegURL",
     "signal": "99.9 FM",
-    "url": "https://bacninhtv.vn/audio",
+    "url": "",
     "cros": false,
     "stream": "https://live.mediatech.vn/live/285acd5e43b501e4c21b0af4e55810625c8/playlist.m3u8",
     "features": "/img/asia/viet-nam/radio-binh-dinh.png",
