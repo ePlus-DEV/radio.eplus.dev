@@ -778,7 +778,16 @@
     "confirm_stats": "Delete listening statistics?",
     "confirm_stats_hint": "Listening totals and chart data will be cleared. Favorites stay intact.",
     "cancel": "Cancel",
-    "confirm": "Delete"
+    "confirm": "Delete",
+    "stream_quality": "Stream quality",
+    "stream_quality_hint": "Choose a lighter or higher-quality audio option on stations with multiple measured streams.",
+    "quality_auto": "Automatic (default)",
+    "quality_data_saver": "Data Saver (lower data usage)",
+    "quality_highest": "Highest available",
+    "quality_short_auto": "Auto",
+    "quality_short_saver": "Data Saver",
+    "quality_short_highest": "Highest",
+    "quality_measured_note": "Available only when a station offers verified options at different speeds; actual data savings vary by broadcaster."
   },
   "online_stats": {
     "station_all_description": "Browse all saved station durations on this device.",

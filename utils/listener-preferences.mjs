@@ -1,5 +1,6 @@
 /** Only new listener controls belong here. Existing library/audio/theme/i18n data are preserved. */
 import { DEFAULT_SNOW_WEATHER, normalizeSnowWeather } from './snow-weather.mjs';
+import { normalizeStreamQuality } from './station-quality.mjs';
 export const LISTENER_PREFERENCES_KEY = 'radio:listener-preferences:v1';
 export const DEFAULT_LISTENER_PREFERENCES = Object.freeze({
   resumeLive: true,
@@ -9,6 +10,7 @@ export const DEFAULT_LISTENER_PREFERENCES = Object.freeze({
   reduceMotion: false,
   seasonalEffects: true,
   snowPlow: true,
+  streamQuality: 'auto',
   ...DEFAULT_SNOW_WEATHER,
 });
 export const parseListenerPreferences = (raw) => {
@@ -21,6 +23,7 @@ export const parseListenerPreferences = (raw) => {
   return {
     ...Object.fromEntries(Object.entries(DEFAULT_LISTENER_PREFERENCES).filter(([, value]) => typeof value === 'boolean').map(([key, value]) =>
       [key, typeof data[key] === 'boolean' ? data[key] : value])),
+    streamQuality: normalizeStreamQuality(data.streamQuality),
     ...normalizeSnowWeather(data),
   };
 };

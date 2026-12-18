@@ -778,7 +778,16 @@
     "confirm_stats": "再生統計を削除しますか？",
     "confirm_stats_hint": "合計時間とグラフを削除します。お気に入りは保持されます。",
     "cancel": "キャンセル",
-    "confirm": "削除"
+    "confirm": "削除",
+    "stream_quality": "音質とデータ節約",
+    "stream_quality_hint": "確認済みの複数ビットレートがある放送局で、軽量または高音質の配信を優先します。",
+    "quality_auto": "自動（デフォルト）",
+    "quality_data_saver": "データ節約（低ビットレート優先）",
+    "quality_highest": "最高音質を優先",
+    "quality_short_auto": "自動",
+    "quality_short_saver": "節約",
+    "quality_short_highest": "最高",
+    "quality_measured_note": "確認済みの複数音質がある局でのみ有効です。実際の通信量削減は配信元により異なります。"
   },
   "online_stats": {
     "station_all_description": "この端末に保存された全放送局の聴取時間を表示します。",
