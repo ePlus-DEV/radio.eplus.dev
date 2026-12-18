@@ -28,9 +28,22 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Audio LSS"
+        "label": "VOV Audio LSS",
+        "technical": {
+          "format": "HLS",
+          "bitrateKbps": 72,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:03.169Z"
+        }
       }
-    ]
+    ],
+    "technical": {
+      "format": "HLS",
+      "codec": "AAC",
+      "bitrateKbps": 256,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:02.934Z"
+    }
   },
   "vov2": {
     "title": "VOV 2",
@@ -47,7 +60,14 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Live"
+        "label": "VOV Live",
+        "technical": {
+          "format": "HLS",
+          "codec": "AAC",
+          "bitrateKbps": 256,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:03.097Z"
+        }
       },
       {
         "url": "https://stream.vovmedia.vn/vov2",
@@ -61,7 +81,13 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Audio LSS"
+        "label": "VOV Audio LSS",
+        "technical": {
+          "format": "HLS",
+          "bitrateKbps": 72,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:03.181Z"
+        }
       }
     ]
   },
@@ -94,9 +120,22 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Audio LSS"
+        "label": "VOV Audio LSS",
+        "technical": {
+          "format": "HLS",
+          "bitrateKbps": 72,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:03.359Z"
+        }
       }
-    ]
+    ],
+    "technical": {
+      "format": "HLS",
+      "codec": "AAC",
+      "bitrateKbps": 256,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:02.939Z"
+    }
   },
   "vov4": {
     "title": "VOV 4 - Hồ Chí Minh",
@@ -120,7 +159,13 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Audio LSS"
+        "label": "VOV Audio LSS",
+        "technical": {
+          "format": "HLS",
+          "bitrateKbps": 72,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:03.144Z"
+        }
       }
     ]
   },
@@ -146,7 +191,13 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Audio LSS"
+        "label": "VOV Audio LSS",
+        "technical": {
+          "format": "HLS",
+          "bitrateKbps": 72,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:03.123Z"
+        }
       }
     ]
   },
@@ -165,7 +216,14 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV4 Tây Nguyên (VOV Live)"
+        "label": "VOV4 Tây Nguyên (VOV Live)",
+        "technical": {
+          "format": "HLS",
+          "codec": "AAC",
+          "bitrateKbps": 256,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:03.106Z"
+        }
       },
       {
         "url": "https://stream.vovmedia.vn/vov4tn",
@@ -179,7 +237,13 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Audio LSS"
+        "label": "VOV Audio LSS",
+        "technical": {
+          "format": "HLS",
+          "bitrateKbps": 72,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:03.192Z"
+        }
       }
     ]
   },
@@ -198,7 +262,13 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Audio LSS"
+        "label": "VOV Audio LSS",
+        "technical": {
+          "format": "HLS",
+          "bitrateKbps": 72,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:03.134Z"
+        }
       }
     ]
   },
@@ -224,7 +294,13 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Audio LSS"
+        "label": "VOV Audio LSS",
+        "technical": {
+          "format": "HLS",
+          "bitrateKbps": 72,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:03.209Z"
+        }
       }
     ]
   },
@@ -383,9 +459,22 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Live"
+        "label": "VOV Live",
+        "technical": {
+          "format": "HLS",
+          "codec": "AAC",
+          "bitrateKbps": 256,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:05.431Z"
+        }
       }
-    ]
+    ],
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 250,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:05.403Z"
+    }
   },
   "vov-giao-thong": {
     "title": "VOV Giao Thông Hà Nội",
@@ -402,9 +491,22 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Live"
+        "label": "VOV Live",
+        "technical": {
+          "format": "HLS",
+          "codec": "AAC",
+          "bitrateKbps": 256,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:05.430Z"
+        }
       }
-    ]
+    ],
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 225,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:05.402Z"
+    }
   },
   "vov-mekong": {
     "title": "VOV Mekong",
@@ -421,9 +523,22 @@
         "type": "application/x-mpegURL",
         "cros": false,
         "source": "alternative",
-        "label": "VOV Live"
+        "label": "VOV Live",
+        "technical": {
+          "format": "HLS",
+          "codec": "AAC",
+          "bitrateKbps": 256,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:05.436Z"
+        }
       }
-    ]
+    ],
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 252,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:05.409Z"
+    }
   },
   "vov-suc-khoe": {
     "title": "VOV Sức Khỏe",
@@ -463,7 +578,14 @@
     "url": "https://voh.com.vn/radio/kenh-fm-956-02221123001000956.html",
     "cros": false,
     "stream": "https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk05NS42LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.isr2nlUkXOPGSxT-KT8FcZQFCcXn58RZrCyqoB3zDGg-/htvc/VOH-FM95.6.adm.tms/playlist.m3u8",
-    "features": "/img/asia/viet-nam/voh-fm-95-6.png"
+    "features": "/img/asia/viet-nam/voh-fm-95-6.png",
+    "technical": {
+      "format": "HLS",
+      "codec": "AAC",
+      "bitrateKbps": 132,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:05.514Z"
+    }
   },
   "voh-fm-87.7-mhz": {
     "title": "Đài tiếng nói nhân dân TP.HCM - FM 87.7 MHZ",
@@ -498,7 +620,14 @@
       {
         "url": "https://c13.radioboss.fm:8127/stream",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 48,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:08:07.637Z"
+        }
       },
       {
         "url": "https://live.baobinhphuoc.com.vn/bptvlive/radio.m3u8",
@@ -506,7 +635,14 @@
         "cros": false
       }
     ],
-    "signal": "Stream"
+    "signal": "Stream",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:06.598Z"
+    }
   },
   "binh-thuan": {
     "title": "Bình Thuận",
@@ -526,7 +662,12 @@
     "url": "http://ctvcamau.vn",
     "cros": true,
     "stream": "http://tv.ctvcamau.vn/live/radio/radio.m3u8",
-    "features": "/img/asia/viet-nam/ca-mau.png"
+    "features": "/img/asia/viet-nam/ca-mau.png",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:05.613Z"
+    }
   },
   "can-tho": {
     "title": "Cần Thơ",
@@ -541,7 +682,12 @@
       {
         "url": "https://live.canthotv.vn/live/radio1.stream/playlist.m3u8",
         "type": "application/x-mpegURL",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "HLS",
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:05.672Z"
+        }
       },
       {
         "url": "https://live.canthotv.vn/live/radio/playlist.m3u8",
@@ -549,7 +695,12 @@
         "cros": true
       }
     ],
-    "signal": "97.3 FM"
+    "signal": "97.3 FM",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:05.651Z"
+    }
   },
   "da-nang": {
     "title": "Đà Nẵng",
@@ -559,7 +710,14 @@
     "url": "http://www.drt.danang.vn/",
     "cros": false,
     "stream": "https://live.mediatech.vn/live/2858a998b1c7fbf4522accd5554588ceae3/playlist.m3u8",
-    "features": "/img/asia/viet-nam/da-nang.png"
+    "features": "/img/asia/viet-nam/da-nang.png",
+    "technical": {
+      "format": "HLS",
+      "codec": "AAC",
+      "bitrateKbps": 729,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:05.745Z"
+    }
   },
   "ha-noi": {
     "title": "Hà Nội - FM96",
@@ -575,14 +733,28 @@
       {
         "url": "http://222.252.21.96:8000/HANOI96",
         "type": "audio/mpeg",
-        "cros": true
+        "cros": true,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 320,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:08:05.768Z"
+        }
       },
       {
         "url": "https://cloudstreamhntv.tek4tv.vn/audio/fm96/playlist.m3u8",
         "type": "application/x-mpegURL",
         "cros": true
       }
-    ]
+    ],
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 320,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:05.706Z"
+    }
   },
   "ha-noi-joyfm": {
     "title": "Hà Nội - JOYFM",
@@ -608,14 +780,28 @@
       {
         "url": "http://14.162.146.90:8000/HANOI90",
         "type": "audio/mpeg",
-        "cros": true
+        "cros": true,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 320,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:08:05.879Z"
+        }
       },
       {
         "url": "https://cloudstreamhntv.tek4tv.vn/audio/thhnfm90/playlist.m3u8",
         "type": "application/x-mpegURL",
         "cros": true
       }
-    ]
+    ],
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 320,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:05.817Z"
+    }
   },
   "hai-duong": {
     "title": "Hải Dương",
@@ -655,7 +841,14 @@
     "url": "http://nbtv.vn",
     "cros": false,
     "stream": "https://live.mediatech.vn/live/285391a08f01f83458793b293c5e9517265/playlist.m3u8",
-    "features": "/img/asia/viet-nam/ninh-binh.png"
+    "features": "/img/asia/viet-nam/ninh-binh.png",
+    "technical": {
+      "format": "HLS",
+      "codec": "AAC",
+      "bitrateKbps": 158,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:05.911Z"
+    }
   },
   "soc-trang": {
     "title": "Sóc Trăng",
@@ -721,7 +914,12 @@
     "cros": true,
     "time": "Chưa rõ",
     "stream": "http://123.25.238.45:1935/vod/mp4:Huy%20ok%20PHAT%20TOI%2027-12-2023%20CAY%20LANH%20TRAI%20NGOT%20_%20KHO%20QUA.mp4/playlist.m3u8",
-    "features": "/img/asia/viet-nam/tien-giang.png"
+    "features": "/img/asia/viet-nam/tien-giang.png",
+    "technical": {
+      "format": "HLS",
+      "provenance": "http-content-type",
+      "checkedAt": "2026-12-18T07:08:07.679Z"
+    }
   },
   "ben-tre": {
     "title": "Bến Tre",
@@ -749,7 +947,14 @@
       {
         "url": "https://618b88f69e53b.streamlock.net/THDTR/thdtradio/playlist.m3u8",
         "type": "application/x-mpegURL",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "HLS",
+          "codec": "AAC",
+          "bitrateKbps": 693,
+          "provenance": "hls-manifest",
+          "checkedAt": "2026-12-18T07:08:07.840Z"
+        }
       },
       {
         "url": "https://64d0d74b76158.streamlock.net/THDTR/thdtradio/playlist.m3u8",
@@ -757,7 +962,14 @@
         "cros": true
       }
     ],
-    "signal": "98.4 FM"
+    "signal": "98.4 FM",
+    "technical": {
+      "format": "HLS",
+      "codec": "AAC",
+      "bitrateKbps": 693,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:07.833Z"
+    }
   },
   "gia-lai": {
     "title": "Gia Lai",
@@ -817,7 +1029,12 @@
     "time": "Chưa rõ",
     "schedule": false,
     "stream": "https://live.baoquangninh.vn/qtvlive/qnr1.m3u8",
-    "features": "/img/asia/viet-nam/qnr1.png"
+    "features": "/img/asia/viet-nam/qnr1.png",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:08.562Z"
+    }
   },
   "qnr2": {
     "title": "Radio Quảng Ninh QNR2",
@@ -829,7 +1046,12 @@
     "time": "Chưa rõ",
     "schedule": false,
     "stream": "https://live.baoquangninh.vn/qtvlive/qnr2.m3u8",
-    "features": "/img/asia/viet-nam/qnr2.png"
+    "features": "/img/asia/viet-nam/qnr2.png",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:08.583Z"
+    }
   },
   "tay-ninh": {
     "title": "Radio Tây Ninh",
@@ -865,7 +1087,14 @@
     "time": "Chưa rõ",
     "schedule": true,
     "stream": "https://node-33.zeno.fm/4q7y9hvkp2zuv",
-    "features": "/img/asia/viet-nam/m-radio.png"
+    "features": "/img/asia/viet-nam/m-radio.png",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:13.286Z"
+    }
   },
   "cai-luong-viet-nam": {
     "title": "Cải Lương Việt Nam",
@@ -877,7 +1106,14 @@
     "time": "Chưa rõ",
     "schedule": true,
     "stream": "https://node-15.zeno.fm/0trm6wrnga0uv",
-    "features": "/img/asia/viet-nam/cai-luong-viet-nam.png"
+    "features": "/img/asia/viet-nam/cai-luong-viet-nam.png",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:14.256Z"
+    }
   },
   "pre-1975": {
     "title": "Pre 1975",
@@ -889,7 +1125,14 @@
     "time": "Chưa rõ",
     "schedule": false,
     "stream": "https://node-11.zeno.fm/x2z45v7d84zuv",
-    "features": "/img/asia/viet-nam/pre-1975.png"
+    "features": "/img/asia/viet-nam/pre-1975.png",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:14.428Z"
+    }
   },
   "xone-fm-96-mhz": {
     "title": "Xone FM 96MHz",
@@ -902,7 +1145,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ97CZZ&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ97CZZ&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/TgLpe29pVg0/zhls/playback-realtime/e75e51f26db784e9dda6/index.m3u8",
-    "features": "/img/asia/viet-nam/xone.png"
+    "features": "/img/asia/viet-nam/xone.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:11.881Z"
+    }
   },
   "edm-radio-zing-mp3": {
     "title": "EDM Radio - Zing MP3",
@@ -915,7 +1164,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ9799A&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ9799A&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/lupi_x8-Su4/zhls/playback-realtime/7386bb2a876f6e31377e/index.m3u8",
-    "features": "/img/asia/viet-nam/edm-radio-zing-mp3.png"
+    "features": "/img/asia/viet-nam/edm-radio-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:11.975Z"
+    }
   },
   "cham-radio-zing-mp3": {
     "title": "Chạm Radio - Zing MP3",
@@ -928,7 +1183,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ979C8&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ979C8&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/eHjZAdAk-sk/zhls/playback-realtime/59a2ee0ed24b3b15625a/index.m3u8",
-    "features": "/img/asia/viet-nam/cham-radio-zing-mp3.png"
+    "features": "/img/asia/viet-nam/cham-radio-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.083Z"
+    }
   },
   "vpop-radio-zing-mp3": {
     "title": "V-POP Radio - Zing MP3",
@@ -941,7 +1202,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ979UB&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ979UB&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/odi6UBatld4/zhls/playback-realtime/6ddadf76e3330a6d5322/index.m3u8",
-    "features": "/img/asia/viet-nam/vpop-radio-zing-mp3.png"
+    "features": "/img/asia/viet-nam/vpop-radio-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.059Z"
+    }
   },
   "bolero-zing-mp3": {
     "title": "Bolero Radio - Zing MP3",
@@ -954,7 +1221,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ979ZI&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ979ZI&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/ioZs7yhxUxk/zhls/playback-realtime/5bace800d4453d1b6454/index.m3u8",
-    "features": "/img/asia/viet-nam/bolero-zing-mp3.png"
+    "features": "/img/asia/viet-nam/bolero-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.140Z"
+    }
   },
   "us-uk-radio-zing-mp3": {
     "title": "US-UK Radio - Zing MP3",
@@ -967,7 +1240,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ97A0W&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ97A0W&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/-XosZVJX9XA/zhls/playback-realtime/f49e38320477ed29b466/index.m3u8",
-    "features": "/img/asia/viet-nam/us-uk-radio-zing-mp3.png"
+    "features": "/img/asia/viet-nam/us-uk-radio-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.093Z"
+    }
   },
   "kpop-radio-zing-mp3": {
     "title": "K-POP Radio - Zing MP3",
@@ -980,7 +1259,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ979UC&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ979UC&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/GCLGhc52LhE/zhls/playback-realtime/d01d1db121f4c8aa91e5/index.m3u8",
-    "features": "/img/asia/viet-nam/kpop-radio-zing-mp3.png"
+    "features": "/img/asia/viet-nam/kpop-radio-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.153Z"
+    }
   },
   "c-pop-zing-mp3": {
     "title": "C-Pop Radio - Zing MP3",
@@ -993,7 +1278,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ9798C&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ9798C&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/_TAVBRh_ce4/zhls/playback-realtime/97b35e1f625a8b04d24b/index.m3u8",
-    "features": "/img/asia/viet-nam/c-pop-zing-mp3.png"
+    "features": "/img/asia/viet-nam/c-pop-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.215Z"
+    }
   },
   "pladio-zing-mp3": {
     "title": "Pladio - Zing MP3",
@@ -1006,7 +1297,24 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ97CWB&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ97CWB&time=",
     "stream": "https://mplaylist-zmp3.zmdcdn.me/8uNEocw6tdc/zhls/live/50efc937f5721c2c4563/index.m3u8",
-    "features": "/img/asia/viet-nam/pladio-zing-mp3.png"
+    "features": "/img/asia/viet-nam/pladio-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "codec": "AAC",
+      "bitrateKbps": 128,
+      "variants": [
+        {
+          "bitrateKbps": 64,
+          "codec": "AAC"
+        },
+        {
+          "bitrateKbps": 128,
+          "codec": "AAC"
+        }
+      ],
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.579Z"
+    }
   },
   "nhac-khong-loi-zing-mp3": {
     "title": "Radio nhạc không lời - Zing MP3",
@@ -1019,7 +1327,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ97B9E&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ97B9E&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/4WEUr_3aq8I/zhls/playback-realtime/1f36d59ae9df008159ce/index.m3u8",
-    "features": "/img/asia/viet-nam/nhac-khong-loi-zing-mp3.png"
+    "features": "/img/asia/viet-nam/nhac-khong-loi-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.300Z"
+    }
   },
   "indie-zing-mp3": {
     "title": "Radio Indie - Zing MP3",
@@ -1032,7 +1346,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ979BC&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ979BC&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/VV55kkJD6Qo/zhls/playback-realtime/eeff2a531616ff48a607/index.m3u8",
-    "features": "/img/asia/viet-nam/indie-zing-mp3.png"
+    "features": "/img/asia/viet-nam/indie-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.317Z"
+    }
   },
   "nhac-buon-zing-mp3": {
     "title": "Nhạc Buồn - Zing MP3",
@@ -1045,7 +1365,23 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ97BCA&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ97BCA&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/j5nGEkZnzhI/zhls/playback-realtime/ed3a51e16da484faddb5/index.m3u8",
-    "features": "/img/asia/viet-nam/nhac-buon-zing-mp3.png"
+    "features": "/img/asia/viet-nam/nhac-buon-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 213,
+      "variants": [
+        {
+          "bitrateKbps": 200,
+          "codec": ""
+        },
+        {
+          "bitrateKbps": 213,
+          "codec": ""
+        }
+      ],
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.330Z"
+    }
   },
   "chill-zing-mp3": {
     "title": "Chill - Zing MP3",
@@ -1058,7 +1394,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZBDE9C&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ979CB&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/lFasDfrbcZ4/zhls/playback-realtime/3d19fdb5c1f028ae71e1/index.m3u8",
-    "features": "/img/asia/viet-nam/chill-zing-mp3.png"
+    "features": "/img/asia/viet-nam/chill-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.342Z"
+    }
   },
   "acoustic-radio-zing-mp3": {
     "title": "Acoustic Radio - Zing MP3",
@@ -1071,7 +1413,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ979C0&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ979C0&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/AiekixzmitQ/zhls/playback-realtime/9b7b55d7699280ccd983/index.m3u8",
-    "features": "/img/asia/viet-nam/acoustic-radio-zing-mp3.png"
+    "features": "/img/asia/viet-nam/acoustic-radio-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.410Z"
+    }
   },
   "rap-viet-radio-zing-mp3": {
     "title": "Rap Việt Radio - Zing MP3",
@@ -1084,7 +1432,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ97996&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ97996&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/XHOosOJ-f8g/zhls/playback-realtime/cef1015d3d18d4468d09/index.m3u8",
-    "features": "/img/asia/viet-nam/rap-viet-radio-zing-mp3.png"
+    "features": "/img/asia/viet-nam/rap-viet-radio-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.409Z"
+    }
   },
   "the-one-radio-zing-mp3": {
     "title": "The One Radio - Zing MP3",
@@ -1097,7 +1451,24 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ979DW&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ979DW&time=",
     "stream": "https://mplaylist-zmp3.zadn.vn/qm_zvfUgxa8/zhls/live/5c0872cf4e8aa7d4fe9b/index.m3u8",
-    "features": "/img/asia/viet-nam/the-one-radio-zing-mp3.png"
+    "features": "/img/asia/viet-nam/the-one-radio-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "codec": "AAC",
+      "bitrateKbps": 128,
+      "variants": [
+        {
+          "bitrateKbps": 64,
+          "codec": "AAC"
+        },
+        {
+          "bitrateKbps": 128,
+          "codec": "AAC"
+        }
+      ],
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.734Z"
+    }
   },
   "nhac-thieu-nhi-zing-mp3": {
     "title": "Nhạc Thiếu Nhi - Zing MP3",
@@ -1110,7 +1481,13 @@
     "info": "https://zing.eplus.dev/api/live-stream-info?id=IWZ979D9&time=",
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ979D9&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/UKk_cQEl314/zhls/playback-realtime/ef512afd16b8ffe6a6a9/index.m3u8",
-    "features": "/img/asia/viet-nam/nhac-thieu-nhi-zing-mp3.png"
+    "features": "/img/asia/viet-nam/nhac-thieu-nhi-zing-mp3.png",
+    "technical": {
+      "format": "HLS",
+      "bitrateKbps": 200,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.423Z"
+    }
   },
   "radio-binh-dinh": {
     "title": "Radio Bình Định",
@@ -1120,7 +1497,14 @@
     "cros": false,
     "stream": "https://live.mediatech.vn/live/285acd5e43b501e4c21b0af4e55810625c8/playlist.m3u8",
     "features": "/img/asia/viet-nam/radio-binh-dinh.png",
-    "source": "instant-audio"
+    "source": "instant-audio",
+    "technical": {
+      "format": "HLS",
+      "codec": "AAC",
+      "bitrateKbps": 264,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:12.507Z"
+    }
   },
   "tieng-nuroc": {
     "title": "Radio Tieng Nuroc Toi",
@@ -1130,7 +1514,15 @@
     "cros": false,
     "stream": "https://cast4.servcast.net/proxy/longpham2/stream",
     "features": "/img/asia/viet-nam/tieng-nuroc.png",
-    "source": "instant-audio"
+    "source": "instant-audio",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 64,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:13.908Z"
+    }
   },
   "rfi-tieng-viet": {
     "title": "RFI Tiếng Việt",
@@ -1140,6 +1532,13 @@
     "cros": false,
     "stream": "https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3",
     "features": "/img/asia/viet-nam/rfi-tieng-viet.png",
-    "source": "instant-audio"
+    "source": "instant-audio",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:16.565Z"
+    }
   }
 }

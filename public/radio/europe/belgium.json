@@ -27,7 +27,15 @@
     "stream": "https://stream.rcs.revma.com/5gd04cwptg0uv",
     "features": "/img/europe/belgium/nostalgie-vlaanderen.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/nostalgie-vlaanderen?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/nostalgie-vlaanderen?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 64,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:41.959Z"
+    }
   },
   "vrt-1": {
     "title": "VRT Radio 1",
@@ -46,7 +54,14 @@
     "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOEAAC_SC",
     "features": "/img/europe/belgium/joefm.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/joefm?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/joefm?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:40.392Z"
+    }
   },
   "rtbf-classic-21": {
     "title": "RTBF Classic 21",
@@ -66,7 +81,14 @@
     "stream": "https://icecast-qmusicbe-cdp.triple-it.nl/qmusic.mp3",
     "features": "/img/europe/belgium/q-music.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/q-music?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/q-music?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:40.254Z"
+    }
   },
   "klara": {
     "title": "VRT Klara",
@@ -96,7 +118,15 @@
     "stream": "https://n01a-eu.rcs.revma.com/5gd04cwptg0uv",
     "features": "/img/europe/belgium/nostalgie.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/nostalgie?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/nostalgie?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 64,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:42.504Z"
+    }
   },
   "zen-fm": {
     "title": "Top Zen",
@@ -106,7 +136,14 @@
     "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/TOPZEN_SC",
     "features": "/img/europe/belgium/zen-fm.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/zen-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/zen-fm?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:42.363Z"
+    }
   },
   "minerva": {
     "title": "Radio Minerva",
@@ -116,7 +153,14 @@
     "stream": "https://icecast.movemedia.be/minerva",
     "features": "/img/europe/belgium/minerva.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/minerva?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/minerva?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 256,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:41.349Z"
+    }
   },
   "contact": {
     "title": "Radio Contact",
@@ -126,7 +170,14 @@
     "stream": "https://radiocontact.ice.infomaniak.ch/radiocontact-mp3-128.mp3",
     "features": "/img/europe/belgium/contact.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/contact?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/contact?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:45.007Z"
+    }
   },
   "mnm-hits": {
     "title": "MNM Hits",
@@ -156,7 +207,14 @@
     "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/TOP_RADIO_SC",
     "features": "/img/europe/belgium/top-belgium.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/top-belgium?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/top-belgium?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 192,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:43.596Z"
+    }
   },
   "nrj": {
     "title": "NRJ Belgique",
@@ -166,7 +224,15 @@
     "stream": "https://stream.rcs.revma.com/xh00fwuptg0uv",
     "features": "/img/europe/belgium/nrj.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/nrj?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/nrj?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 64,
+      "sampleRateHz": 48000,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:45.795Z"
+    }
   },
   "stad": {
     "title": "Radio Stad",
@@ -176,7 +242,13 @@
     "stream": "https://stream.rcs.revma.com/rn6ppyyfs18uv",
     "features": "/img/europe/belgium/stad.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/stad?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/stad?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "provenance": "http-content-type",
+      "checkedAt": "2026-12-18T07:08:47.285Z"
+    }
   },
   "instrumentals-forever": {
     "title": "Instrumentals Forever",
@@ -196,7 +268,14 @@
     "stream": "https://media1.hostin.cc/rgr2.mp3",
     "features": "/img/europe/belgium/rgr-fm.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/rgr-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/rgr-fm?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 192,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:43.628Z"
+    }
   },
   "rtbf-pure-fm": {
     "title": "RTBF Pure FM",
@@ -215,7 +294,14 @@
     "cros": false,
     "stream": "https://ais-edge-c1.ice.infomaniak.ch/belrtl-mp3-192.mp3",
     "features": "/img/europe/belgium/bel-rtl.png",
-    "favorite": false
+    "favorite": false,
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 192,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:48.115Z"
+    }
   },
   "das-hitfm": {
     "title": "Das Hitradio FM",
@@ -230,7 +316,15 @@
       {
         "url": "https://dashitradio.stream05.radiohost.de/dashitradio_128",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "sampleRateHz": 44100,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:08:45.934Z"
+        }
       },
       {
         "url": "https://dashitradio-stream21.radiohost.de/dashitradio_128?",
@@ -238,7 +332,15 @@
         "cros": false
       }
     ],
-    "signal": "100.5 FM"
+    "signal": "100.5 FM",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:44.765Z"
+    }
   },
   "2-vlaams-brabant": {
     "title": "Radio 2 (Vlaams Brabant)",
@@ -296,7 +398,14 @@
     "stream": "https://c2.radioboss.fm:18494/stream",
     "features": "/img/europe/belgium/depeche-mode.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/depeche-mode?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/depeche-mode?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:47.880Z"
+    }
   },
   "slow": {
     "title": "Slow Radio",
@@ -316,7 +425,14 @@
     "stream": "https://str01.fluidstream.net/charleroi.mp3",
     "features": "/img/europe/belgium/italia.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/italia?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/italia?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:48.047Z"
+    }
   },
   "hit-fm": {
     "title": "Hit FM",
@@ -335,7 +451,14 @@
     "stream": "http://www.clubfmserver.be:8000/expres.mp3",
     "features": "/img/europe/belgium/radio-expres.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/radio-expres?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/radio-expres?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:48.226Z"
+    }
   },
   "nostalgie-60": {
     "title": "Nostalgie 60",
@@ -345,7 +468,15 @@
     "stream": "https://stream.rcs.revma.com/q04c62u3ehuvv",
     "features": "/img/europe/belgium/nostalgie-60.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/129/nostalgie-60?time="
+    "schedule": "https://api.webrad.io/data/playlist/129/nostalgie-60?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 64,
+      "sampleRateHz": 48000,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:51.901Z"
+    }
   },
   "bruzz": {
     "title": "Bruzz Radio",
@@ -354,7 +485,14 @@
     "cros": false,
     "stream": "https://rrr.sz.xlcdn.com/?account=fmbrussel&file=BRUZZ_HQ&type=live&service=icecast&port=8000&output=pls",
     "features": "/img/europe/belgium/bruzz.png",
-    "favorite": false
+    "favorite": false,
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 256,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:49.244Z"
+    }
   },
   "reggae-connection": {
     "title": "Reggae Connection",
@@ -363,7 +501,14 @@
     "cros": false,
     "stream": "https://stream.zeno.fm/fqwxrqhtknruv",
     "features": "/img/europe/belgium/reggae-connection.png",
-    "favorite": false
+    "favorite": false,
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:51.077Z"
+    }
   },
   "arabel": {
     "title": "AraBel FM",
@@ -390,7 +535,14 @@
     "cros": false,
     "stream": "https://stream.bruce-radio.be/bruce-classic-rock",
     "features": "/img/europe/belgium/bruce.png",
-    "favorite": false
+    "favorite": false,
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 192,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:50.674Z"
+    }
   },
   "rtbf-vivacite-bruxelles": {
     "title": "RTBF VivaCité (Bruxelles)",
@@ -436,7 +588,14 @@
     "cros": true,
     "stream": "http://www.clubfmserver.be:8000/radioclubfm.mp3",
     "features": "/img/europe/belgium/club-fm.png",
-    "source": "instant-audio"
+    "source": "instant-audio",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:52.148Z"
+    }
   },
   "dh": {
     "title": "DH Radio",
@@ -449,15 +608,33 @@
       {
         "url": "https://n15a-eu.rcs.revma.com/anew1ctrgzzuv",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "AAC",
+          "provenance": "http-content-type",
+          "checkedAt": "2026-12-18T07:08:55.664Z"
+        }
       },
       {
         "url": "https://n03-eu2.rcs.revma.com/anew1ctrgzzuv?rj-ttl=5&rj-tok=AAABoodr7koAi7Sobvd2Od8JAg",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "AAC",
+          "provenance": "http-content-type",
+          "checkedAt": "2026-12-18T07:08:57.363Z"
+        }
       }
     ],
     "features": "/img/europe/belgium/dh.png",
-    "source": "instant-audio"
+    "source": "instant-audio",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "provenance": "http-content-type",
+      "checkedAt": "2026-12-18T07:08:53.778Z"
+    }
   }
 }

@@ -58,12 +58,80 @@ test('station detail disclosure is optional, translated and does not touch SEO/p
   assert.doesNotMatch(component, /stream\.src|stream\.url|fetch\(/i, 'must not expose raw stream URL or fetch it from UI');
 });
 
+test('verified technical snapshots surface checkedAt, provenance, and variants without trusting malformed data', () => {
+  const checkedAt = '2026-12-18T07:08:02.934Z';
+  const hls = stationTechnicalDetails({
+    stream: 'https://host.test/live.m3u8?token=secret',
+    technical: {
+      format: 'HLS',
+      codec: 'AAC',
+      bitrateKbps: 128,
+      variants: [
+        { bitrateKbps: 64, codec: 'AAC' },
+        { bitrateKbps: 128, codec: 'AAC' },
+      ],
+      provenance: 'hls-manifest',
+      checkedAt,
+    },
+  });
+  assert.deepEqual(hls, {
+    format: 'HLS',
+    formatEvidence: 'verified',
+    codec: 'AAC',
+    bitrateKbps: 128,
+    hasDetails: true,
+    verifiedAt: checkedAt,
+    verifiedProvenance: 'hls-manifest',
+    codecEvidence: 'verified',
+    bitrateEvidence: 'verified',
+    variants: [
+      { bitrateKbps: 64, codec: 'AAC' },
+      { bitrateKbps: 128, codec: 'AAC' },
+    ],
+  });
+  assert.equal(JSON.stringify(hls).includes('secret'), false);
+
+  const icy = stationTechnicalDetails({
+    stream: 'https://host.test/stream',
+    technical: {
+      format: 'AAC',
+      codec: 'HE-AACv2',
+      bitrateKbps: 64,
+      sampleRateHz: 44100,
+      provenance: 'icy-headers',
+      checkedAt,
+    },
+  });
+  assert.equal(icy.verifiedProvenance, 'icy-headers');
+  assert.equal(icy.codec, 'HE-AACv2');
+  assert.equal(icy.sampleRateHz, 44100);
+
+  for (const badTechnical of [
+    null,
+    [],
+    { format: 'HLS', provenance: 'guessed', checkedAt },
+    { format: 'HLS', provenance: 'hls-manifest', checkedAt: 'not-a-date' },
+    { provenance: 'http-content-type', checkedAt },
+    { bitrateKbps: 2048, codec: '<script>', provenance: 'icy-headers', checkedAt },
+  ]) {
+    const res = stationTechnicalDetails({
+      stream: 'https://host.test/live.mp3',
+      technical: badTechnical,
+    });
+    assert.equal(Object.hasOwn(res, 'verifiedAt'), false);
+    assert.equal(res.format, 'MP3');
+    assert.equal(res.formatEvidence, 'url');
+  }
+});
+
 test('seven locale dictionaries contain provenance and unknown descriptions', async () => {
   for (const locale of ['en-US', 'vi-VN', 'fr-FR', 'ja-JP', 'ru-RU', 'zh-CN', 'zh-TW']) {
     const lang = JSON.parse(await read('lang/' + locale + '.json'));
     for (const key of [
       'title','catalog_badge','format','codec','bitrate','unknown',
       'inferred_url','catalog_reported','kbps','disclaimer',
+      'verified_badge','verified_hls','verified_icy','verified_http',
+      'verified_disclaimer','last_checked',
     ]) assert.ok(typeof lang.station_technical?.[key] === 'string' && lang.station_technical[key].trim(), locale + ': ' + key);
     assert.match(lang.station_technical.kbps, /\{count\}/);
     assert.ok(lang.player?.play && lang.home?.title, locale + ': old translations retained');
