@@ -144,7 +144,7 @@ const surprise = async () => {
       return;
     }
     const queue: RadioStationOption[] = Object.entries(catalog).flatMap(([id, station]) => {
-      if (!/^[a-z0-9-]+$/.test(id) || !/^https?:\/\//i.test(String(station?.stream || ''))) return [];
+      if (!/^[a-z0-9]+(?:[.-][a-z0-9]+)*$/.test(id) || !/^https?:\/\//i.test(String(station?.stream || ''))) return [];
       return [{
         id, url: `/${path.area}/${path.country}/${id}`,
         title: station.title,

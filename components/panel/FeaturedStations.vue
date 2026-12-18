@@ -48,7 +48,7 @@
           :title="station.id === unavailableStationId ? $t('global_radio.resolver_unavailable') : undefined"
           @click="emit('select-station', station)"
         >
-          <UIcon :name="isConnecting(station) ? 'i-lucide-loader-circle' : isPlaying(station) ? 'i-lucide-pause' : 'i-lucide-play'" class="h-4 w-4" :class="isConnecting(station) ? 'animate-spin' : isPlaying(station) ? '' : 'translate-x-px'" />
+          <UIcon :name="isConnecting(station) || station.id === pendingStationId ? 'i-lucide-loader-circle' : isPlaying(station) ? 'i-lucide-pause' : 'i-lucide-play'" class="h-4 w-4" :class="isConnecting(station) || station.id === pendingStationId ? 'animate-spin' : isPlaying(station) ? '' : 'translate-x-px'" />
         </button>
       </article>
     </div>
