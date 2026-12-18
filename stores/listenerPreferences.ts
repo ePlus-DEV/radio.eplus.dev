@@ -6,9 +6,10 @@ import {
 } from '~/utils/listener-preferences.mjs';
 
 import { DEFAULT_SNOW_WEATHER, normalizeSnowWeather } from '~/utils/snow-weather.mjs';
+import { normalizeStreamQuality } from '~/utils/station-quality.mjs';
 
 type SnowPreferenceKey = keyof typeof DEFAULT_SNOW_WEATHER;
-type PreferenceKey = Exclude<keyof typeof DEFAULT_LISTENER_PREFERENCES, SnowPreferenceKey>;
+type PreferenceKey = Exclude<keyof typeof DEFAULT_LISTENER_PREFERENCES, SnowPreferenceKey | 'streamQuality'>;
 
 export const useListenerPreferencesStore = defineStore('listenerPreferences', {
   state: () => ({ ...DEFAULT_LISTENER_PREFERENCES, ready: false }),
@@ -33,6 +34,11 @@ export const useListenerPreferencesStore = defineStore('listenerPreferences', {
       this.hydrate();
       this[key] = Boolean(enabled) as never;
       this.applyMotion();
+      this.persist();
+    },
+    setStreamQuality(mode: string) {
+      this.hydrate();
+      this.streamQuality = normalizeStreamQuality(mode);
       this.persist();
     },
     setSnowWeather(patch: Partial<Record<SnowPreferenceKey, number>>) {

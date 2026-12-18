@@ -32,6 +32,18 @@
           <span class="min-w-0"><span class="settings-label">{{ t('listener_settings.volume') }}</span><span class="settings-hint">{{ t('listener_settings.volume_hint') }}</span></span>
           <span :class="toggleClass(preferences.rememberVolume)" class="settings-switch" aria-hidden="true"><span class="settings-switch-thumb" /></span>
         </button>
+        <div class="border-t border-[var(--radio-border)] pt-3.5 space-y-2">
+          <label for="settings-stream-quality" class="block">
+            <span class="settings-label">{{ t('listener_settings.stream_quality') }}</span>
+            <span class="settings-hint">{{ t('listener_settings.stream_quality_hint') }}</span>
+          </label>
+          <select id="settings-stream-quality" :value="preferences.streamQuality" class="settings-select" @change="onStreamQualityChange">
+            <option value="auto">{{ t('listener_settings.quality_auto') }}</option>
+            <option value="data-saver">{{ t('listener_settings.quality_data_saver') }}</option>
+            <option value="highest">{{ t('listener_settings.quality_highest') }}</option>
+          </select>
+          <p class="text-xs leading-5 text-[var(--radio-text-muted)]">{{ t('listener_settings.quality_measured_note') }}</p>
+        </div>
       </section>
 
       <div class="space-y-4">
@@ -170,6 +182,9 @@ const onThemeChange = (event: Event) => {
 const onLanguageChange = (event: Event) => {
   const value = (event.target as HTMLSelectElement).value;
   if (locales.value.some(item => item.code === value)) void setLocale(value);
+};
+const onStreamQualityChange = (event: Event) => {
+  preferences.setStreamQuality((event.target as HTMLSelectElement).value);
 };
 const clearHistory = () => { listening.clearRecent(); clearHistoryOpen.value = false; };
 const clearStats = () => { duration.clearStatistics(); online.clearStatistics(); clearStatsOpen.value = false; };

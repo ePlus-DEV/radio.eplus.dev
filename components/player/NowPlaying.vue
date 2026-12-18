@@ -63,6 +63,17 @@
               <UButton color="neutral" variant="ghost" class="radio-player-tool" @click="$emit('queue')"><UIcon name="i-lucide-list-music" class="h-5 w-5" />{{ $t('redesign.channel_list') }}</UButton>
             </UTooltip>
           </div>
+          <div v-if="qualityItems?.length" class="mt-3 lg:max-w-lg">
+            <UDropdownMenu :items="qualityItems" :content="{ align: 'center', side: 'top' }" :ui="{ content: 'max-w-[calc(100vw-2rem)]' }">
+              <UButton color="neutral" variant="soft" class="min-h-11 w-full justify-between rounded-xl px-4 text-sm">
+                <span class="inline-flex items-center gap-2">
+                  <UIcon name="i-lucide-gauge" class="h-4 w-4 text-rose-500" aria-hidden="true" />
+                  <span>{{ $t('listener_settings.stream_quality') }}</span>
+                </span>
+                <span class="text-xs text-[var(--radio-text-muted)]">{{ qualityLabel }}</span>
+              </UButton>
+            </UDropdownMenu>
+          </div>
           <UButton v-if="lyricsAvailable" color="neutral" variant="soft" icon="i-lucide-mic-vocal" class="mt-3 min-h-11 justify-center lg:max-w-lg" @click="$emit('lyrics')">{{ $t('panel.lyric') }}</UButton>
 
           <div v-if="nextTitle" class="mt-5 rounded-2xl border border-[var(--radio-border)] bg-[var(--radio-surface)] p-4 lg:max-w-lg">
@@ -84,7 +95,7 @@ defineProps<{
   title: string; artist?: string; artwork?: string; stationName: string; status: string;
   playing: boolean; waiting: boolean; playable: boolean; favorite: boolean; favoriteEnabled?: boolean; error: boolean;
   canNavigate: boolean; previousLabel: string; nextLabel: string; sleepRemaining: number;
-  sleepItems: DropdownMenuItem[]; sourceItems: DropdownMenuItem[]; lyricsAvailable?: boolean;
+  sleepItems: DropdownMenuItem[]; sourceItems: DropdownMenuItem[]; qualityItems?: DropdownMenuItem[]; qualityLabel?: string; lyricsAvailable?: boolean;
   health: string; online: boolean; reportUrl: string; reportEmailUrl: string; stationPath?: string;
   diagnostics?: {
     sourceIndex: number; sourceCount: number; sourceLabel: string;

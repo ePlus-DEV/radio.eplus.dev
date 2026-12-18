@@ -77,6 +77,9 @@
             <UButton color="neutral" variant="soft" size="xs" icon="i-lucide-radio-tower" :aria-label="$t('player.source')" class="hidden max-w-36 cursor-pointer truncate rounded-full lg:inline-flex">{{ activeSourceName }}</UButton>
           </UDropdownMenu>
           <UButton v-else color="neutral" variant="soft" size="xs" icon="i-lucide-radio-tower" :aria-label="$t('player.source')" class="hidden max-w-36 truncate rounded-full lg:inline-flex">{{ activeSourceName }}</UButton>
+          <UDropdownMenu v-if="hasQualityControl" :items="qualityMenuItems" :content="{ align: 'end', side: 'top' }" :modal="false" :ui="{ content: 'w-64' }">
+            <UButton color="neutral" :variant="preferences.streamQuality === 'data-saver' ? 'soft' : 'ghost'" size="xs" icon="i-lucide-gauge" :aria-label="$t('listener_settings.stream_quality')" class="hidden max-w-32 cursor-pointer truncate rounded-full lg:inline-flex">{{ qualityShortLabel }}</UButton>
+          </UDropdownMenu>
           <UButton color="neutral" variant="ghost" size="sm" class="cursor-pointer rounded-full" :icon="muted || volume === 0 ? 'i-lucide-volume-x' : 'i-lucide-volume-2'" :aria-label="muted || volume === 0 ? $t('player.unmute') : $t('player.mute')" @click="toggleMute" />
           <input type="range" min="0" max="1" step="0.01" :value="muted ? 0 : volume" @input="onVolumeInput" :aria-label="$t('player.volume')" class="radio-volume hidden h-1 w-20 cursor-pointer appearance-none rounded-full bg-[var(--radio-track)] md:block xl:w-24" />
           <UButton v-if="lyricsAvailable" color="neutral" variant="ghost" size="sm" icon="i-lucide-mic-vocal" class="cursor-pointer rounded-full" :aria-label="$t('panel.lyric')" @click="$emit('open-lyrics')" />
@@ -174,7 +177,7 @@
   </USlideover>
   <UModal v-model:open="nowPlayingOpen" fullscreen :title="$t('redesign.now_playing')" :ui="{ content: 'bg-[var(--radio-page-bg)]' }" @after:leave="finishPlayerAction">
     <template #content>
-      <PlayerNowPlaying :health="health" :online="online" :report-url="reportUrl" :report-email-url="reportEmailUrl" :station-path="customStation ? '' : stationUrl" :title="nowPlayingTitle" :artist="nowPlayingArtist" :artwork="nowPlayingArtwork" :station-name="streamName" :status="playerStatus" :playing="playing" :waiting="waiting" :playable="canStartPlayback" :favorite="favoriteActive" :favorite-enabled="!customStation" :error="streamError" :can-navigate="canNavigateStations" :previous-label="previousStationLabel" :next-label="nextStationLabel" :sleep-remaining="sleepRemaining" :sleep-items="sleepMenuItems" :source-items="sourceMenuItems" :diagnostics="recoveryDiagnostics" :lyrics-available="lyricsAvailable" :next-title="song?.nextMedia?.title" :next-artist="song?.nextMedia?.artists" :next-station-title="nextStation?.title" @close="nowPlayingOpen = false" @favorite="toggleFavorite" @previous="navigateStation(-1)" @next="navigateStation(1)" @toggle="playing || waiting ? onPause() : onPlay()" @retry="retryCurrentSource" @queue="deferPlayerAction('queue')" @lyrics="deferPlayerAction('lyrics')" />
+      <PlayerNowPlaying :health="health" :online="online" :report-url="reportUrl" :report-email-url="reportEmailUrl" :station-path="customStation ? '' : stationUrl" :title="nowPlayingTitle" :artist="nowPlayingArtist" :artwork="nowPlayingArtwork" :station-name="streamName" :status="playerStatus" :playing="playing" :waiting="waiting" :playable="canStartPlayback" :favorite="favoriteActive" :favorite-enabled="!customStation" :error="streamError" :can-navigate="canNavigateStations" :previous-label="previousStationLabel" :next-label="nextStationLabel" :sleep-remaining="sleepRemaining" :sleep-items="sleepMenuItems" :source-items="sourceMenuItems" :quality-items="hasQualityControl ? qualityMenuItems : []" :quality-label="qualityShortLabel" :diagnostics="recoveryDiagnostics" :lyrics-available="lyricsAvailable" :next-title="song?.nextMedia?.title" :next-artist="song?.nextMedia?.artists" :next-station-title="nextStation?.title" @close="nowPlayingOpen = false" @favorite="toggleFavorite" @previous="navigateStation(-1)" @next="navigateStation(1)" @toggle="playing || waiting ? onPause() : onPlay()" @retry="retryCurrentSource" @queue="deferPlayerAction('queue')" @lyrics="deferPlayerAction('lyrics')" />
     </template>
   </UModal>
 </template>
@@ -188,6 +191,7 @@ import { createListeningDurationClock, shouldResumeListeningAfterRestore } from 
 import { usePlaybackStore } from "~/stores/playback";
 import { useListenerPreferencesStore } from "~/stores/listenerPreferences";
 import { shouldReconnectToLive, safeLiveSyncPosition } from "~/utils/listener-preferences.mjs";
+import { hasVerifiedQualityOptions, rankPlaybackSourcesByQuality, selectHlsAdaptivePlan } from "~/utils/station-quality.mjs";
 import { usesSystemVolumeControls } from "~/utils/mobile-volume.mjs";
 import type { RadioSource, RadioStationOption } from "~/types/radio";
 import {
@@ -427,17 +431,23 @@ const RECONNECT_BASE_DELAY = 1200;
 let hlsNetworkRecoveryCount = 0;
 let hlsMediaRecoveryCount = 0;
 
+const hlsLevelBitrates = ref<Array<{ bitrate?: number }>>([]);
 const sourceList = computed<RadioSource[]>(() => {
   const candidates =
     Array.isArray(props.streamUrls) && props.streamUrls.length
       ? props.streamUrls
       : [props.streamUrl];
 
-  return buildPlaybackSources(
+  const ordered = rankPlaybackSourcesByQuality(
     candidates.filter(
       (source): source is RadioSource =>
         Boolean(source && String(source.src || "").trim()),
     ),
+    preferences.streamQuality,
+  ) as RadioSource[];
+
+  return buildPlaybackSources(
+    ordered,
     runtimeConfig.public.corsServer,
   ) as RadioSource[];
 });
@@ -475,13 +485,43 @@ const recoveryDiagnostics = computed(() => buildRecoveryDiagnostics({
   t,
 }));
 
-const sourceMenuItems = computed(() => sourceList.value.map((source, index) => ({
-  label: `${index + 1}. ${sourceName(source, index)} · ${sourceFormat(source)}`,
-  description: source.proxied ? t('player.proxy') : sourceHost(source),
-  type: 'checkbox' as const,
-  checked: index === activeSourceIndex.value,
-  onSelect: () => selectSource(index),
-})));
+const sourceMenuItems = computed(() => sourceList.value.map((source, index) => {
+  const host = source.proxied ? t('player.proxy') : sourceHost(source);
+  return {
+    label: `${index + 1}. ${sourceName(source, index)} · ${sourceFormat(source)}`,
+    description: source.bitrateKbps ? `${host} · ${t('station_technical.kbps', { count: source.bitrateKbps })}` : host,
+    type: 'checkbox' as const,
+    checked: index === activeSourceIndex.value,
+    onSelect: () => selectSource(index),
+  };
+}));
+
+const hasQualityControl = computed(() => hasVerifiedQualityOptions(sourceList.value, hlsLevelBitrates.value));
+const qualityShortLabel = computed(() => {
+  if (preferences.streamQuality === 'data-saver') return t('listener_settings.quality_short_saver');
+  if (preferences.streamQuality === 'highest') return t('listener_settings.quality_short_highest');
+  return t('listener_settings.quality_short_auto');
+});
+const qualityMenuItems = computed(() => [
+  {
+    label: t('listener_settings.quality_auto'),
+    type: 'checkbox' as const,
+    checked: preferences.streamQuality === 'auto',
+    onSelect: () => preferences.setStreamQuality('auto'),
+  },
+  {
+    label: t('listener_settings.quality_data_saver'),
+    type: 'checkbox' as const,
+    checked: preferences.streamQuality === 'data-saver',
+    onSelect: () => preferences.setStreamQuality('data-saver'),
+  },
+  {
+    label: t('listener_settings.quality_highest'),
+    type: 'checkbox' as const,
+    checked: preferences.streamQuality === 'highest',
+    onSelect: () => preferences.setStreamQuality('highest'),
+  },
+]);
 
 const activeSourceName = computed(() =>
   sourceName(
@@ -560,6 +600,7 @@ const ensureHls = createRetryableHlsLoader(() => import("hls.js"));
 
 const destroyHls = (): void => {
   hlsSongBuffer.clear();
+  hlsLevelBitrates.value = [];
   detachNativeHlsMetadata?.();
   detachNativeHlsMetadata = null;
   if (!hlsInstance) return;
@@ -831,8 +872,25 @@ const configureHlsSource = async (
     hlsInstance.loadSource(source.src);
   });
 
+  const applyHlsQualityCap = (): void => {
+    if (!hlsInstance) return;
+    const plan = selectHlsAdaptivePlan(hlsInstance.levels, preferences.streamQuality);
+    if (!plan.multiLevel) return;
+    hlsInstance.autoLevelCapping = plan.autoLevelCapping;
+    if (plan.nextLevel >= 0 && hlsInstance.nextLevel !== plan.nextLevel) {
+      hlsInstance.nextLevel = plan.nextLevel;
+    } else if (preferences.streamQuality === 'auto' && hlsInstance.nextLevel !== -1) {
+      hlsInstance.nextLevel = -1;
+    }
+  };
+
   hlsInstance.on(Hls.Events.MANIFEST_PARSED, () => {
     if (version !== sourceVersion) return;
+
+    hlsLevelBitrates.value = Array.isArray(hlsInstance?.levels)
+      ? hlsInstance.levels.map((level: any) => ({ bitrate: Number(level?.bitrate) || 0 }))
+      : [];
+    applyHlsQualityCap();
 
     clearReconnectTimer();
     streamError.value = false;
