@@ -44,7 +44,7 @@ test("visible navigation, player, search and chat copy use localized keys", asyn
     "components/search/Box.vue": ["search.unavailable"],
     "components/player/Queue.vue": ["player.sidebar_label", "player.live"],
     "components/player/Playlist.vue": ["player.live"],
-    "components/player/Player.vue": ["player.primary_source", "player.alternative_source", "player.source_number"],
+    "utils/player-source-metadata.mjs": ["player.primary_source", "player.alternative_source", "player.source_number"],
     "components/panel/Chat.vue": ["chat.greeting", "chat.send"],
     "pages/[area]/[country]/index.vue": ["seo.country_title", "seo.country_description", "panel.station_count"],
     "pages/[area]/[country]/[station].vue": ["seo.station_title", "seo.station_description", "player.live"],
