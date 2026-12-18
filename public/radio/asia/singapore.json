@@ -6,7 +6,13 @@
     "cros": false,
     "stream": "https://22903.live.streamtheworld.com/YES933_SC?dist=radiosingapor",
     "features": "/img/asia/singapore/yes-933.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/yes-933?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/yes-933?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "provenance": "http-content-type",
+      "checkedAt": "2026-12-18T07:08:59.615Z"
+    }
   },
   "love-972": {
     "title": "LOVE 97.2FM",
@@ -16,7 +22,14 @@
     "cros": false,
     "stream": "https://22893.live.streamtheworld.com/LOVE972FMAAC.aac?dist=radiosingapore",
     "features": "/img/asia/singapore/love-972.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/love-972?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/love-972?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:58.584Z"
+    }
   },
   "class-95": {
     "title": "Radio Class 95",
@@ -26,7 +39,14 @@
     "cros": false,
     "stream": "https://22903.live.streamtheworld.com/CLASS95AAC_SC",
     "features": "/img/asia/singapore/class-95.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/class-95?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/class-95?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:58.211Z"
+    }
   },
   "987fm": {
     "title": "Radio 987 FM",
@@ -36,7 +56,14 @@
     "cros": false,
     "stream": "https://22903.live.streamtheworld.com/987FMAAC.aac?dist=radiosingapore",
     "features": "/img/asia/singapore/987fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/987fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/987fm?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:58.225Z"
+    }
   },
   "capital-958": {
     "title": "Radio Capital",
@@ -46,7 +73,14 @@
     "cros": false,
     "stream": "https://22893.live.streamtheworld.com/CAPITAL958FMAAC.aac?dist=radiosingapore",
     "features": "/img/asia/singapore/capital-958.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/capital-958?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/capital-958?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:58.416Z"
+    }
   },
   "gold-90-5-fm": {
     "title": "Radio Gold",
@@ -56,7 +90,14 @@
     "cros": false,
     "stream": "https://19183.live.streamtheworld.com/GOLD905AAC.aac?dist=radiosingapore",
     "features": "/img/asia/singapore/gold-90-5-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/gold-90-5-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/gold-90-5-fm?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:58.997Z"
+    }
   },
   "one-fm": {
     "title": "One FM",
@@ -71,29 +112,64 @@
       {
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913AAC_SC",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "HE-AAC",
+          "bitrateKbps": 64,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:01.777Z"
+        }
       },
       {
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:03.463Z"
+        }
       },
       {
         "url": "https://22243.live.streamtheworld.com/ONE_FM_913AAC_SC",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "HE-AAC",
+          "bitrateKbps": 64,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:04.611Z"
+        }
       },
       {
         "url": "https://22283.live.streamtheworld.com/ONE_FM_913_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:05.454Z"
+        }
       },
       {
         "url": "https://23743.live.streamtheworld.com/ONE_FM_913_SC",
         "type": "audio/mpeg",
         "cros": false
       }
-    ]
+    ],
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:00.029Z"
+    }
   },
   "oli": {
     "title": "Radio Oli",
@@ -103,7 +179,14 @@
     "cros": false,
     "stream": "https://22893.live.streamtheworld.com/OLI968FMAAC.aac?dist=radiosingapore",
     "features": "/img/asia/singapore/oli.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/oli?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/oli?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:58.461Z"
+    }
   },
   "ria": {
     "title": "Radio Ria",
@@ -113,7 +196,14 @@
     "cros": false,
     "stream": "https://22893.live.streamtheworld.com/RIA897FMAAC.aac?dist=radiosingapore",
     "features": "/img/asia/singapore/ria.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/ria?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/ria?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:59.081Z"
+    }
   },
   "kiss92": {
     "title": "Radio Kiss92",
@@ -123,7 +213,14 @@
     "cros": false,
     "stream": "https://22283.live.streamtheworld.com/KISS_92AAC_SC",
     "features": "/img/asia/singapore/kiss92.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/kiss92?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/kiss92?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:59.469Z"
+    }
   },
   "ufm-1003": {
     "title": "Radio UFM",
@@ -138,29 +235,64 @@
       {
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC_SC",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "HE-AAC",
+          "bitrateKbps": 64,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:02.205Z"
+        }
       },
       {
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:03.832Z"
+        }
       },
       {
         "url": "https://28093.live.streamtheworld.com/UFM_1003AAC_SC",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "HE-AAC",
+          "bitrateKbps": 64,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:05.049Z"
+        }
       },
       {
         "url": "https://27223.live.streamtheworld.com/UFM_1003_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:06.393Z"
+        }
       },
       {
         "url": "https://23743.live.streamtheworld.com/UFM_1003_SC",
         "type": "audio/mpeg",
         "cros": false
       }
-    ]
+    ],
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:00.235Z"
+    }
   },
   "warna": {
     "title": "Radio Warna",
@@ -170,7 +302,14 @@
     "cros": false,
     "stream": "https://22903.live.streamtheworld.com/WARNA942FMAAC.aac?dist=radiosingapore",
     "features": "/img/asia/singapore/warna.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/warna?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/warna?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:59.187Z"
+    }
   },
   "883-jia": {
     "title": "Radio 88.3JIA",
@@ -180,7 +319,14 @@
     "cros": false,
     "stream": "https://22283.live.streamtheworld.com/883JIAAAC_SC",
     "features": "/img/asia/singapore/883-jia.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/883-jia?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/883-jia?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 96,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:59.570Z"
+    }
   },
   "883-jia-web-hits": {
     "title": "Radio 88.3JIA",
@@ -190,7 +336,14 @@
     "cros": false,
     "stream": "https://22253.live.streamtheworld.com/883JIA_SC",
     "features": "/img/asia/singapore/88-3jia-web-hits.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/88-3jia-web-hits?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/88-3jia-web-hits?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 96,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:00.450Z"
+    }
   },
   "883-jia-k-pop": {
     "title": "Radio 88.3JIA",
@@ -200,7 +353,14 @@
     "cros": false,
     "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/JIA_KPOP_S01.mp3",
     "features": "/img/asia/singapore/88-3jia-k-pop.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/88-3jia-k-pop?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/88-3jia-k-pop?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 96,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:01.266Z"
+    }
   },
   "symphony": {
     "title": "Radio Symphony",
@@ -210,7 +370,14 @@
     "cros": false,
     "stream": "https://22893.live.streamtheworld.com/SYMPHONY924AAC.aac?dist=radiosingapore",
     "features": "/img/asia/singapore/symphony.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/symphony?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/symphony?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:59.962Z"
+    }
   },
   "cna938": {
     "title": "Radio CNA938",
@@ -220,7 +387,14 @@
     "cros": false,
     "stream": "https://22903.live.streamtheworld.com/938NOWAAC.aac?dist=radiosingapore",
     "features": "/img/asia/singapore/cna938.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/cna938?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/cna938?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:00.307Z"
+    }
   },
   "power": {
     "title": "Power 98 Love Songs",
@@ -231,7 +405,14 @@
     "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/POWER98_LOVESONGS_SC",
     "features": "/img/asia/singapore/power.png",
     "schedule": "https://api.webrad.io/data/playlist/66/power?time=",
-    "favorite": true
+    "favorite": true,
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 96,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:01.931Z"
+    }
   },
   "power-98-raw": {
     "title": "Power 98 Raw",
@@ -285,29 +466,64 @@
       {
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893AAC_SC",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "HE-AAC",
+          "bitrateKbps": 64,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:04.637Z"
+        }
       },
       {
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:06.187Z"
+        }
       },
       {
         "url": "https://22243.live.streamtheworld.com/MONEY_893AAC_SC",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "HE-AAC",
+          "bitrateKbps": 64,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:07.290Z"
+        }
       },
       {
         "url": "https://28093.live.streamtheworld.com/MONEY_893_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:08.258Z"
+        }
       },
       {
         "url": "https://23683.live.streamtheworld.com/MONEY_893_SC",
         "type": "audio/mpeg",
         "cros": false
       }
-    ]
+    ],
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:02.946Z"
+    }
   },
   "973fm": {
     "title": "Radio 973 FM",
@@ -317,7 +533,14 @@
     "cros": false,
     "stream": "https://c16.radioboss.fm:18115/stream",
     "features": "/img/asia/singapore/973fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/973fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/973fm?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:01.932Z"
+    }
   },
   "bible-witness-web": {
     "title": "Bible Witness Web Radio",
@@ -342,14 +565,26 @@
       {
         "url": "https://api.cobrasoftwares.in/api/radio/public/stations/b899c83d-46fe-4f85-9b59-db89eb9f8eee/listen?tenant_id=1d8d0fa4-a69e-45e9-b4e5-8e78bd3e202d&mount=%2Fmp3&portal_host=live.nagafm.in&t=1792572108432",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "provenance": "http-content-type",
+          "checkedAt": "2026-12-18T07:09:03.670Z"
+        }
       },
       {
         "url": "https://rdopanel.cobrasoftwares.org:1065/stream",
         "type": "audio/mpeg",
         "cros": false
       }
-    ]
+    ],
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "provenance": "http-content-type",
+      "checkedAt": "2026-12-18T07:09:02.561Z"
+    }
   },
   "ccn-cyprus-chinese": {
     "title": "CCN Cyprus Chinese Radio Tv",
@@ -374,14 +609,28 @@
       {
         "url": "https://ssl.geckohost.nz/proxy/bjorn?mp=/stream",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:04.005Z"
+        }
       },
       {
         "url": "https://bjornfalcon-gecko.radioca.st/autodj",
         "type": "audio/mpeg",
         "cros": false
       }
-    ]
+    ],
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:03.021Z"
+    }
   },
   "orion-station": {
     "title": "Orion Station",
@@ -401,7 +650,14 @@
     "cros": false,
     "stream": "https://22283.live.streamtheworld.com/HAO_963AAC_SC",
     "features": "/img/asia/singapore/96-3hao.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/96-3hao?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/96-3hao?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:02.942Z"
+    }
   },
   "predication": {
     "title": "Radio Prédication",
@@ -421,7 +677,15 @@
     "cros": true,
     "stream": "http://xradio.zone:9420/stream",
     "features": "/img/asia/singapore/xradio.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/xradio?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/xradio?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:03.181Z"
+    }
   },
   "chutney": {
     "title": "Radio Chutney",
@@ -431,7 +695,14 @@
     "cros": false,
     "stream": "https://streamer.radio.co/sf30c61bda/listen",
     "features": "/img/asia/singapore/chutney.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/chutney?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/chutney?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 192,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:05.090Z"
+    }
   },
   "18-9-rsfm": {
     "title": "18.9 RSFM Singapore",
@@ -463,12 +734,26 @@
       {
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AXR_SINGAPORE_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:07.592Z"
+        }
       },
       {
         "url": "https://28103.live.streamtheworld.com/AXR_SINGAPORE_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:08.949Z"
+        }
       },
       {
         "url": "https://23743.live.streamtheworld.com/AXRAAC_SC",
@@ -476,7 +761,14 @@
         "cros": false
       }
     ],
-    "signal": "Stream"
+    "signal": "Stream",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 96,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:05.848Z"
+    }
   },
   "88-3jia-k-pop": {
     "title": "88.3JIA K-Pop",
@@ -489,26 +781,61 @@
       {
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JIA_KPOP_S01AAC_SC",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "HE-AAC",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:08.231Z"
+        }
       },
       {
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JIA_KPOP_S01_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:09.629Z"
+        }
       },
       {
         "url": "https://22283.live.streamtheworld.com/JIA_KPOP_S01AAC_SC",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "HE-AAC",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:10.576Z"
+        }
       },
       {
         "url": "https://22273.live.streamtheworld.com/JIA_KPOP_S01_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:11.780Z"
+        }
       }
     ],
     "features": "/img/asia/singapore/88-3jia-k-pop.png",
-    "source": "instant-audio"
+    "source": "instant-audio",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 96,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:06.562Z"
+    }
   },
   "88-3jia-web-hits": {
     "title": "88.3JIA Web Hits",
@@ -521,15 +848,36 @@
       {
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/883JIA_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:08.545Z"
+        }
       },
       {
         "url": "https://27253.live.streamtheworld.com/883JIA_SC",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 96,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:09:09.902Z"
+        }
       }
     ],
     "features": "/img/asia/singapore/88-3jia-web-hits.png",
-    "source": "instant-audio"
+    "source": "instant-audio",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 96,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:09:06.973Z"
+    }
   }
 }

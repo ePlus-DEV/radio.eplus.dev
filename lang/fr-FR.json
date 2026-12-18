@@ -286,7 +286,13 @@
     "category": "Catégorie",
     "language": "Langue",
     "homepage": "Site web",
-    "homepage_catalog": "Lien indiqué dans le catalogue (non vérifié)"
+    "homepage_catalog": "Lien indiqué dans le catalogue (non vérifié)",
+    "verified_badge": "Flux vérifié",
+    "verified_hls": "Vérifié depuis le manifeste de lecture",
+    "verified_icy": "Vérifié depuis les en-têtes du serveur",
+    "verified_http": "Vérifié depuis la réponse audio en direct",
+    "verified_disclaimer": "Les détails mesurés reflètent la réponse du serveur à l’horodatage ci-dessus ; la disponibilité en direct peut varier.",
+    "last_checked": "Dernière vérification"
   },
   "collections": {
     "title": "Collections",

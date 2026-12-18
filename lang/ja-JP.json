@@ -286,7 +286,13 @@
     "category": "ジャンル",
     "language": "言語",
     "homepage": "ウェブサイト",
-    "homepage_catalog": "カタログ掲載のリンク（未検証）"
+    "homepage_catalog": "カタログ掲載のリンク（未検証）",
+    "verified_badge": "検証済みストリーム",
+    "verified_hls": "配信マニフェストから確認済み",
+    "verified_icy": "配信サーバーヘッダーから確認済み",
+    "verified_http": "ライブ音声レスポンスから確認済み",
+    "verified_disclaimer": "測定値は上記確認時刻時点のサーバー応答に基づきます。実際の配信状況は変動する場合があります。",
+    "last_checked": "最終確認"
   },
   "collections": {
     "title": "コレクション",

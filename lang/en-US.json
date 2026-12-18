@@ -286,7 +286,13 @@
     "category": "Category",
     "language": "Language",
     "homepage": "Website",
-    "homepage_catalog": "Listed in catalog (not independently verified)"
+    "homepage_catalog": "Listed in catalog (not independently verified)",
+    "verified_badge": "Verified stream",
+    "verified_hls": "Verified from playlist manifest",
+    "verified_icy": "Verified from stream server headers",
+    "verified_http": "Verified from live audio response",
+    "verified_disclaimer": "Measured details reflect the server response at the check time above; live availability can still change.",
+    "last_checked": "Last checked"
   },
   "collections": {
     "title": "Collections",

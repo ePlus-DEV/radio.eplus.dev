@@ -69,7 +69,14 @@
     "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
     "cros": false,
     "stream": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
-    "features": "/img/europe/united-kingdom/bbc-world-service.png"
+    "features": "/img/europe/united-kingdom/bbc-world-service.png",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 56,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:18.806Z"
+    }
   },
   "bbc-asian": {
     "title": "BBC Radio Asian Network",
@@ -120,17 +127,38 @@
       {
         "url": "https://media-ssl.musicradio.com/ClassicFM",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "AAC",
+          "bitrateKbps": 48,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:08:18.865Z"
+        }
       },
       {
         "url": "https://media-ice.musicradio.com/ClassicFMMP3",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 128,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:08:19.546Z"
+        }
       },
       {
         "url": "https://media-ice.musicradio.com/ClassicFM",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "AAC",
+          "bitrateKbps": 48,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:08:20.151Z"
+        }
       },
       {
         "url": "http://vis.media-ice.musicradio.com/ClassicFMMP3",
@@ -138,7 +166,14 @@
         "cros": true
       }
     ],
-    "signal": "100.0 FM"
+    "signal": "100.0 FM",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:18.265Z"
+    }
   },
   "capital-fm": {
     "title": "Capital FM",
@@ -148,7 +183,14 @@
     "cros": true,
     "stream": "http://media-ice.musicradio.com/Capital",
     "features": "/img/europe/united-kingdom/capital.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/capital?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/capital?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:18.060Z"
+    }
   },
   "heart-uk": {
     "title": "Heart UK",
@@ -159,7 +201,14 @@
     "stream": "https://media-ssl.musicradio.com/HeartUK",
     "features": "/img/europe/united-kingdom/heart.png",
     "schedule": "https://api.webrad.io/data/playlist/42/heart?time=",
-    "favorite": true
+    "favorite": true,
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:18.318Z"
+    }
   },
   "virgin": {
     "title": "Virgin Radio",
@@ -173,15 +222,33 @@
       {
         "url": "https://virgin.live.stream.broadcasting.news/stream",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "provenance": "http-content-type",
+          "checkedAt": "2026-12-18T07:08:21.068Z"
+        }
       },
       {
         "url": "https://radio.virginradio.co.uk/stream",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "provenance": "http-content-type",
+          "checkedAt": "2026-12-18T07:08:23.577Z"
+        }
       }
     ],
-    "signal": "Stream"
+    "signal": "Stream",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "provenance": "http-content-type",
+      "checkedAt": "2026-12-18T07:08:19.779Z"
+    }
   },
   "1mix": {
     "title": "1 Mix EDM",
@@ -191,7 +258,15 @@
     "cros": true,
     "stream": "http://fr1.1mix.co.uk:8060/320",
     "features": "/img/europe/united-kingdom/1mix.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/1mix?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/1mix?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 320,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:19.031Z"
+    }
   },
   "smooth": {
     "title": "Smooth Radio",
@@ -201,7 +276,14 @@
     "cros": false,
     "stream": "https://media-ice.musicradio.com/SmoothUKMP3",
     "features": "/img/europe/united-kingdom/smooth.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/smooth?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/smooth?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:19.010Z"
+    }
   },
   "rinse-fm": {
     "title": "Rinse FM",
@@ -215,7 +297,14 @@
       {
         "url": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
         "type": "audio/aac",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "AAC",
+          "codec": "HE-AAC",
+          "bitrateKbps": 128,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:08:21.295Z"
+        }
       },
       {
         "url": "https://streamer-uk.rinse.fm:8443/stream",
@@ -223,7 +312,14 @@
         "cros": false
       }
     ],
-    "signal": "106.8 FM"
+    "signal": "106.8 FM",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:20.186Z"
+    }
   },
   "radio-x": {
     "title": "Radio X",
@@ -233,7 +329,14 @@
     "cros": false,
     "stream": "https://media-ice.musicradio.com/RadioXLondonMP3",
     "features": "/img/europe/united-kingdom/radio-x.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/x?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/x?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:19.667Z"
+    }
   },
   "absolute": {
     "title": "Absolute Radio",
@@ -262,7 +365,15 @@
     "cros": true,
     "stream": "http://sc6.radiocaroline.net:8040/stream/1/",
     "features": "/img/europe/united-kingdom/caroline.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/caroline?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/caroline?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:20.517Z"
+    }
   },
   "kiss-london": {
     "title": "KISS (London)",
@@ -289,7 +400,14 @@
     "cros": false,
     "stream": "https://s2.xrad.io:9596/stream/1/",
     "features": "/img/europe/united-kingdom/more-worthing.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/more-worthing?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/more-worthing?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:21.814Z"
+    }
   },
   "manx": {
     "title": "Manx Radio",
@@ -299,7 +417,14 @@
     "cros": false,
     "stream": "https://listen-manxradio.sharp-stream.com/manxradioam.aac",
     "features": "/img/europe/united-kingdom/manx.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/manx?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/manx?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 96,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:23.382Z"
+    }
   },
   "kane-fm": {
     "title": "Kane FM (London)",
@@ -308,7 +433,13 @@
     "url": "https://www.kanefm.com/",
     "cros": false,
     "stream": "https://stream.kanefm.com:10375/listen",
-    "features": "/img/europe/united-kingdom/kane-fm.png"
+    "features": "/img/europe/united-kingdom/kane-fm.png",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "provenance": "http-content-type",
+      "checkedAt": "2026-12-18T07:08:22.967Z"
+    }
   },
   "sunshine-hereford": {
     "title": "Sunshine Radio",
@@ -326,7 +457,14 @@
     "cros": false,
     "stream": "https://radio.talksport.com/stream",
     "features": "/img/europe/united-kingdom/talksport.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/talksport?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/talksport?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 63,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:24.877Z"
+    }
   },
   "william-hill-racing": {
     "title": "William Hill Racing Radio",
@@ -335,7 +473,14 @@
     "cros": false,
     "stream": "https://betamg-i.akamaihd.net/hls/live/513429/willhill/racingradio/playlist.m3u8",
     "features": "/img/europe/united-kingdom/william-hill-racing.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/william-hill-racing?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/william-hill-racing?time=",
+    "technical": {
+      "format": "HLS",
+      "codec": "AAC",
+      "bitrateKbps": 90,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:23.705Z"
+    }
   },
   "sheffield": {
     "title": "Sheffield Live",
@@ -343,7 +488,15 @@
     "url": "https://web.sheffieldlive.org/",
     "cros": true,
     "stream": "http://live.sheffieldlive.org:8000/stream/1/",
-    "features": "/img/europe/united-kingdom/sheffield.png"
+    "features": "/img/europe/united-kingdom/sheffield.png",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:23.591Z"
+    }
   },
   "1xtra": {
     "title": "BBC Radio 1 Xtra",
@@ -367,7 +520,15 @@
       {
         "url": "https://listen-nation.sharp-stream.com/solarhigh.mp3",
         "type": "audio/mpeg",
-        "cros": false
+        "cros": false,
+        "technical": {
+          "format": "MP3",
+          "codec": "MP3",
+          "bitrateKbps": 256,
+          "sampleRateHz": 44100,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-18T07:08:26.887Z"
+        }
       },
       {
         "url": "https://strm5.radiostreamer.co.uk/proxy/mp3high22?mp=/stream/1/",
@@ -375,7 +536,15 @@
         "cros": false
       }
     ],
-    "signal": "Stream"
+    "signal": "Stream",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 256,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:25.481Z"
+    }
   },
   "choice-london": {
     "title": "Capital Xtra (London)",
@@ -385,7 +554,14 @@
     "cros": false,
     "stream": "https://media-ice.musicradio.com/CapitalXTRALondonMP3",
     "features": "/img/europe/united-kingdom/choice-london.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/choice-london?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/choice-london?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:24.252Z"
+    }
   },
   "bbc-glasgow": {
     "title": "BBC Radio Scotland (Glasgow)",
@@ -421,7 +597,14 @@
     "url": "https://talkradio.co.uk",
     "cros": false,
     "stream": "https://radio.talkradio.co.uk/stream",
-    "features": "/img/europe/united-kingdom/talk.png"
+    "features": "/img/europe/united-kingdom/talk.png",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 63,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:26.440Z"
+    }
   },
   "fun-radio-uk": {
     "title": "Fun Kids",
@@ -431,7 +614,14 @@
     "cros": false,
     "stream": "https://listen-funkids.sharp-stream.com/funkids.mp3",
     "features": "/img/europe/united-kingdom/fun-radio-uk.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/fun-radio-uk?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/fun-radio-uk?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:26.437Z"
+    }
   },
   "sanskar-leicester": {
     "title": "Sanskar Radio (Leicester)",
@@ -441,7 +631,14 @@
     "cros": false,
     "stream": "https://radio.canstream.co.uk:8024/live.mp3",
     "features": "/img/europe/united-kingdom/sanskar-leicester.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/sanskar-leicester?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/sanskar-leicester?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:25.997Z"
+    }
   },
   "island": {
     "title": "Island FM",
@@ -451,7 +648,13 @@
     "cros": false,
     "stream": "https://n07a-eu.rcs.revma.com/epatpyebanzuv",
     "features": "/img/europe/united-kingdom/island.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/island?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/island?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "provenance": "http-content-type",
+      "checkedAt": "2026-12-18T07:08:26.466Z"
+    }
   },
   "serenade-radio": {
     "title": "Serenade Radio",
@@ -460,7 +663,15 @@
     "cros": true,
     "stream": "http://4534.cloudrad.io:8284/stream/1/",
     "features": "/img/europe/united-kingdom/serenade-radio.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/serenade-radio?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/serenade-radio?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 192,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:26.809Z"
+    }
   },
   "greatest-hits-harrogate": {
     "title": "Greatest Hits Radio (Harrogate and the Yorkshire Dales)",
@@ -486,7 +697,14 @@
     "cros": false,
     "stream": "https://media-ice.musicradio.com/LBCLondonMP3",
     "features": "/img/europe/united-kingdom/lbc.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/lbc?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/lbc?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:27.084Z"
+    }
   },
   "more-hastings": {
     "title": "More Radio (Hastings)",
@@ -495,7 +713,14 @@
     "cros": false,
     "stream": "https://s2.xrad.io:9592/stream/1/",
     "features": "/img/europe/united-kingdom/more-hastings.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/more-hastings?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/more-hastings?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:27.399Z"
+    }
   },
   "hayes-fm": {
     "title": "Radio Hayes",
@@ -503,7 +728,15 @@
     "url": "https://hayesfm.co.uk/",
     "cros": false,
     "stream": "https://s19.myradiostream.com/8026/stream/1/",
-    "features": "/img/europe/united-kingdom/hayes-fm.png"
+    "features": "/img/europe/united-kingdom/hayes-fm.png",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:28.562Z"
+    }
   },
   "absolute-aberdeen": {
     "title": "Absolute Radio (Aberdeen)",
@@ -520,7 +753,14 @@
     "cros": false,
     "stream": "https://stream3.hippynet.co.uk/stream/mearnsfm",
     "features": "/img/europe/united-kingdom/mearns-stonehaven.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/mearns-stonehaven?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/mearns-stonehaven?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:27.943Z"
+    }
   },
   "original-aberdeen": {
     "title": "Original 106 Aberdeen (Durris)",
@@ -529,7 +769,14 @@
     "cros": false,
     "stream": "https://listen-original.sharp-stream.com/original106.mp3",
     "features": "/img/europe/united-kingdom/original-aberdeen.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/original-aberdeen?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/original-aberdeen?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:29.039Z"
+    }
   },
   "shmu-aberdeen": {
     "title": "Shmu FM (Aberdeen)",
@@ -537,7 +784,14 @@
     "url": "http://www.shmu.org.uk/",
     "cros": true,
     "stream": "http://stream.shmu.org.uk:8000/shmufm_high.mp3",
-    "features": "/img/europe/united-kingdom/shmu-aberdeen.png"
+    "features": "/img/europe/united-kingdom/shmu-aberdeen.png",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:27.835Z"
+    }
   },
   "talk-aberdeen": {
     "title": "Talk Sport UK (Aberdeen)",
@@ -545,7 +799,14 @@
     "url": "https://talksport.com/",
     "cros": false,
     "stream": "https://radio.talksport.com/stream",
-    "features": "/img/europe/united-kingdom/talk-aberdeen.png"
+    "features": "/img/europe/united-kingdom/talk-aberdeen.png",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 63,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:29.092Z"
+    }
   },
   "blast-belfast": {
     "title": "Blast FM (Belfast)",
@@ -553,7 +814,14 @@
     "url": "http://blast106.com/",
     "cros": true,
     "stream": "http://radiocentre.duckdns.org:8000/blast",
-    "features": "/img/europe/united-kingdom/blast-belfast.png"
+    "features": "/img/europe/united-kingdom/blast-belfast.png",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:28.602Z"
+    }
   },
   "bbc-world-service-instant-audio": {
     "title": "BBC World Service",
@@ -563,7 +831,14 @@
     "cros": true,
     "stream": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
     "features": "/img/europe/united-kingdom/bbc-world-service.png",
-    "source": "radio-browser:98adecf7-2683-4408-9be7-02d3f9098eb8"
+    "source": "radio-browser:98adecf7-2683-4408-9be7-02d3f9098eb8",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 56,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:29.661Z"
+    }
   },
   "classic-fm-uk": {
     "title": "Classic FM UK",
@@ -573,7 +848,14 @@
     "cros": true,
     "stream": "http://ice-the.musicradio.com/ClassicFMMP3",
     "features": "/img/europe/united-kingdom/classic-fm-uk.png",
-    "source": "radio-browser:96063f25-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:96063f25-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:28.430Z"
+    }
   },
   "lbc-radio": {
     "title": "LBC Radio",
@@ -583,7 +865,14 @@
     "cros": true,
     "stream": "http://media-sov.musicradio.com/LBC973MP3Low",
     "features": "/img/europe/united-kingdom/lbc-radio.png",
-    "source": "radio-browser:9614bbb6-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:9614bbb6-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:28.829Z"
+    }
   },
   "capital-fm-london": {
     "title": "Capital FM London",
@@ -593,7 +882,14 @@
     "cros": true,
     "stream": "http://media-ice.musicradio.com/CapitalMP3",
     "features": "/img/europe/united-kingdom/capital-fm-london.jpg",
-    "source": "radio-browser:96200095-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:96200095-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:28.854Z"
+    }
   },
   "heart-80s": {
     "title": "Heart 80s",
@@ -603,7 +899,14 @@
     "cros": false,
     "stream": "https://media-ssl.musicradio.com/Heart80sMP3",
     "features": "/img/europe/united-kingdom/heart-80s.png",
-    "source": "radio-browser:c4077677-dc2f-11e9-a8ba-52543be04c81"
+    "source": "radio-browser:c4077677-dc2f-11e9-a8ba-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:29.257Z"
+    }
   },
   "heart-london-106-2-mp3": {
     "title": "Heart London 106.2 [MP3]",
@@ -613,7 +916,14 @@
     "cros": true,
     "stream": "http://ice-sov.musicradio.com/HeartLondonMP3",
     "features": "/img/europe/united-kingdom/heart-london-106-2-mp3.webp",
-    "source": "radio-browser:9608ade8-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:9608ade8-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:29.353Z"
+    }
   },
   "lbc-uk": {
     "title": "LBC UK",
@@ -623,7 +933,14 @@
     "cros": true,
     "stream": "http://media-ice.musicradio.com/LBCUK",
     "features": "/img/europe/united-kingdom/lbc-uk.webp",
-    "source": "radio-browser:6efe216d-bf7e-11e9-8502-52543be04c81"
+    "source": "radio-browser:6efe216d-bf7e-11e9-8502-52543be04c81",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:29.234Z"
+    }
   },
   "tmm-1": {
     "title": "TMM 1",
@@ -633,7 +950,15 @@
     "cros": false,
     "stream": "https://listen-msmn.sharp-stream.com/nme1.mp3",
     "features": "/img/europe/united-kingdom/tmm-1.webp",
-    "source": "radio-browser:9619e7d7-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:9619e7d7-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:30.950Z"
+    }
   },
   "lbc-london-national-stream": {
     "title": "LBC London (National stream)",
@@ -643,7 +968,14 @@
     "cros": true,
     "stream": "http://media-ice.musicradio.com/LBCUKMP3Low",
     "features": "/img/europe/united-kingdom/lbc-london-national-stream.png",
-    "source": "radio-browser:963ad02f-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:963ad02f-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:29.535Z"
+    }
   },
   "heart-70s": {
     "title": "Heart 70s",
@@ -653,7 +985,14 @@
     "cros": false,
     "stream": "https://media-ssl.musicradio.com/Heart70sMP3",
     "features": "/img/europe/united-kingdom/heart-70s.png",
-    "source": "radio-browser:e7205cd4-dc30-11e9-a8ba-52543be04c81"
+    "source": "radio-browser:e7205cd4-dc30-11e9-a8ba-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:29.779Z"
+    }
   },
   "gold": {
     "title": "Gold",
@@ -663,7 +1002,14 @@
     "cros": false,
     "stream": "https://media-ssl.musicradio.com/GoldMP3",
     "features": "/img/europe/united-kingdom/gold.png",
-    "source": "radio-browser:0a1e0bb0-dc37-11e9-a8ba-52543be04c81"
+    "source": "radio-browser:0a1e0bb0-dc37-11e9-a8ba-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:29.902Z"
+    }
   },
   "smooth-chill": {
     "title": "Smooth Chill",
@@ -673,7 +1019,14 @@
     "cros": false,
     "stream": "https://media-ssl.musicradio.com/ChillMP3",
     "features": "/img/europe/united-kingdom/smooth-chill.png",
-    "source": "radio-browser:478fd7f4-dc36-11e9-a8ba-52543be04c81"
+    "source": "radio-browser:478fd7f4-dc36-11e9-a8ba-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:29.904Z"
+    }
   },
   "heart-dance": {
     "title": "Heart Dance",
@@ -683,7 +1036,14 @@
     "cros": false,
     "stream": "https://media-ssl.musicradio.com/HeartDanceMP3",
     "features": "/img/europe/united-kingdom/heart-dance.png",
-    "source": "radio-browser:fa76f16f-dc31-11e9-a8ba-52543be04c81"
+    "source": "radio-browser:fa76f16f-dc31-11e9-a8ba-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:30.062Z"
+    }
   },
   "jazz-london-radio": {
     "title": "Jazz London Radio",
@@ -693,7 +1053,14 @@
     "cros": true,
     "stream": "http://radio.canstream.co.uk:8075/live.mp3",
     "features": "/img/europe/united-kingdom/jazz-london-radio.ico",
-    "source": "radio-browser:961f9f7f-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:961f9f7f-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 256,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:30.080Z"
+    }
   },
   "heart-90s": {
     "title": "Heart 90s",
@@ -703,7 +1070,14 @@
     "cros": false,
     "stream": "https://media-ssl.musicradio.com/Heart90sMP3",
     "features": "/img/europe/united-kingdom/heart-90s.png",
-    "source": "radio-browser:52bb00fe-dc31-11e9-a8ba-52543be04c81"
+    "source": "radio-browser:52bb00fe-dc31-11e9-a8ba-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:31.103Z"
+    }
   },
   "tmm-2": {
     "title": "TMM 2",
@@ -713,7 +1087,15 @@
     "cros": false,
     "stream": "https://listen-msmn.sharp-stream.com/nme2.mp3",
     "features": "/img/europe/united-kingdom/tmm-2.webp",
-    "source": "radio-browser:9619e894-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:9619e894-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:31.675Z"
+    }
   },
   "classic-fm-relax": {
     "title": "Classic FM Relax",
@@ -722,7 +1104,14 @@
     "cros": true,
     "stream": "http://media-the.musicradio.com/ClassicFM-M-Relax",
     "features": "/img/europe/united-kingdom/classic-fm-relax.png",
-    "source": "radio-browser:ba093e53-c020-484b-a6a6-b184e7382744"
+    "source": "radio-browser:ba093e53-c020-484b-a6a6-b184e7382744",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:30.534Z"
+    }
   },
   "radiox-uk": {
     "title": "RadioX UK",
@@ -731,7 +1120,14 @@
     "cros": true,
     "stream": "http://icecast.thisisdax.com/RadioXUKMP3",
     "features": "/img/europe/united-kingdom/radiox-uk.jpg",
-    "source": "radio-browser:03387f8e-4a8b-4b2b-8740-5d35a5cc8c48"
+    "source": "radio-browser:03387f8e-4a8b-4b2b-8740-5d35a5cc8c48",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:30.357Z"
+    }
   },
   "lbc-london-london-stream-aac": {
     "title": "LBC London (London stream) AAC",
@@ -741,7 +1137,14 @@
     "cros": true,
     "stream": "http://media-sov.musicradio.com/LBCLondon",
     "features": "/img/europe/united-kingdom/lbc-london-london-stream-aac.ico",
-    "source": "radio-browser:961917f2-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:961917f2-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:30.368Z"
+    }
   },
   "heart-london-106-2-aac": {
     "title": "Heart London 106.2 [AAC]",
@@ -751,7 +1154,14 @@
     "cros": true,
     "stream": "http://media-ice.musicradio.com/HeartLondon",
     "features": "/img/europe/united-kingdom/heart-london-106-2-aac.png",
-    "source": "radio-browser:9639448b-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:9639448b-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:30.512Z"
+    }
   },
   "lbc-london-news": {
     "title": "LBC London News",
@@ -761,7 +1171,14 @@
     "cros": true,
     "stream": "http://media-ice.musicradio.com/LBC1152",
     "features": "/img/europe/united-kingdom/lbc-london-news.png",
-    "source": "radio-browser:973c88e9-bf3d-11e8-aaf2-52543be04c81"
+    "source": "radio-browser:973c88e9-bf3d-11e8-aaf2-52543be04c81",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:30.533Z"
+    }
   },
   "bbc-radio-4-128k": {
     "title": "BBC Radio 4 (128k)",
@@ -771,7 +1188,12 @@
     "cros": true,
     "stream": "http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d128000.norewind.m3u8",
     "features": "/img/europe/united-kingdom/bbc-radio-4-128k.png",
-    "source": "radio-browser:98137c2d-ce68-4e33-8cb7-ddf3692ecc9d"
+    "source": "radio-browser:98137c2d-ce68-4e33-8cb7-ddf3692ecc9d",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:30.983Z"
+    }
   },
   "bbc-afrique-radio": {
     "title": "BBC Afrique Radio",
@@ -781,7 +1203,14 @@
     "cros": true,
     "stream": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_afrique_radio.m3u8",
     "features": "/img/europe/united-kingdom/bbc-afrique-radio.png",
-    "source": "radio-browser:33d17f6d-df26-4524-8e55-79acfc796ac7"
+    "source": "radio-browser:33d17f6d-df26-4524-8e55-79acfc796ac7",
+    "technical": {
+      "format": "HLS",
+      "codec": "HE-AAC",
+      "bitrateKbps": 102,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:30.726Z"
+    }
   },
   "best-smooth-jazz-uk": {
     "title": "BEST SMOOTH JAZZ - UK",
@@ -790,7 +1219,15 @@
     "cros": true,
     "stream": "http://64.95.243.43:8002/stream",
     "features": "/img/europe/united-kingdom/best-smooth-jazz-uk.png",
-    "source": "radio-browser:def842a8-e3aa-11e8-a9cc-52543be04c81"
+    "source": "radio-browser:def842a8-e3aa-11e8-a9cc-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:31.278Z"
+    }
   },
   "techno-fm": {
     "title": "Techno.FM",
@@ -800,7 +1237,14 @@
     "cros": true,
     "stream": "http://stream.techno.fm/radio.mp3",
     "features": "/img/europe/united-kingdom/techno-fm.ico",
-    "source": "radio-browser:b342f658-2726-11e8-91bf-52543be04c81"
+    "source": "radio-browser:b342f658-2726-11e8-91bf-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 192,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:31.147Z"
+    }
   },
   "1mix-radio-trance": {
     "title": "1Mix Radio Trance",
@@ -810,7 +1254,15 @@
     "cros": true,
     "stream": "http://fr2.1mix.co.uk:8060/192",
     "features": "/img/europe/united-kingdom/1mix-radio-trance.jpg",
-    "source": "radio-browser:62bfcbb9-0503-11e9-a1be-52543be04c81"
+    "source": "radio-browser:62bfcbb9-0503-11e9-a1be-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 192,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:31.294Z"
+    }
   },
   "lbc-london-london-stream-mp3": {
     "title": "LBC London (London stream) MP3",
@@ -820,7 +1272,14 @@
     "cros": true,
     "stream": "http://media-ice.musicradio.com/LBCLondonMP3Low",
     "features": "/img/europe/united-kingdom/lbc-london-london-stream-mp3.ico",
-    "source": "radio-browser:961bdac0-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:961bdac0-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:31.202Z"
+    }
   },
   "different-drumz-dnb-radio": {
     "title": "Different Drumz DnB Radio",
@@ -829,7 +1288,15 @@
     "cros": true,
     "stream": "http://andromeda.shoutca.st:8031/",
     "features": "/img/europe/united-kingdom/different-drumz-dnb-radio.png",
-    "source": "radio-browser:961bd688-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:961bd688-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 192,
+      "sampleRateHz": 48000,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:31.728Z"
+    }
   },
   "radio-x-manchester": {
     "title": "Radio X Manchester",
@@ -838,7 +1305,14 @@
     "cros": true,
     "stream": "http://media-the.musicradio.com/RadioXManchester",
     "features": "/img/europe/united-kingdom/radio-x-manchester.png",
-    "source": "radio-browser:961796d7-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:961796d7-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:31.446Z"
+    }
   },
   "love-radio-only-love-songs-70s80s90s": {
     "title": "LOVE.radio Only Love Songs 70s80s90s",
@@ -848,7 +1322,14 @@
     "cros": false,
     "stream": "https://loveradio.streamingmedia.it/england",
     "features": "/img/europe/united-kingdom/love-radio-only-love-songs-70s80s90s.webp",
-    "source": "radio-browser:6dea6c7d-9b22-4698-889f-e7c34203ee6a"
+    "source": "radio-browser:6dea6c7d-9b22-4698-889f-e7c34203ee6a",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 194,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:32.405Z"
+    }
   },
   "bbc-arabic-radio": {
     "title": "BBC Arabic Radio",
@@ -858,7 +1339,14 @@
     "cros": true,
     "stream": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8",
     "features": "/img/europe/united-kingdom/bbc-arabic-radio.png",
-    "source": "radio-browser:fc4319aa-3c6a-4111-9529-dee11d079981"
+    "source": "radio-browser:fc4319aa-3c6a-4111-9529-dee11d079981",
+    "technical": {
+      "format": "HLS",
+      "codec": "HE-AAC",
+      "bitrateKbps": 102,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:31.818Z"
+    }
   },
   "bbc-news-hd-720p": {
     "title": "BBC News HD (720P)",
@@ -868,7 +1356,12 @@
     "cros": false,
     "stream": "https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8",
     "features": "/img/europe/united-kingdom/bbc-news-hd-720p.png",
-    "source": "radio-browser:ea391ded-00f0-47e0-841c-d92663e11854"
+    "source": "radio-browser:ea391ded-00f0-47e0-841c-d92663e11854",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:31.697Z"
+    }
   },
   "classic-fm-at-the-movies": {
     "title": "Classic FM at the Movies",
@@ -877,7 +1370,14 @@
     "cros": true,
     "stream": "http://media-sov.musicradio.com/ClassicFM-M-Movies",
     "features": "/img/europe/united-kingdom/classic-fm-at-the-movies.png",
-    "source": "radio-browser:9f1574b3-b2c1-11e9-acb2-52543be04c81"
+    "source": "radio-browser:9f1574b3-b2c1-11e9-acb2-52543be04c81",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:31.748Z"
+    }
   },
   "bbc-radio-5-live-128k": {
     "title": "BBC Radio 5 Live (128k)",
@@ -887,7 +1387,12 @@
     "cros": true,
     "stream": "http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8",
     "features": "/img/europe/united-kingdom/bbc-radio-5-live-128k.png",
-    "source": "radio-browser:cae35448-1285-4f12-b3e0-2f4fdde00002"
+    "source": "radio-browser:cae35448-1285-4f12-b3e0-2f4fdde00002",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:31.860Z"
+    }
   },
   "bbc-radio-2-128k": {
     "title": "BBC Radio 2 (128k)",
@@ -897,7 +1402,12 @@
     "cros": true,
     "stream": "http://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d128000.norewind.m3u8",
     "features": "/img/europe/united-kingdom/bbc-radio-2-128k.png",
-    "source": "radio-browser:3606ef8c-cd58-4440-8c47-dbf1e0cacdac"
+    "source": "radio-browser:3606ef8c-cd58-4440-8c47-dbf1e0cacdac",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:31.564Z"
+    }
   },
   "gbnews": {
     "title": "GBNews",
@@ -907,7 +1417,14 @@
     "cros": true,
     "stream": "http://listen-gbnews.sharp-stream.com/gbnews.mp3",
     "features": "/img/europe/united-kingdom/gbnews.webp",
-    "source": "radio-browser:14569027-6e99-41d0-bf1e-25a0627f971a"
+    "source": "radio-browser:14569027-6e99-41d0-bf1e-25a0627f971a",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:32.785Z"
+    }
   },
   "danceradiouk-dance-uk": {
     "title": "DanceRadioUK - Dance UK",
@@ -917,7 +1434,15 @@
     "cros": true,
     "stream": "http://uk2.internet-radio.com:8024/stream",
     "features": "/img/europe/united-kingdom/danceradiouk-dance-uk.ico",
-    "source": "radio-browser:962a93da-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:962a93da-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 32,
+      "sampleRateHz": 22050,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:32.441Z"
+    }
   },
   "bbc-radio-6-music": {
     "title": "BBC Radio 6 Music",
@@ -927,7 +1452,12 @@
     "cros": true,
     "stream": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8",
     "features": "/img/europe/united-kingdom/bbc-radio-6-music.png",
-    "source": "radio-browser:1c6dcd6f-88c6-4fd4-8191-078435168e85"
+    "source": "radio-browser:1c6dcd6f-88c6-4fd4-8191-078435168e85",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:31.978Z"
+    }
   },
   "chillout-ibiza-fm": {
     "title": "Chillout Ibiza FM",
@@ -937,7 +1467,14 @@
     "cros": false,
     "stream": "https://edge3.peta.live365.net/b05055_128mp3",
     "features": "/img/europe/united-kingdom/chillout-ibiza-fm.ico",
-    "source": "radio-browser:d69fbc2c-530a-4d40-ac9f-56532356b248"
+    "source": "radio-browser:d69fbc2c-530a-4d40-ac9f-56532356b248",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 192,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:32.615Z"
+    }
   },
   "linn-jazz": {
     "title": "Linn Jazz",
@@ -947,7 +1484,14 @@
     "cros": true,
     "stream": "http://radio.linn.co.uk:8000/autodj",
     "features": "https://s3.eplus.dev/i/station-on-air.png",
-    "source": "radio-browser:73490696-3343-4fa2-8045-b8d11e3bb0fb"
+    "source": "radio-browser:73490696-3343-4fa2-8045-b8d11e3bb0fb",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 320,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:32.457Z"
+    }
   },
   "linn-classical": {
     "title": "Linn Classical",
@@ -957,7 +1501,14 @@
     "cros": true,
     "stream": "http://radio.linn.co.uk:8004/autodj",
     "features": "/img/europe/united-kingdom/linn-classical.png",
-    "source": "radio-browser:686a0847-a519-460d-b351-831e1a80d516"
+    "source": "radio-browser:686a0847-a519-460d-b351-831e1a80d516",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 320,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:32.508Z"
+    }
   },
   "exclusively-dire-straits": {
     "title": "Exclusively Dire Straits",
@@ -967,7 +1518,14 @@
     "cros": false,
     "stream": "https://streaming.exclusive.radio/er/direstraits/icecast.audio",
     "features": "/img/europe/united-kingdom/exclusively-dire-straits.ico",
-    "source": "radio-browser:70ce5567-4d1e-4a07-baa5-f5f08ca4b2f6"
+    "source": "radio-browser:70ce5567-4d1e-4a07-baa5-f5f08ca4b2f6",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:32.540Z"
+    }
   },
   "bbc-world-service-a347209e": {
     "title": "BBC World Service",
@@ -977,7 +1535,14 @@
     "cros": false,
     "stream": "https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_east_asia",
     "features": "/img/europe/united-kingdom/bbc-world-service-a347209e.jpg",
-    "source": "radio-browser:a347209e-6ce6-4c94-81ed-003c1275188f"
+    "source": "radio-browser:a347209e-6ce6-4c94-81ed-003c1275188f",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 56,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:33.742Z"
+    }
   },
   "capital-dance": {
     "title": "Capital Dance",
@@ -986,7 +1551,14 @@
     "cros": false,
     "stream": "https://icecast.thisisdax.com/CapitalDanceMP3",
     "features": "/img/europe/united-kingdom/capital-dance.png",
-    "source": "radio-browser:df3607fb-311d-43b1-bd0c-98d91a4f2df4"
+    "source": "radio-browser:df3607fb-311d-43b1-bd0c-98d91a4f2df4",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:33.097Z"
+    }
   },
   "virgin-radio-chilled": {
     "title": "Virgin Radio Chilled",
@@ -995,7 +1567,13 @@
     "cros": false,
     "stream": "https://radio.virginradio.co.uk/stream-chilled?aw_0_1st.platform=vr-web",
     "features": "/img/europe/united-kingdom/virgin-radio-chilled.png",
-    "source": "radio-browser:8e630042-ef66-4063-a403-7632117ef5c8"
+    "source": "radio-browser:8e630042-ef66-4063-a403-7632117ef5c8",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "provenance": "http-content-type",
+      "checkedAt": "2026-12-18T07:08:34.474Z"
+    }
   },
   "naim-jazz-320k-aac": {
     "title": "Naim Jazz [320k aac]",
@@ -1004,7 +1582,14 @@
     "cros": true,
     "stream": "http://mscp3.live-streams.nl:8340/jazz-high.aac",
     "features": "/img/europe/united-kingdom/naim-jazz-320k-aac.png",
-    "source": "radio-browser:7b6de1b4-ec9e-4598-9409-2a2f03c48cb7"
+    "source": "radio-browser:7b6de1b4-ec9e-4598-9409-2a2f03c48cb7",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 320,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:33.033Z"
+    }
   },
   "smooth-radio-london-102-2": {
     "title": "Smooth Radio London 102.2",
@@ -1014,7 +1599,14 @@
     "cros": true,
     "stream": "http://media-the.musicradio.com/SmoothLondonMP3",
     "features": "/img/europe/united-kingdom/smooth-radio-london-102-2.png",
-    "source": "radio-browser:f468711f-a403-11e8-abb8-52543be04c81"
+    "source": "radio-browser:f468711f-a403-11e8-abb8-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:32.975Z"
+    }
   },
   "gold-am-1548-london": {
     "title": "Gold AM 1548 London",
@@ -1024,7 +1616,14 @@
     "cros": true,
     "stream": "http://media-ice.musicradio.com/GoldMP3",
     "features": "/img/europe/united-kingdom/gold-am-1548-london.png",
-    "source": "radio-browser:96222e78-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:96222e78-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:33.015Z"
+    }
   },
   "radio-seva-novgorodsev": {
     "title": "Радио Сева (Radio Seva Novgorodsev)",
@@ -1034,7 +1633,14 @@
     "cros": false,
     "stream": "https://seva.ru/radio/stream",
     "features": "/img/europe/united-kingdom/radio-seva-novgorodsev.png",
-    "source": "radio-browser:30820d12-0409-44b7-b5e8-edc594910d92"
+    "source": "radio-browser:30820d12-0409-44b7-b5e8-edc594910d92",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:33.514Z"
+    }
   },
   "bbc-radio-3-128k": {
     "title": "BBC Radio 3 (128k)",
@@ -1044,7 +1650,12 @@
     "cros": true,
     "stream": "http://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio%3d128000.norewind.m3u8",
     "features": "/img/europe/united-kingdom/bbc-radio-3-128k.png",
-    "source": "radio-browser:03e68f6d-1ca3-459f-891a-c55d84711646"
+    "source": "radio-browser:03e68f6d-1ca3-459f-891a-c55d84711646",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:33.520Z"
+    }
   },
   "bbc-radio-4-extra-128k": {
     "title": "BBC Radio 4 Extra (128k)",
@@ -1054,7 +1665,12 @@
     "cros": true,
     "stream": "http://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio%3d128000.norewind.m3u8",
     "features": "/img/europe/united-kingdom/bbc-radio-4-extra-128k.png",
-    "source": "radio-browser:ccd9d009-b369-4451-9ebb-a2138bed734f"
+    "source": "radio-browser:ccd9d009-b369-4451-9ebb-a2138bed734f",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:33.258Z"
+    }
   },
   "radio-x-london-mp3": {
     "title": "Radio X London (MP3)",
@@ -1063,7 +1679,14 @@
     "cros": true,
     "stream": "http://media-the.musicradio.com/RadioXLondonMP3",
     "features": "/img/europe/united-kingdom/radio-x-london-mp3.png",
-    "source": "radio-browser:96112075-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:96112075-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:33.430Z"
+    }
   },
   "weymouth-rocks-medium-bitrate": {
     "title": "Weymouth Rocks (Medium Bitrate)",
@@ -1073,7 +1696,14 @@
     "cros": true,
     "stream": "http://cast1.asurahosting.com:8621/med",
     "features": "/img/europe/united-kingdom/weymouth-rocks-medium-bitrate.png",
-    "source": "radio-browser:62ef2552-35e9-433a-b747-efdae52bfe4f"
+    "source": "radio-browser:62ef2552-35e9-433a-b747-efdae52bfe4f",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 96,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:33.757Z"
+    }
   },
   "truckersfm": {
     "title": "TruckersFM",
@@ -1083,7 +1713,14 @@
     "cros": true,
     "stream": "http://radio.truckers.fm/",
     "features": "/img/europe/united-kingdom/truckersfm.ico",
-    "source": "radio-browser:b445d099-6958-11ea-b1cf-52543be04c81"
+    "source": "radio-browser:b445d099-6958-11ea-b1cf-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 320,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:33.546Z"
+    }
   },
   "heart": {
     "title": "Heart",
@@ -1093,7 +1730,14 @@
     "cros": true,
     "stream": "http://media-the.musicradio.com/HeartNorthLancsCumbria",
     "features": "/img/europe/united-kingdom/heart.png",
-    "source": "radio-browser:963c8518-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:963c8518-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:33.698Z"
+    }
   },
   "dance-uk-radio-danceradiouk": {
     "title": "Dance UK Radio danceradiouk",
@@ -1103,7 +1747,15 @@
     "cros": true,
     "stream": "http://51.89.148.171:8022/stream",
     "features": "/img/europe/united-kingdom/dance-uk-radio-danceradiouk.ico",
-    "source": "radio-browser:0dc3dc2d-04a1-4d53-9995-e1104fc637f6"
+    "source": "radio-browser:0dc3dc2d-04a1-4d53-9995-e1104fc637f6",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:33.972Z"
+    }
   },
   "tmm-2-hq": {
     "title": "TMM 2 (HQ)",
@@ -1113,7 +1765,15 @@
     "cros": false,
     "stream": "https://listen-msmn.sharp-stream.com/nme2high.mp3",
     "features": "/img/europe/united-kingdom/tmm-2-hq.webp",
-    "source": "radio-browser:2c788192-ca75-42c9-ace6-866087380796"
+    "source": "radio-browser:2c788192-ca75-42c9-ace6-866087380796",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 256,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:34.333Z"
+    }
   },
   "radio-caroline-9605a234": {
     "title": "Radio Caroline",
@@ -1123,7 +1783,15 @@
     "cros": true,
     "stream": "http://sc6.radiocaroline.net:8040/;stream.mp3",
     "features": "https://s3.eplus.dev/i/station-on-air.png",
-    "source": "radio-browser:9605a234-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:9605a234-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:34.151Z"
+    }
   },
   "nts-radio-1": {
     "title": "NTS Radio 1",
@@ -1133,7 +1801,14 @@
     "cros": true,
     "stream": "http://stream-relay-geo.ntslive.net/stream",
     "features": "/img/europe/united-kingdom/nts-radio-1.ico",
-    "source": "radio-browser:961e6cac-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:961e6cac-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 256,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.423Z"
+    }
   },
   "bbc-radio-6-music-128k": {
     "title": "BBC Radio 6 Music (128k)",
@@ -1143,7 +1818,12 @@
     "cros": true,
     "stream": "http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d128000.norewind.m3u8",
     "features": "/img/europe/united-kingdom/bbc-radio-6-music-128k.png",
-    "source": "radio-browser:eec6dc9b-79de-4609-8c6d-88f2bfeb8110"
+    "source": "radio-browser:eec6dc9b-79de-4609-8c6d-88f2bfeb8110",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:34.442Z"
+    }
   },
   "chill": {
     "title": "Chill",
@@ -1152,7 +1832,14 @@
     "cros": true,
     "stream": "http://media-ice.musicradio.com/ChillMP3",
     "features": "/img/europe/united-kingdom/chill.webp",
-    "source": "radio-browser:9618f5ba-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:9618f5ba-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:34.246Z"
+    }
   },
   "1mix-edm-radio": {
     "title": "1Mix EDM Radio",
@@ -1162,7 +1849,15 @@
     "cros": true,
     "stream": "http://fr1.1mix.co.uk:8060/",
     "features": "/img/europe/united-kingdom/1mix-edm-radio.jpg",
-    "source": "radio-browser:d177cdd0-175c-11ea-a620-52543be04c81"
+    "source": "radio-browser:d177cdd0-175c-11ea-a620-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 320,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:34.219Z"
+    }
   },
   "exclusively-supertramp": {
     "title": "Exclusively Supertramp",
@@ -1172,7 +1867,14 @@
     "cros": false,
     "stream": "https://streaming.exclusive.radio/er/supertramp/icecast.audio",
     "features": "/img/europe/united-kingdom/exclusively-supertramp.ico",
-    "source": "radio-browser:dfa6d153-83de-4112-bd36-2156720bdfc5"
+    "source": "radio-browser:dfa6d153-83de-4112-bd36-2156720bdfc5",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:34.542Z"
+    }
   },
   "radio-caroline-aac-96-kbps": {
     "title": "Radio Caroline AAC 96 kbps",
@@ -1182,7 +1884,15 @@
     "cros": true,
     "stream": "http://78.129.202.200:8030/;",
     "features": "/img/europe/united-kingdom/radio-caroline-aac-96-kbps.ico",
-    "source": "radio-browser:b157c703-f875-4c97-8f6a-b435e76c66f0"
+    "source": "radio-browser:b157c703-f875-4c97-8f6a-b435e76c66f0",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 96,
+      "sampleRateHz": 22050,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:34.997Z"
+    }
   },
   "radio-caroline-flashback": {
     "title": "Radio Caroline Flashback",
@@ -1192,7 +1902,15 @@
     "cros": true,
     "stream": "http://sc2.radiocaroline.net:10558/;",
     "features": "/img/europe/united-kingdom/radio-caroline-flashback.jpg",
-    "source": "radio-browser:1a8ae079-d15a-4309-9df0-55590df8e3c2"
+    "source": "radio-browser:1a8ae079-d15a-4309-9df0-55590df8e3c2",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.334Z"
+    }
   },
   "nonstopplay-dance-radio": {
     "title": "NonStopPlay Dance Radio",
@@ -1202,7 +1920,14 @@
     "cros": true,
     "stream": "http://stream.nonstopplay.co.uk/nsp-192k-mp3",
     "features": "/img/europe/united-kingdom/nonstopplay-dance-radio.png",
-    "source": "radio-browser:da0ae3e2-1770-11ea-a620-52543be04c81"
+    "source": "radio-browser:da0ae3e2-1770-11ea-a620-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 192,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:34.815Z"
+    }
   },
   "1mix-radio-trance-uk-32kb-aac": {
     "title": "1Mix Radio - Trance (UK) 32kb aac+",
@@ -1212,7 +1937,14 @@
     "cros": true,
     "stream": "http://fr2.1mix.co.uk:9000/aacb",
     "features": "/img/europe/united-kingdom/1mix-radio-trance-uk-32kb-aac.gif",
-    "source": "radio-browser:e6a37934-c787-4a10-b18f-b8a68feab730"
+    "source": "radio-browser:e6a37934-c787-4a10-b18f-b8a68feab730",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 32,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.180Z"
+    }
   },
   "lbc-news": {
     "title": "LBC News",
@@ -1222,7 +1954,14 @@
     "cros": false,
     "stream": "https://media-ssl.musicradio.com/LBCNewsUK",
     "features": "/img/europe/united-kingdom/lbc-news.png",
-    "source": "radio-browser:8e32c763-b926-4e57-9b8f-d60f1c5b48e3"
+    "source": "radio-browser:8e32c763-b926-4e57-9b8f-d60f1c5b48e3",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 48,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.119Z"
+    }
   },
   "trancepulse-fm": {
     "title": "TrancePulse FM",
@@ -1232,7 +1971,14 @@
     "cros": true,
     "stream": "http://live.trance.ie:8000/stream",
     "features": "/img/europe/united-kingdom/trancepulse-fm.jpg",
-    "source": "radio-browser:a5be3d91-3546-11ea-8dd7-52543be04c81"
+    "source": "radio-browser:a5be3d91-3546-11ea-8dd7-52543be04c81",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.111Z"
+    }
   },
   "naim-radio-lossless-flac": {
     "title": "Naim Radio [lossless flac]",
@@ -1241,7 +1987,13 @@
     "cros": true,
     "stream": "http://mscp3.live-streams.nl:8360/flac.flac",
     "features": "/img/europe/united-kingdom/naim-radio-lossless-flac.png",
-    "source": "radio-browser:49bc6344-102d-4c30-a7d8-b64112837509"
+    "source": "radio-browser:49bc6344-102d-4c30-a7d8-b64112837509",
+    "technical": {
+      "format": "OGG",
+      "bitrateKbps": 160,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.395Z"
+    }
   },
   "naim-classical": {
     "title": "Naim Classical",
@@ -1250,7 +2002,14 @@
     "cros": true,
     "stream": "http://mscp3.live-streams.nl:8250/class-high.aac",
     "features": "/img/europe/united-kingdom/naim-classical.png",
-    "source": "radio-browser:af518728-8669-440a-ab6a-b103dec0144c"
+    "source": "radio-browser:af518728-8669-440a-ab6a-b103dec0144c",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 320,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.364Z"
+    }
   },
   "1mix-radio-trance-uk-320kb-mp3": {
     "title": "1Mix Radio - Trance (UK) 320kb mp3",
@@ -1260,7 +2019,14 @@
     "cros": true,
     "stream": "http://fr2.1mix.co.uk:9000/320b",
     "features": "/img/europe/united-kingdom/1mix-radio-trance-uk-320kb-mp3.jpg",
-    "source": "radio-browser:3a0cdb51-c7d5-4446-b954-982e95ce18af"
+    "source": "radio-browser:3a0cdb51-c7d5-4446-b954-982e95ce18af",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 320,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.460Z"
+    }
   },
   "bsj-fm-best-smooth-jazz": {
     "title": "BSJ.FM Best Smooth Jazz",
@@ -1279,7 +2045,14 @@
     "cros": true,
     "stream": "http://stream-relay-geo.ntslive.net/stream2",
     "features": "/img/europe/united-kingdom/nts-radio-2.png",
-    "source": "radio-browser:9634ab94-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:9634ab94-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 256,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.967Z"
+    }
   },
   "britcom-2-pumpkin-fm": {
     "title": "BritCom 2 - Pumpkin FM",
@@ -1289,7 +2062,15 @@
     "cros": false,
     "stream": "https://cast2.asurahosting.com/proxy/britcom2/stream",
     "features": "/img/europe/united-kingdom/britcom-2-pumpkin-fm.jpg",
-    "source": "radio-browser:47416a39-4289-47a9-8747-056843a60c0b"
+    "source": "radio-browser:47416a39-4289-47a9-8747-056843a60c0b",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:36.453Z"
+    }
   },
   "bbc-live-news-128k": {
     "title": "BBC Live News (128k)",
@@ -1299,7 +2080,12 @@
     "cros": true,
     "stream": "http://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio%3d128000.norewind.m3u8",
     "features": "/img/europe/united-kingdom/bbc-live-news-128k.png",
-    "source": "radio-browser:59813592-9a30-4e5c-bfc6-665724728582"
+    "source": "radio-browser:59813592-9a30-4e5c-bfc6-665724728582",
+    "technical": {
+      "format": "HLS",
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:35.932Z"
+    }
   },
   "london-soul-radio": {
     "title": "London Soul Radio",
@@ -1309,7 +2095,14 @@
     "cros": true,
     "stream": "http://londonsoulradio.out.airtime.pro:8000/londonsoulradio_a",
     "features": "/img/europe/united-kingdom/london-soul-radio.png",
-    "source": "radio-browser:88321903-6939-11e9-af37-52543be04c81"
+    "source": "radio-browser:88321903-6939-11e9-af37-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.960Z"
+    }
   },
   "exclusively-ac-dc": {
     "title": "Exclusively AC/DC",
@@ -1319,7 +2112,14 @@
     "cros": false,
     "stream": "https://streaming.exclusive.radio/er/acdc/icecast.audio",
     "features": "/img/europe/united-kingdom/exclusively-ac-dc.ico",
-    "source": "radio-browser:ba93ec29-66c9-4bee-8f71-b71481001c8e"
+    "source": "radio-browser:ba93ec29-66c9-4bee-8f71-b71481001c8e",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.951Z"
+    }
   },
   "naim-radio-320k-aac": {
     "title": "Naim Radio [320k aac]",
@@ -1328,7 +2128,14 @@
     "cros": true,
     "stream": "http://mscp3.live-streams.nl:8360/high.aac",
     "features": "/img/europe/united-kingdom/naim-radio-320k-aac.png",
-    "source": "radio-browser:4d2047f0-faea-4b03-90dc-bb27a55fbf02"
+    "source": "radio-browser:4d2047f0-faea-4b03-90dc-bb27a55fbf02",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 320,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:35.926Z"
+    }
   },
   "british-comedy-1": {
     "title": "British Comedy 1",
@@ -1337,7 +2144,15 @@
     "cros": true,
     "stream": "http://streaming04.liveboxstream.uk:8077/stream",
     "features": "/img/europe/united-kingdom/british-comedy-1.ico",
-    "source": "radio-browser:1fad9bad-0100-4785-a114-61df3de6d088"
+    "source": "radio-browser:1fad9bad-0100-4785-a114-61df3de6d088",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 48,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:36.105Z"
+    }
   },
   "soul-radio-only-classic-soul": {
     "title": "SOUL RADIO Only Classic Soul",
@@ -1347,7 +2162,14 @@
     "cros": false,
     "stream": "https://listen.soulradio.uk/uk",
     "features": "/img/europe/united-kingdom/soul-radio-only-classic-soul.png",
-    "source": "radio-browser:9f61ef81-bf7d-4bc4-8135-3fc8be52dafb"
+    "source": "radio-browser:9f61ef81-bf7d-4bc4-8135-3fc8be52dafb",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 194,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:36.814Z"
+    }
   },
   "1mix-radio-trance-1-uk-320kb-mp3": {
     "title": "1Mix Radio - Trance #1 (UK) 320kb mp3",
@@ -1357,7 +2179,14 @@
     "cros": true,
     "stream": "http://fr2.1mix.co.uk:9000/320",
     "features": "/img/europe/united-kingdom/1mix-radio-trance-1-uk-320kb-mp3.jpg",
-    "source": "radio-browser:d053be00-d771-4253-9f05-e5334d3b23ce"
+    "source": "radio-browser:d053be00-d771-4253-9f05-e5334d3b23ce",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 320,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:36.369Z"
+    }
   },
   "bbc-somali-radio": {
     "title": "BBC Somali Radio",
@@ -1367,7 +2196,14 @@
     "cros": true,
     "stream": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_somali_radio.m3u8",
     "features": "/img/europe/united-kingdom/bbc-somali-radio.png",
-    "source": "radio-browser:9b70e005-d5fb-4996-bb40-f52945da1091"
+    "source": "radio-browser:9b70e005-d5fb-4996-bb40-f52945da1091",
+    "technical": {
+      "format": "HLS",
+      "codec": "HE-AAC",
+      "bitrateKbps": 102,
+      "provenance": "hls-manifest",
+      "checkedAt": "2026-12-18T07:08:36.293Z"
+    }
   },
   "magic-radio-uk": {
     "title": "Magic Radio UK",
@@ -1377,6 +2213,13 @@
     "cros": false,
     "stream": "https://stream-mz.hellorayo.co.uk/magicnational.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag",
     "features": "/img/europe/united-kingdom/magic-radio-uk.webp",
-    "source": "radio-browser:172d8c95-fecd-40b7-af6f-9cdf4e8829e4"
+    "source": "radio-browser:172d8c95-fecd-40b7-af6f-9cdf4e8829e4",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 112,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-18T07:08:37.868Z"
+    }
   }
 }

@@ -286,7 +286,13 @@
     "category": "分類",
     "language": "語言",
     "homepage": "網站",
-    "homepage_catalog": "目錄所列連結（未經獨立核實）"
+    "homepage_catalog": "目錄所列連結（未經獨立核實）",
+    "verified_badge": "已驗證串流",
+    "verified_hls": "已從播放清單資訊核實",
+    "verified_icy": "已從音訊串流伺服器標頭核實",
+    "verified_http": "已從即時音訊回應核實",
+    "last_checked": "最後核查",
+    "verified_disclaimer": "以上實測參數僅反映核查時間戳當時的伺服器回應，串流實際可用性仍可能隨時間變動。"
   },
   "collections": {
     "title": "收藏集",
