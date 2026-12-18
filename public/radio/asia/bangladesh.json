@@ -189,9 +189,10 @@
     "type": "audio/mpeg",
     "url": "http://www.rootsairbd.xyz/",
     "cros": true,
-    "stream": "http://live64.zeilsteen.com:7054/index.html?sid=1",
+    "stream": "http://live64.zeilsteen.com:7054/stream/1/",
     "features": "/img/asia/bangladesh/roots-air.png",
-    "schedule": "https://api.webrad.io/data/playlist/64/roots-air?time="
+    "schedule": "https://api.webrad.io/data/playlist/64/roots-air?time=",
+    "signal": "Stream"
   },
   "dhoni": {
     "title": "Radio Dhoni",
@@ -300,9 +301,22 @@
     "type": "audio/mpeg",
     "url": "https://www.jago.fm/",
     "cros": true,
-    "stream": "http://128.199.184.111:12496/stream/1/",
+    "stream": "http://139.59.86.99:12496/stream/1/",
     "features": "/img/asia/bangladesh/jago.png",
-    "schedule": "https://api.webrad.io/data/playlist/64/jago?time="
+    "schedule": "https://api.webrad.io/data/playlist/64/jago?time=",
+    "streams": [
+      {
+        "url": "http://139.59.86.99:12496/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://128.199.184.111:12496/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "94.4 FM"
   },
   "dhol": {
     "title": "Radio Dhol",
@@ -370,5 +384,159 @@
     "cros": true,
     "stream": "http://as2.digitalsynapsebd.com:9240/stream/1/",
     "features": "/img/asia/bangladesh/bangladesh-betar-rajshahi.png"
+  },
+  "bangla": {
+    "title": "FnF.FM Bangla",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://www.fnf.fm/stations/bangla",
+    "cros": false,
+    "stream": "https://eu6.fastcast4u.com/proxy/arrahm00?mp=/1",
+    "features": "/img/asia/bangladesh/bangla.png",
+    "source": "instant-audio"
+  },
+  "din-raat": {
+    "title": "Radio Din Raat",
+    "type": "application/x-mpegURL",
+    "signal": "93.6 FM",
+    "url": "https://radiodinraat.fm/",
+    "cros": false,
+    "stream": "https://mtv.sunplex.live/Radio-dinraat/index.m3u8",
+    "features": "/img/asia/bangladesh/din-raat.png",
+    "source": "instant-audio"
+  },
+  "radio-euphonia": {
+    "title": "Radio Euphonia",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://radioeuphonia.vercel.app/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/risgdzpf1cxtv",
+    "features": "/img/asia/bangladesh/radio-euphonia.png",
+    "source": "instant-audio"
+  },
+  "radio-jamuna-fm": {
+    "title": "Radio Jamuna FM",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://radiojamunafm.blogspot.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/pcmmlmkpvmmvv",
+    "features": "/img/asia/bangladesh/radio-jamuna-fm.png",
+    "source": "instant-audio"
+  },
+  "mahananda": {
+    "title": "Radio Mahananda",
+    "type": "audio/mpeg",
+    "signal": "98.8 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://centova47.instainternet.com/proxy/bspmorui?mp=/stream/1/",
+    "streams": [
+      {
+        "url": "https://centova47.instainternet.com/proxy/bspmorui?mp=/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://centova47.instainternet.com:8435/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/bangladesh/mahananda.png",
+    "source": "instant-audio"
+  },
+  "purbakantho": {
+    "title": "Radio Purbakantho",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://radio.purbakantho.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/r8sntxcw81zuv",
+    "features": "/img/asia/bangladesh/purbakantho.png",
+    "source": "instant-audio"
+  },
+  "radio-rong": {
+    "title": "Radio Rong",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://radio-rong.blogspot.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/7fvzsb8muotuv",
+    "features": "/img/asia/bangladesh/radio-rong.png",
+    "source": "instant-audio"
+  },
+  "shibir": {
+    "title": "Radio Shibir",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://shibirradio.com/",
+    "cros": false,
+    "stream": "https://as1.digitalsynapsebd.com/proxy/zkpnarpg/stream",
+    "features": "/img/asia/bangladesh/shibir.png",
+    "source": "instant-audio"
+  },
+  "sondhi": {
+    "title": "Radio Sondhi",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/4k1vwiexedzvv",
+    "features": "/img/asia/bangladesh/sondhi.png",
+    "source": "instant-audio"
+  },
+  "radio-tangail": {
+    "title": "Radio Tangail",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/9x6cpfdc83atv",
+    "features": "/img/asia/bangladesh/radio-tangail.png",
+    "source": "instant-audio"
+  },
+  "rajshahi-fm": {
+    "title": "Rajshahi FM",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/nxfshdayjrdvv",
+    "features": "/img/asia/bangladesh/rajshahi-fm.png",
+    "source": "instant-audio"
+  },
+  "relaks": {
+    "title": "Relaks Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://relaksradio.com/",
+    "cros": false,
+    "stream": "https://s3.voscast.com:9893/live",
+    "streams": [
+      {
+        "url": "https://s3.voscast.com:9893/live",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://s3.voscast.com:9892/live",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/bangladesh/relaks.png",
+    "source": "instant-audio"
+  },
+  "ruqyah": {
+    "title": "রুকইয়াহ রেডিও",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://ruqyahbd.org/radio",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/zowa3wgsjrctv",
+    "features": "/img/asia/bangladesh/ruqyah.png",
+    "source": "instant-audio"
   }
 }

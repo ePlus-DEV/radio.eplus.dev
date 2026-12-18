@@ -1,376 +1,763 @@
 {
-    "patmos": {
-        "title": "Radio Patmos",
+  "patmos": {
+    "title": "Radio Patmos",
+    "type": "audio/mpeg",
+    "url": "https://www.patmos.fi/",
+    "cros": false,
+    "stream": "https://s3.yesstreaming.net:7011/radio",
+    "features": "/img/europe/finland/patmos.png",
+    "favorite": true
+  },
+  "yle-suomi": {
+    "title": "Yle Radio",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit/ohjelmat/yle-radio-suomi?_c=yle-radio-suomi-helsinki",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000871/ylers/master.m3u8",
+    "features": "/img/europe/finland/yle-suomi.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000871/ylers/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027675/in-YleRS/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "94.0 FM"
+  },
+  "musa-tempere": {
+    "title": "Radio Musa",
+    "type": "audio/mpeg",
+    "url": "http://www.hitit.fi/",
+    "cros": false,
+    "stream": "https://stream.radiojar.com/n6yg5q0z8vzuv",
+    "features": "/img/europe/finland/musa-tempere.png",
+    "favorite": false
+  },
+  "yle-radio1": {
+    "title": "Yle Radio 1",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit/ohjelmat/yle-radio-1",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000869/yleradio1/master.m3u8",
+    "features": "/img/europe/finland/yle-radio1.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000869/yleradio1/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027672/in-YleRadio1/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "87.9 FM"
+  },
+  "ylex": {
+    "title": "Radio YleX",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000870/ylex/master.m3u8",
+    "features": "/img/europe/finland/ylex.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000870/ylex/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027674/in-YleX/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "90.9 FM"
+  },
+  "sandels": {
+    "title": "Radio Sandels",
+    "type": "audio/mpeg",
+    "url": "https://www.radiosandels.fi/",
+    "cros": false,
+    "stream": "https://radiosandels.radiotaajuus.fi:9050/radio",
+    "features": "/img/europe/finland/sandels.png",
+    "favorite": false
+  },
+  "suomi-jyvaskyla": {
+    "title": "YLE Radio Suomi (Jyväskylä)",
+    "type": "application/x-mpegURL",
+    "url": "https://yle.fi/",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000881/ylers-jkl/master.m3u8",
+    "features": "/img/europe/finland/suomi-jyvaskyla.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000881/ylers-jkl/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027683/in-YleJKL/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "99.3 FM"
+  },
+  "yle-vega": {
+    "title": "Yle Radio Vega",
+    "type": "application/x-mpegURL",
+    "url": "https://arenan.yle.fi/poddar/program/yle-vega?_c=radio-vega-huvudstadsregionen",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000878/ylevega/master.m3u8",
+    "features": "/img/europe/finland/yle-vega.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000878/ylevega/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027679/in-YleVega/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "101.1 FM"
+  },
+  "finest-fm": {
+    "title": "Finest FM",
+    "type": "audio/mpeg",
+    "url": "https://finestfm.fi/",
+    "cros": true,
+    "stream": "http://shoutcast.finestfm.fi:8000/stream/1/",
+    "features": "/img/europe/finland/finest-fm.png",
+    "favorite": false,
+    "schedule": "https://api.webrad.io/data/playlist/116/finest-fm?time="
+  },
+  "suomi-rovaniemi": {
+    "title": "YLE Radio Suomi (Rovaniemi)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000892/ylers-rovaniemi/256/variant.m3u8",
+    "features": "/img/europe/finland/suomi-rovaniemi.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000892/ylers-rovaniemi/256/variant.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027717/in-YleRovaniemi/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "96.7 FM"
+  },
+  "radio-moreeni": {
+    "title": "Radio Moreeni (Tampere)",
+    "type": "audio/mpeg",
+    "url": "https://radiomoreeni.fi/",
+    "cros": false,
+    "stream": "https://moreenistream.tuni.fi/moreeni.mp3",
+    "features": "/img/europe/finland/radio-moreeni.png",
+    "favorite": false
+  },
+  "yle-x3m": {
+    "title": "Yle X3M (Helsinki)",
+    "type": "application/x-mpegURL",
+    "url": "https://arenan.yle.fi/poddar/program/yle-x3m",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000877/ylex3m/master.m3u8",
+    "features": "/img/europe/finland/yle-x3m.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000877/ylex3m/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027678/in-YleX3M/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "98.9 FM"
+  },
+  "santa-clus": {
+    "title": "Radio Santa Claus",
+    "type": "audio/mpeg",
+    "url": "https://www.radiosantaclaus.com/",
+    "cros": false,
+    "stream": "https://streaming.radiostreamlive.com/radiosantaclaus_devices",
+    "features": "/img/europe/finland/santa-clus.png",
+    "favorite": false,
+    "schedule": "https://api.webrad.io/data/playlist/116/santa-clus?time="
+  },
+  "suomi-lappeenranta": {
+    "title": "YLE Radio Suomi (Lappeenranta)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000888/ylers-lpr/master.m3u8",
+    "features": "/img/europe/finland/suomi-lappeenranta.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000888/ylers-lpr/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027711/in-YleLPR/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "98.5 FM"
+  },
+  "yle-tampereen": {
+    "title": "YLE Radio Suomi (Tampere)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit/kanavat",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000893/ylers-tampere/master.m3u8",
+    "features": "/img/europe/finland/yle-tampereen.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000893/ylers-tampere/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027718/in-YleTampere/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "99.9 FM"
+  },
+  "yle-oulu": {
+    "title": "YLE Radio Suomi (Oulu)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000890/ylers-oulu/master.m3u8",
+    "features": "/img/europe/finland/yle-oulu.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000890/ylers-oulu/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027714/in-YleOulu/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "97.3 FM"
+  },
+  "yle-kotka": {
+    "title": "YLE Radio Suomi (Kotka)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000885/ylers-kotka/master.m3u8",
+    "features": "/img/europe/finland/yle-kotka.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000885/ylers-kotka/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027708/in-YleKotka/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "96.9 FM"
+  },
+  "yle-turku": {
+    "title": "YLE Radio Turku",
+    "type": "application/x-mpegURL",
+    "url": "https://yle.fi/uutiset",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000894/ylers-turku/master.m3u8",
+    "features": "/img/europe/finland/yle-turku.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000894/ylers-turku/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027720/in-YleTurku/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "94.3 FM"
+  },
+  "yle-klassinen": {
+    "title": "Yle Klassinen",
+    "type": "application/x-mpegURL",
+    "url": "https://yle.fi/aihe/klassinen",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000872/yleklassinen/master.m3u8",
+    "features": "/img/europe/finland/yle-klassinen.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000872/yleklassinen/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027676/in-YleKlassinen/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
+  },
+  "hams-espoo": {
+    "title": "Hamsi FM (Espoo)",
+    "type": "audio/mpeg",
+    "url": "https://www.hamsi.fm/",
+    "cros": true,
+    "stream": "http://radyo.hamsi.fm:8050/stream/1/",
+    "features": "/img/europe/finland/hams-espoo.png",
+    "favorite": false,
+    "schedule": "https://api.webrad.io/data/playlist/116/hams-espoo?time="
+  },
+  "steel-fm": {
+    "title": "Steel FM",
+    "type": "audio/aac",
+    "url": "https://www.steelfm.ax/",
+    "cros": false,
+    "stream": "https://ice31.securenetsystems.net/STEELFM",
+    "features": "/img/europe/finland/steel-fm.png",
+    "favorite": false,
+    "schedule": "https://api.webrad.io/data/playlist/116/steel-fm?time=",
+    "streams": [
+      {
+        "url": "https://ice31.securenetsystems.net/STEELFM",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://ice6.securenetsystems.net/STEELFM",
         "type": "audio/mpeg",
-        "url": "https://www.patmos.fi/",
-        "cros": false,
-        "stream": "https://s3.yesstreaming.net:7011/radio",
-        "features": "/img/europe/finland/patmos.png",
-        "favorite": true
-    },
-    "yle-suomi": {
-        "title": "Yle Radio",
+        "cros": false
+      }
+    ],
+    "signal": "95.9 FM"
+  },
+  "classic-klasu-pro": {
+    "title": "Rondo Classic Klasu Pro (Helsinki)",
+    "type": "audio/mpeg",
+    "url": "https://rondo.fi/",
+    "cros": true,
+    "stream": "http://stream.iradio.fi:8000/klasupro-hi.mp3",
+    "features": "/img/europe/finland/classic-klasu-pro.png",
+    "favorite": false
+  },
+  "suomi-kajaani": {
+    "title": "YLE Radio Suomi (Kajaani)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000882/ylers-kajaani/master.m3u8",
+    "features": "/img/europe/finland/suomi-kajaani.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000882/ylers-kajaani/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit/ohjelmat/yle-radio-suomi?_c=yle-radio-suomi-helsinki",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027675/in-YleRS/master.m3u8",
-        "features": "/img/europe/finland/yle-suomi.png",
-        "favorite": false
-    },
-    "musa-tempere": {
-        "title": "Radio Musa",
-        "type": "audio/mpeg",
-        "url": "http://www.hitit.fi/",
-        "cros": false,
-        "stream": "https://stream.radiojar.com/n6yg5q0z8vzuv",
-        "features": "/img/europe/finland/musa-tempere.png",
-        "favorite": false
-    },
-    "yle-radio1": {
-        "title": "Yle Radio 1",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027705/in-YleKajaani/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit/ohjelmat/yle-radio-1",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027672/in-YleRadio1/master.m3u8",
-        "features": "/img/europe/finland/yle-radio1.png",
-        "favorite": false
-    },
-    "ylex": {
-        "title": "Radio YleX",
+        "cros": false
+      }
+    ],
+    "signal": "98.9 FM"
+  },
+  "suomi-kuopio": {
+    "title": "YLE Radio Suomi (Kuopio)",
+    "type": "application/x-mpegURL",
+    "url": "https://yle.fi/",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000886/ylers-kuopio/master.m3u8",
+    "features": "/img/europe/finland/suomi-kuopio.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000886/ylers-kuopio/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027674/in-YleX/master.m3u8",
-        "features": "/img/europe/finland/ylex.png",
-        "favorite": false
-    },
-    "sandels": {
-        "title": "Radio Sandels",
-        "type": "audio/mpeg",
-        "url": "https://www.radiosandels.fi/",
-        "cros": false,
-        "stream": "https://radiosandels.radiotaajuus.fi:9050/radio",
-        "features": "/img/europe/finland/sandels.png",
-        "favorite": false
-    },
-    "suomi-jyvaskyla": {
-        "title": "YLE Radio Suomi (Jyväskylä)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027709/in-YleKuopio/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://yle.fi/",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027683/in-YleJKL/master.m3u8",
-        "features": "/img/europe/finland/suomi-jyvaskyla.png",
-        "favorite": false
-    },
-    "yle-vega": {
-        "title": "Yle Radio Vega",
+        "cros": false
+      }
+    ],
+    "signal": "98.1 FM"
+  },
+  "yle-hameenlinna": {
+    "title": "YLE Radio Suomi (Hämeenlinna)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000879/ylers-hml/master.m3u8",
+    "features": "/img/europe/finland/yle-hameenlinna.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000879/ylers-hml/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://arenan.yle.fi/poddar/program/yle-vega?_c=radio-vega-huvudstadsregionen",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027679/in-YleVega/master.m3u8",
-        "features": "/img/europe/finland/yle-vega.png",
-        "favorite": false
-    },
-    "finest-fm": {
-        "title": "Finest FM",
-        "type": "audio/mpeg",
-        "url": "https://finestfm.fi/",
-        "cros": true,
-        "stream": "http://shoutcast.finestfm.fi:8000/stream/1/",
-        "features": "/img/europe/finland/finest-fm.png",
-        "favorite": false,
-        "schedule": "https://api.webrad.io/data/playlist/116/finest-fm?time="
-    },
-    "suomi-rovaniemi": {
-        "title": "YLE Radio Suomi (Rovaniemi)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027681/in-YleHameenlinna/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027717/in-YleRovaniemi/master.m3u8",
-        "features": "/img/europe/finland/suomi-rovaniemi.png",
-        "favorite": false
-    },
-    "radio-moreeni": {
-        "title": "Radio Moreeni (Tampere)",
-        "type": "audio/mpeg",
-        "url": "https://radiomoreeni.fi/",
-        "cros": false,
-        "stream": "https://moreenistream.tuni.fi/moreeni.mp3",
-        "features": "/img/europe/finland/radio-moreeni.png",
-        "favorite": false
-    },
-    "yle-x3m": {
-        "title": "Yle X3M (Helsinki)",
+        "cros": false
+      }
+    ],
+    "signal": "96.0 FM"
+  },
+  "sea-fm": {
+    "title": "Sea FM (Oulu)",
+    "type": "audio/mpeg",
+    "url": "https://www.seafm.fi",
+    "cros": false,
+    "stream": "https://s3.myradiostream.com/4976/stream/1/",
+    "features": "/img/europe/finland/sea-fm.png",
+    "favorite": false,
+    "schedule": "https://api.webrad.io/data/playlist/116/sea-fm?time="
+  },
+  "suomi-pori": {
+    "title": "YLE Radio Suomi (Pori)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit",
+    "cros": false,
+    "stream": "https://yleradiolive.akamaized.net/hls/live/2027715/in-YlePori/master.m3u8",
+    "features": "/img/europe/finland/suomi-pori.png",
+    "favorite": false
+  },
+  "yle-vega-aboland": {
+    "title": "YLE Radio Vega (Åboland)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000898/ylevega-aboland/master.m3u8",
+    "features": "/img/europe/finland/yle-vega-aboland.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000898/ylevega-aboland/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://arenan.yle.fi/poddar/program/yle-x3m",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027678/in-YleX3M/master.m3u8",
-        "features": "/img/europe/finland/yle-x3m.png",
-        "favorite": false
-    },
-    "santa-clus": {
-        "title": "Radio Santa Claus",
-        "type": "audio/mpeg",
-        "url": "https://www.radiosantaclaus.com/",
-        "cros": false,
-        "stream": "https://streaming.radiostreamlive.com/radiosantaclaus_devices",
-        "features": "/img/europe/finland/santa-clus.png",
-        "favorite": false,
-        "schedule": "https://api.webrad.io/data/playlist/116/santa-clus?time="
-    },
-    "suomi-lappeenranta": {
-        "title": "YLE Radio Suomi (Lappeenranta)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027716/in-YleVegaAboland/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027711/in-YleLPR/master.m3u8",
-        "features": "/img/europe/finland/suomi-lappeenranta.png",
-        "favorite": false
-    },
-    "yle-tampereen": {
-        "title": "YLE Radio Suomi (Tampere)",
+        "cros": false
+      }
+    ],
+    "signal": "103.0 FM"
+  },
+  "suomi-joensuu": {
+    "title": "YLE Radio Suomi (Joensuu)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000880/ylers-joensuu/master.m3u8",
+    "features": "/img/europe/finland/suomi-joensuu.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000880/ylers-joensuu/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit/kanavat",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027718/in-YleTampere/master.m3u8",
-        "features": "/img/europe/finland/yle-tampereen.png",
-        "favorite": false
-    },
-    "yle-oulu": {
-        "title": "YLE Radio Suomi (Oulu)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027682/in-YleJoensuu/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027714/in-YleOulu/master.m3u8",
-        "features": "/img/europe/finland/yle-oulu.png",
-        "favorite": false
-    },
-    "yle-kotka": {
-        "title": "YLE Radio Suomi (Kotka)",
+        "cros": false
+      }
+    ],
+    "signal": "106.9 FM"
+  },
+  "suomi-mikkeli": {
+    "title": "YLE Radio Suomi (Mikkeli)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit/kanavat",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000889/ylers-mikkeli/master.m3u8",
+    "features": "/img/europe/finland/suomi-mikkeli.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000889/ylers-mikkeli/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027708/in-YleKotka/master.m3u8",
-        "features": "/img/europe/finland/yle-kotka.png",
-        "favorite": false
-    },
-    "yle-turku": {
-        "title": "YLE Radio Turku",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027713/in-YleMikkeli/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://yle.fi/uutiset",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027720/in-YleTurku/master.m3u8",
-        "features": "/img/europe/finland/yle-turku.png",
-        "favorite": false
-    },
-    "yle-klassinen": {
-        "title": "Yle Klassinen",
+        "cros": false
+      }
+    ],
+    "signal": "94.6 FM"
+  },
+  "yle-vega-vastnyland": {
+    "title": "Yle Radio Vega Västnyland",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000896/ylevega-vastnyland/master.m3u8",
+    "features": "/img/europe/finland/yle-vega-vastnyland.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000896/ylevega-vastnyland/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://yle.fi/aihe/klassinen",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027676/in-YleKlassinen/master.m3u8",
-        "features": "/img/europe/finland/yle-klassinen.png",
-        "favorite": false
-    },
-    "hams-espoo": {
-        "title": "Hamsi FM (Espoo)",
-        "type": "audio/mpeg",
-        "url": "https://www.hamsi.fm/",
-        "cros": true,
-        "stream": "http://radyo.hamsi.fm:8050/stream/1/",
-        "features": "/img/europe/finland/hams-espoo.png",
-        "favorite": false,
-        "schedule": "https://api.webrad.io/data/playlist/116/hams-espoo?time="
-    },
-    "steel-fm": {
-        "title": "Steel FM",
-        "type": "audio/mpeg",
-        "url": "https://www.steelfm.ax/",
-        "cros": false,
-        "stream": "https://ice6.securenetsystems.net/STEELFM",
-        "features": "/img/europe/finland/steel-fm.png",
-        "favorite": false,
-        "schedule": "https://api.webrad.io/data/playlist/116/steel-fm?time="
-    },
-    "classic-klasu-pro": {
-        "title": "Rondo Classic Klasu Pro (Helsinki)",
-        "type": "audio/mpeg",
-        "url": "https://rondo.fi/",
-        "cros": true,
-        "stream": "http://stream.iradio.fi:8000/klasupro-hi.mp3",
-        "features": "/img/europe/finland/classic-klasu-pro.png",
-        "favorite": false
-    },
-    "suomi-kajaani": {
-        "title": "YLE Radio Suomi (Kajaani)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027723/in-YleVegaVastnyland/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027705/in-YleKajaani/master.m3u8",
-        "features": "/img/europe/finland/suomi-kajaani.png",
-        "favorite": false
-    },
-    "suomi-kuopio": {
-        "title": "YLE Radio Suomi (Kuopio)",
+        "cros": false
+      }
+    ],
+    "signal": "99.7 FM"
+  },
+  "yle-vega-ostnyland": {
+    "title": "Yle Radio Vega Östnyland",
+    "type": "application/x-mpegURL",
+    "url": "https://svenska.yle.fi/ostnyland",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000895/ylevega-ostnyland/master.m3u8",
+    "features": "/img/europe/finland/yle-vega-ostnyland.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000895/ylevega-ostnyland/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://yle.fi/",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027709/in-YleKuopio/master.m3u8",
-        "features": "/img/europe/finland/suomi-kuopio.png",
-        "favorite": false
-    },
-    "yle-hameenlinna": {
-        "title": "YLE Radio Suomi (Hämeenlinna)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027722/in-YleVegaOstnyland/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027681/in-YleHameenlinna/master.m3u8",
-        "features": "/img/europe/finland/yle-hameenlinna.png",
-        "favorite": false
-    },
-    "sea-fm": {
-        "title": "Sea FM (Oulu)",
-        "type": "audio/mpeg",
-        "url": "https://www.seafm.fi",
-        "cros": false,
-        "stream": "https://s3.myradiostream.com/4976/stream/1/",
-        "features": "/img/europe/finland/sea-fm.png",
-        "favorite": false,
-        "schedule": "https://api.webrad.io/data/playlist/116/sea-fm?time="
-    },
-    "suomi-pori": {
-        "title": "YLE Radio Suomi (Pori)",
+        "cros": false
+      }
+    ],
+    "signal": "95.9 FM"
+  },
+  "suomi-kemi": {
+    "title": "YLE Radio Suomi (Kemi)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit/kanavat",
+    "cros": false,
+    "stream": "https://yleradiolive.akamaized.net/hls/live/2027706/in-YleKemi/master.m3u8",
+    "features": "/img/europe/finland/suomi-kemi.png",
+    "favorite": false
+  },
+  "yle-suomi-kokkola": {
+    "title": "YLE Radio Suomi (Kokkola)",
+    "type": "application/x-mpegURL",
+    "url": "https://yle.fi/uutiset",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000884/ylers-kokkola/master.m3u8",
+    "features": "/img/europe/finland/yle-suomi-kokkola.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000884/ylers-kokkola/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027715/in-YlePori/master.m3u8",
-        "features": "/img/europe/finland/suomi-pori.png",
-        "favorite": false
-    },
-    "yle-vega-aboland": {
-        "title": "YLE Radio Vega (Åboland)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027707/in-YleKokkola/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027716/in-YleVegaAboland/master.m3u8",
-        "features": "/img/europe/finland/yle-vega-aboland.png",
-        "favorite": false
-    },
-    "suomi-joensuu": {
-        "title": "YLE Radio Suomi (Joensuu)",
+        "cros": false
+      }
+    ],
+    "signal": "97.6 FM"
+  },
+  "yle-sami": {
+    "title": "YLE Sami Radio",
+    "type": "application/x-mpegURL",
+    "url": "https://yle.fi/sapmi",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000899/ylesami/master.m3u8",
+    "features": "/img/europe/finland/yle-sami.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000899/ylesami/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027682/in-YleJoensuu/master.m3u8",
-        "features": "/img/europe/finland/suomi-joensuu.png",
-        "favorite": false
-    },
-    "suomi-mikkeli": {
-        "title": "YLE Radio Suomi (Mikkeli)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027680/in-YleSami/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit/kanavat",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027713/in-YleMikkeli/master.m3u8",
-        "features": "/img/europe/finland/suomi-mikkeli.png",
-        "favorite": false
-    },
-    "yle-vega-vastnyland": {
-        "title": "Yle Radio Vega Västnyland",
+        "cros": false
+      }
+    ],
+    "signal": "101.9 FM"
+  },
+  "hear": {
+    "title": "Radio Hear",
+    "type": "audio/mpeg",
+    "url": "https://www.hear.fi/hostfest/",
+    "cros": true,
+    "stream": "http://radio.hear.fi:8000/hear.mp3",
+    "features": "/img/europe/finland/hear.png",
+    "favorite": false
+  },
+  "yle-1-helsinki": {
+    "title": "Yle Radio 1 (Helsinki)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit/ohjelmat/yle-radio-1",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000869/yleradio1/master.m3u8",
+    "features": "/img/europe/finland/yle-1-helsinki.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000869/yleradio1/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027723/in-YleVegaVastnyland/master.m3u8",
-        "features": "/img/europe/finland/yle-vega-vastnyland.png",
-        "favorite": false
-    },
-    "yle-vega-ostnyland": {
-        "title": "Yle Radio Vega Östnyland",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027672/in-YleRadio1/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://svenska.yle.fi/ostnyland",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027722/in-YleVegaOstnyland/master.m3u8",
-        "features": "/img/europe/finland/yle-vega-ostnyland.png",
-        "favorite": false
-    },
-    "suomi-kemi": {
-        "title": "YLE Radio Suomi (Kemi)",
+        "cros": false
+      }
+    ],
+    "signal": "87.9 FM"
+  },
+  "ylex-tampere": {
+    "title": "YleX (Tampere)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000870/ylex/master.m3u8",
+    "features": "/img/europe/finland/ylex-tampere.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000870/ylex/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit/kanavat",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027706/in-YleKemi/master.m3u8",
-        "features": "/img/europe/finland/suomi-kemi.png",
-        "favorite": false
-    },
-    "yle-suomi-kokkola": {
-        "title": "YLE Radio Suomi (Kokkola)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027674/in-YleX/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://yle.fi/uutiset",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027707/in-YleKokkola/master.m3u8",
-        "features": "/img/europe/finland/yle-suomi-kokkola.png",
-        "favorite": false
-    },
-    "yle-sami": {
-        "title": "YLE Sami Radio",
+        "cros": false
+      }
+    ],
+    "signal": "93.7 FM"
+  },
+  "ylex-turku": {
+    "title": "YleX (Turku)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000870/ylex/master.m3u8",
+    "features": "/img/europe/finland/ylex-turku.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000870/ylex/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://yle.fi/sapmi",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027680/in-YleSami/master.m3u8",
-        "features": "/img/europe/finland/yle-sami.png",
-        "favorite": false
-    },
-    "hear": {
-        "title": "Radio Hear",
-        "type": "audio/mpeg",
-        "url": "https://www.hear.fi/hostfest/",
-        "cros": true,
-        "stream": "http://radio.hear.fi:8000/hear.mp3",
-        "features": "/img/europe/finland/hear.png",
-        "favorite": false
-    },
-    "yle-1-helsinki": {
-        "title": "Yle Radio 1 (Helsinki)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027674/in-YleX/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit/ohjelmat/yle-radio-1",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027672/in-YleRadio1/master.m3u8",
-        "features": "/img/europe/finland/yle-1-helsinki.png",
-        "favorite": false
-    },
-    "ylex-tampere": {
-        "title": "YleX (Tampere)",
+        "cros": false
+      }
+    ],
+    "signal": "92.6 FM"
+  },
+  "ylex-helsinki": {
+    "title": "Radio YleX (Helsinki)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000870/ylex/master.m3u8",
+    "features": "/img/europe/finland/ylex-helsinki.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000870/ylex/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027674/in-YleX/master.m3u8",
-        "features": "/img/europe/finland/ylex-tampere.png",
-        "favorite": false
-    },
-    "ylex-turku": {
-        "title": "YleX (Turku)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027674/in-YleX/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027674/in-YleX/master.m3u8",
-        "features": "/img/europe/finland/ylex-turku.png",
-        "favorite": false
-    },
-    "ylex-helsinki": {
-        "title": "Radio YleX (Helsinki)",
+        "cros": false
+      }
+    ],
+    "signal": "91.9 FM"
+  },
+  "ylex-oulu": {
+    "title": "YleX (Oulu)",
+    "type": "application/x-mpegURL",
+    "url": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
+    "cros": false,
+    "stream": "https://yleradiolive5.akamaized.net/hls/live/20000870/ylex/master.m3u8",
+    "features": "/img/europe/finland/ylex-oulu.png",
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://yleradiolive5.akamaized.net/hls/live/20000870/ylex/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027674/in-YleX/master.m3u8",
-        "features": "/img/europe/finland/ylex-helsinki.png",
-        "favorite": false
-    },
-    "ylex-oulu": {
-        "title": "YleX (Oulu)",
+        "cros": false
+      },
+      {
+        "url": "https://yleradiolive.akamaized.net/hls/live/2027674/in-YleX/master.m3u8",
         "type": "application/x-mpegURL",
-        "url": "https://areena.yle.fi/podcastit/ohjelmat/ylex",
-        "cros": false,
-        "stream": "https://yleradiolive.akamaized.net/hls/live/2027674/in-YleX/master.m3u8",
-        "features": "/img/europe/finland/ylex-oulu.png",
-        "favorite": false
-    }
+        "cros": false
+      }
+    ],
+    "signal": "93.2 FM"
+  },
+  "alands-radio": {
+    "title": "Ålands Radio",
+    "type": "audio/ogg",
+    "signal": "91.3 FM",
+    "url": "https://alandsradio.ax/",
+    "cros": false,
+    "stream": "https://stream.alandsradio.ax/stream.ogg",
+    "features": "/img/europe/finland/alands-radio.png",
+    "source": "instant-audio"
+  }
 }

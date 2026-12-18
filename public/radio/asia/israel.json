@@ -14,50 +14,158 @@
     "type": "audio/mpeg",
     "url": "https://www.kan.org.il/live/radio.aspx?stationId=9",
     "cros": false,
-    "stream": "https://kanliveicy.media.kan.org.il/icy/749625_mp3",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_GIMMEL.mp3?dist=radios",
     "features": "/img/asia/israel/kol-israel-reshet-gimel.png",
-    "schedule": "https://api.webrad.io/data/playlist/137/kol-israel-reshet-gimel?time="
+    "schedule": "https://api.webrad.io/data/playlist/137/kol-israel-reshet-gimel?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_GIMMEL.mp3?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://28003.live.streamtheworld.com/KAN_GIMMEL_SC?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://kanliveicy.media.kan.org.il/icy/749625_mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "97.8 FM"
   },
   "kol-israel-reshet-bet": {
     "title": "כאן ב'",
     "type": "audio/mpeg",
     "url": "https://www.kan.org.il/live/radio.aspx?stationId=3",
     "cros": false,
-    "stream": "https://kanliveicy.media.kan.org.il/icy/749624_mp3",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_BET.mp3?dist=radios",
     "features": "/img/asia/israel/kol-israel-reshet-bet.png",
-    "schedule": "https://api.webrad.io/data/playlist/137/kol-israel-reshet-bet?time="
+    "schedule": "https://api.webrad.io/data/playlist/137/kol-israel-reshet-bet?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_BET.mp3?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://22533.live.streamtheworld.com/KAN_BET_SC?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://kanliveicy.media.kan.org.il/icy/749624_mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "95.5 FM"
   },
   "reka": {
     "title": "כאן רק",
     "type": "audio/mpeg",
     "url": "https://www.kan.org.il/live/radio.aspx?stationId=10",
     "cros": false,
-    "stream": "https://kanliveicy.media.kan.org.il/icy/kanreka_mp3",
-    "features": "/img/asia/israel/reka.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_REKA.mp3?dist=radios",
+    "features": "/img/asia/israel/reka.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_REKA.mp3?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://20043.live.streamtheworld.com/KAN_REKA_SC?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://kanliveicy.media.kan.org.il/icy/kanreka_mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "100.3 FM"
   },
   "88-fm": {
     "title": "88 FM",
     "type": "audio/mpeg",
     "url": "https://www.kan.org.il/live/radio.aspx?stationId=4",
     "cros": false,
-    "stream": "https://kanliveicy.media.kan.org.il/icy/749623_mp3",
-    "features": "/img/asia/israel/88-fm.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_88.mp3?dist=radios",
+    "features": "/img/asia/israel/88-fm.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_88.mp3?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://29103.live.streamtheworld.com/KAN_88_SC?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://kanliveicy.media.kan.org.il/icy/749623_mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "88.0 FM"
   },
   "kol-ha-musica": {
     "title": "כאן קול המוסיקה",
     "type": "audio/mpeg",
     "url": "https://www.kan.org.il/live/radio.aspx?stationid=7",
     "cros": false,
-    "stream": "https://kanliveicy.media.kan.org.il/icy/kankolhamusica_mp3",
-    "features": "/img/asia/israel/kol-ha-musica.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_KOL_HAMUSICA.mp3?dist=radios",
+    "features": "/img/asia/israel/kol-ha-musica.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_KOL_HAMUSICA.mp3?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://29083.live.streamtheworld.com/KAN_KOL_HAMUSICA_SC?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://kanliveicy.media.kan.org.il/icy/kankolhamusica_mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "91.3 FM"
   },
   "kol-israel-reshet-aleph-moresh": {
     "title": "כאן תרבות",
     "type": "audio/mpeg",
     "url": "https://www.kan.org.il/live/radio.aspx?stationId=5",
     "cros": false,
-    "stream": "https://kanliveicy.media.kan.org.il/icy/kantarbut_mp3",
-    "features": "/img/asia/israel/kol-israel-reshet-aleph-moresh.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_TARBUT.mp3?dist=radios",
+    "features": "/img/asia/israel/kol-israel-reshet-aleph-moresh.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_TARBUT.mp3?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://27753.live.streamtheworld.com/KAN_TARBUT_SC?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://kanliveicy.media.kan.org.il/icy/kantarbut_mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "98.4 FM"
   },
   "galei-zahal": {
     "title": "גלי צה",
@@ -107,8 +215,26 @@
     "type": "audio/mpeg",
     "url": "https://www.makan.org.il/",
     "cros": false,
-    "stream": "https://kanliveicy.media.kan.org.il/icy/makan_mp3",
-    "features": "/img/asia/israel/kol-israel-reshet-dalet.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3?dist=radios",
+    "features": "/img/asia/israel/kol-israel-reshet-dalet.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_MAKAN.mp3?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://20133.live.streamtheworld.com/RADIO_MAKAN_SC?dist=radios",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://kanliveicy.media.kan.org.il/icy/makan_mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "90.3 FM"
   },
   "yasoo": {
     "title": "רדיו יאסו",
@@ -177,10 +303,33 @@
     "title": "רדיו מנטה",
     "type": "audio/mpeg",
     "url": "https://menta-fm.co.il/",
-    "cros": true,
-    "stream": "http://menta-fm.co.il:8888/menta",
+    "cros": false,
+    "stream": "https://menta-fm.co.il/radio/",
     "features": "/img/asia/israel/menta.png",
-    "schedule": "https://api.webrad.io/data/playlist/137/menta?time="
+    "schedule": "https://api.webrad.io/data/playlist/137/menta?time=",
+    "streams": [
+      {
+        "url": "https://menta-fm.co.il/radio/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://menta-fm.co.il:8281/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://menta-fm.co.il:8281/;",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://menta-fm.co.il:8888/menta",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "kol-rega": {
     "title": "קול רגעקול רגע",
@@ -193,12 +342,25 @@
   },
   "haifa": {
     "title": "רדיו חיפה",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.1075.fm/",
     "cros": false,
-    "stream": "https://cp11.livecdn.biz/radiohaifa",
+    "stream": "https://cdn88.mediacast.co.il/1075-hfa-live/radiohaifa/icecast.audio",
     "features": "/img/asia/israel/haifa.png",
-    "schedule": "https://api.webrad.io/data/playlist/137/haifa?time="
+    "schedule": "https://api.webrad.io/data/playlist/137/haifa?time=",
+    "streams": [
+      {
+        "url": "https://cdn88.mediacast.co.il/1075-hfa-live/radiohaifa/icecast.audio",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://cp11.livecdn.biz/radiohaifa",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "107.5 FM"
   },
   "kol-hay": {
     "title": "רדיו קול חי",
@@ -235,29 +397,68 @@
   },
   "harokdim": {
     "title": "רדיו הרוקדים",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "http://radio.harokdim.org/",
     "cros": false,
-    "stream": "https://live.ecast.co.il/stream1/8938/stream/1/",
+    "stream": "https://live.ecast.co.il/stream/rokdim",
     "features": "/img/asia/israel/harokdim.png",
-    "schedule": "https://api.webrad.io/data/playlist/137/harokdim?time="
+    "schedule": "https://api.webrad.io/data/playlist/137/harokdim?time=",
+    "streams": [
+      {
+        "url": "https://live.ecast.co.il/stream/rokdim",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://live.ecast.co.il/stream1/8938/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "mevaser-tov": {
     "title": "רדיו מבשר טוברדיו מבשר טוב",
     "type": "audio/mpeg",
     "url": "https://www.770tv.org/",
-    "cros": true,
-    "stream": "http://770tv.no-ip.org:7777/stream/1/",
-    "features": "/img/asia/israel/mevaser-tov.png"
+    "cros": false,
+    "stream": "https://liveradio.co.il/chasidi",
+    "features": "/img/asia/israel/mevaser-tov.png",
+    "streams": [
+      {
+        "url": "https://liveradio.co.il/chasidi",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://770tv.no-ip.org:7777/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "770 AM"
   },
   "rdyw-nwsmym-mzrhyt": {
     "title": "רדיו נושמים מזרחית",
     "type": "audio/mpeg",
     "url": "https://mizrahit.fm/",
     "cros": false,
-    "stream": "https://mzr.mediacast.co.il/mzradio",
+    "stream": "https://rs.mizrahit.fm/",
     "features": "/img/asia/israel/rdyw-nwsmym-mzrhyt.png",
-    "schedule": "https://api.webrad.io/data/playlist/137/rdyw-nwsmym-mzrhyt?time="
+    "schedule": "https://api.webrad.io/data/playlist/137/rdyw-nwsmym-mzrhyt?time=",
+    "streams": [
+      {
+        "url": "https://rs.mizrahit.fm/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://mzr.mediacast.co.il/mzradio",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "darom": {
     "title": "רדיו דרום",
@@ -314,9 +515,22 @@
     "type": "audio/mpeg",
     "url": "https://www.radiom.co.il/",
     "cros": false,
-    "stream": "https://rdm.mediacast.co.il:7777/radiom",
+    "stream": "https://rs.mizrahit.fm/",
     "features": "/img/asia/israel/mizrahit.png",
-    "schedule": "https://api.webrad.io/data/playlist/137/mizrahit?time="
+    "schedule": "https://api.webrad.io/data/playlist/137/mizrahit?time=",
+    "streams": [
+      {
+        "url": "https://rs.mizrahit.fm/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://rdm.mediacast.co.il:7777/radiom",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "2000-2610": {
     "title": "רדיו ערוץ 2000",
@@ -367,5 +581,37 @@
     "cros": false,
     "stream": "https://liveradio.co.il:1100/stream/1/",
     "features": "/img/asia/israel/bbvostok.png"
+  },
+  "galey-israel": {
+    "title": "גלי ישראל",
+    "type": "audio/mpeg",
+    "signal": "94.0 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://cdn.cybercdn.live/Galei_Israel/Live/icecast.audio",
+    "features": "/img/asia/israel/galey-israel.png",
+    "source": "instant-audio"
+  },
+  "kol-hagalil-haelion-105-3fm": {
+    "title": "רדיו קול הגליל העליון",
+    "type": "audio/aac",
+    "signal": "105.3 FM",
+    "url": "https://www.1053fm.co/",
+    "cros": false,
+    "stream": "https://radio.streamgates.net/stream/galil",
+    "streams": [
+      {
+        "url": "https://radio.streamgates.net/stream/galil",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://cp16.cdnwz.net/galil",
+        "type": "audio/aac",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/israel/kol-hagalil-haelion-105-3fm.png",
+    "source": "instant-audio"
   }
 }

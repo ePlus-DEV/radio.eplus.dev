@@ -22,6 +22,13 @@
         "cros": false,
         "source": "alternative",
         "label": "VOV Media (legacy)"
+      },
+      {
+        "url": "https://audio-lss.vov.vn/live/vov1.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false,
+        "source": "alternative",
+        "label": "VOV Audio LSS"
       }
     ]
   },
@@ -48,6 +55,13 @@
         "cros": true,
         "source": "alternative",
         "label": "VOV Media (legacy)"
+      },
+      {
+        "url": "https://audio-lss.vov.vn/live/vov2.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false,
+        "source": "alternative",
+        "label": "VOV Audio LSS"
       }
     ]
   },
@@ -74,6 +88,13 @@
         "cros": false,
         "source": "alternative",
         "label": "VOV Media (legacy)"
+      },
+      {
+        "url": "https://audio-lss.vov.vn/live/vov3.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false,
+        "source": "alternative",
+        "label": "VOV Audio LSS"
       }
     ]
   },
@@ -93,6 +114,13 @@
         "cros": false,
         "source": "alternative",
         "label": "VOV4 TP.HCM (regional)"
+      },
+      {
+        "url": "https://audio-lss.vov.vn/live/vov4.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false,
+        "source": "alternative",
+        "label": "VOV Audio LSS"
       }
     ]
   },
@@ -112,6 +140,13 @@
         "cros": false,
         "source": "alternative",
         "label": "VOV4 Tây Bắc (regional)"
+      },
+      {
+        "url": "https://audio-lss.vov.vn/live/vov4.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false,
+        "source": "alternative",
+        "label": "VOV Audio LSS"
       }
     ]
   },
@@ -138,6 +173,13 @@
         "cros": false,
         "source": "alternative",
         "label": "VOV4 Tây Nguyên (regional)"
+      },
+      {
+        "url": "https://audio-lss.vov.vn/live/vov4.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false,
+        "source": "alternative",
+        "label": "VOV Audio LSS"
       }
     ]
   },
@@ -149,7 +191,16 @@
     "url": "https://vov.vn",
     "cros": false,
     "stream": "https://stream-cdn.vov.vn/live/vov4-audio_only.m3u8",
-    "features": "/img/asia/viet-nam/vov4.png"
+    "features": "/img/asia/viet-nam/vov4.png",
+    "streams": [
+      {
+        "url": "https://audio-lss.vov.vn/live/vov4.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false,
+        "source": "alternative",
+        "label": "VOV Audio LSS"
+      }
+    ]
   },
   "vov5": {
     "title": "VOV 5",
@@ -167,6 +218,13 @@
         "cros": false,
         "source": "alternative",
         "label": "VOV Media (legacy)"
+      },
+      {
+        "url": "https://audio-lss.vov.vn/live/vov5.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false,
+        "source": "alternative",
+        "label": "VOV Audio LSS"
       }
     ]
   },
@@ -430,12 +488,25 @@
   "binh-phuoc": {
     "title": "Bình Phước",
     "description": "",
-    "type": "application/x-mpegURL",
+    "type": "audio/mpeg",
     "category": "Bình Phước",
     "url": "http://bptv.vn",
     "cros": false,
-    "stream": "https://live.baobinhphuoc.com.vn/bptvlive/radio.m3u8",
-    "features": "/img/asia/viet-nam/binh-phuoc.png"
+    "stream": "https://c13.radioboss.fm:8127/stream",
+    "features": "/img/asia/viet-nam/binh-phuoc.png",
+    "streams": [
+      {
+        "url": "https://c13.radioboss.fm:8127/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://live.baobinhphuoc.com.vn/bptvlive/radio.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "binh-thuan": {
     "title": "Bình Thuận",
@@ -463,9 +534,22 @@
     "type": "application/x-mpegURL",
     "category": "Cần Thơ",
     "url": "http://canthotv.vn",
-    "cros": true,
-    "stream": "https://live.canthotv.vn/live/radio/playlist.m3u8",
-    "features": "/img/asia/viet-nam/can-tho.png"
+    "cros": false,
+    "stream": "https://live.canthotv.vn/live/radio1.stream/playlist.m3u8",
+    "features": "/img/asia/viet-nam/can-tho.png",
+    "streams": [
+      {
+        "url": "https://live.canthotv.vn/live/radio1.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://live.canthotv.vn/live/radio/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ],
+    "signal": "97.3 FM"
   },
   "da-nang": {
     "title": "Đà Nẵng",
@@ -480,13 +564,25 @@
   "ha-noi": {
     "title": "Hà Nội - FM96",
     "description": "",
-    "type": "application/x-mpegURL",
+    "type": "audio/mpeg",
     "category": "Hà Nội - FM96",
     "url": "http://hanoitv.vn",
     "cros": true,
-    "stream": "https://cloudstreamhntv.tek4tv.vn/audio/fm96/playlist.m3u8",
+    "stream": "http://222.252.21.96:8000/HANOI96",
     "features": "/img/asia/viet-nam/ha-noi.png",
-    "schedule": "https://hncaching.tek4tv.vn/api/Playlist/json/FM96_"
+    "schedule": "https://hncaching.tek4tv.vn/api/Playlist/json/FM96_",
+    "streams": [
+      {
+        "url": "http://222.252.21.96:8000/HANOI96",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://cloudstreamhntv.tek4tv.vn/audio/fm96/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "ha-noi-joyfm": {
     "title": "Hà Nội - JOYFM",
@@ -501,13 +597,25 @@
   "ha-noi-fm90": {
     "title": "Hà Nội - FM90",
     "description": "",
-    "type": "application/x-mpegURL",
+    "type": "audio/mpeg",
     "category": "Hà Nội - FM90",
     "url": "http://hanoitv.vn",
     "cros": true,
-    "stream": "https://cloudstreamhntv.tek4tv.vn/audio/thhnfm90/playlist.m3u8",
+    "stream": "http://14.162.146.90:8000/HANOI90",
     "features": "/img/asia/viet-nam/fm90.png",
-    "schedule": "https://hncaching.tek4tv.vn/api/Playlist/json/FM90_"
+    "schedule": "https://hncaching.tek4tv.vn/api/Playlist/json/FM90_",
+    "streams": [
+      {
+        "url": "http://14.162.146.90:8000/HANOI90",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://cloudstreamhntv.tek4tv.vn/audio/thhnfm90/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "hai-duong": {
     "title": "Hải Dương",
@@ -632,11 +740,24 @@
     "type": "application/x-mpegURL",
     "category": "Đồng Tháp",
     "url": "https://thdt.vn",
-    "cros": true,
+    "cros": false,
     "time": "Từ 5h - 20h",
-    "stream": "https://64d0d74b76158.streamlock.net/THDTR/thdtradio/playlist.m3u8",
+    "stream": "https://618b88f69e53b.streamlock.net/THDTR/thdtradio/playlist.m3u8",
     "features": "/img/asia/viet-nam/dong-thap.png",
-    "schedule": "https://quantri.thdt.vn/wp-json/wp/v2/get-schedule?date_start=20-09-2024&date_end=20-09-2024&type=1"
+    "schedule": "https://quantri.thdt.vn/wp-json/wp/v2/get-schedule?date_start=20-09-2024&date_end=20-09-2024&type=1",
+    "streams": [
+      {
+        "url": "https://618b88f69e53b.streamlock.net/THDTR/thdtradio/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://64d0d74b76158.streamlock.net/THDTR/thdtradio/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ],
+    "signal": "98.4 FM"
   },
   "gia-lai": {
     "title": "Gia Lai",
@@ -990,5 +1111,35 @@
     "schedule": "https://zing.eplus.dev/api/live-stream-program-list?id=IWZ979D9&time=",
     "stream": "https://multi-playlist-zmp3.zmdcdn.me/UKk_cQEl314/zhls/playback-realtime/ef512afd16b8ffe6a6a9/index.m3u8",
     "features": "/img/asia/viet-nam/nhac-thieu-nhi-zing-mp3.png"
+  },
+  "radio-binh-dinh": {
+    "title": "Radio Bình Định",
+    "type": "application/x-mpegURL",
+    "signal": "99.9 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://live.mediatech.vn/live/285acd5e43b501e4c21b0af4e55810625c8/playlist.m3u8",
+    "features": "/img/asia/viet-nam/radio-binh-dinh.png",
+    "source": "instant-audio"
+  },
+  "tieng-nuroc": {
+    "title": "Radio Tieng Nuroc Toi",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://radiotiengnuoctoi.com/",
+    "cros": false,
+    "stream": "https://cast4.servcast.net/proxy/longpham2/stream",
+    "features": "/img/asia/viet-nam/tieng-nuroc.png",
+    "source": "instant-audio"
+  },
+  "rfi-tieng-viet": {
+    "title": "RFI Tiếng Việt",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://www.rfi.fr/vi/",
+    "cros": false,
+    "stream": "https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3",
+    "features": "/img/asia/viet-nam/rfi-tieng-viet.png",
+    "source": "instant-audio"
   }
 }

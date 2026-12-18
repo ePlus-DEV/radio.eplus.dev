@@ -1,4 +1,13 @@
 {
+  "1000": {
+    "title": "Radio 1000 AM",
+    "type": "audio/mpeg",
+    "url": "https://1000noticias.com.py/",
+    "cros": false,
+    "stream": "https://1000noticias.live:8000/radio.mp3",
+    "features": "/img/south-america/paraguay/1000.png",
+    "schedule": "https://api.webrad.io/data/playlist/21/1000?time="
+  },
   "abc-cardinal": {
     "title": "ABC Cardinal",
     "type": "audio/mpeg",
@@ -149,15 +158,6 @@
     "features": "/img/south-america/paraguay/la-deportiva.png",
     "schedule": "https://api.webrad.io/data/playlist/21/la-deportiva?time="
   },
-  "1000": {
-    "title": "Radio 1000 AM",
-    "type": "audio/mpeg",
-    "url": "https://1000noticias.com.py/",
-    "cros": false,
-    "stream": "https://1000noticias.live:8000/radio.mp3",
-    "features": "/img/south-america/paraguay/1000.png",
-    "schedule": "https://api.webrad.io/data/playlist/21/1000?time="
-  },
   "kokue-poty": {
     "title": "Radio Kokue Poty",
     "type": "audio/mpeg",
@@ -269,5 +269,77 @@
     "stream": "https://rds3.desdeparaguay.net/mov660/mov660.stream/playlist.m3u8",
     "features": "/img/south-america/paraguay/regional.png",
     "schedule": "https://api.webrad.io/data/playlist/21/regional?time="
+  },
+  "106-1": {
+    "title": "Emisoras Paraguay 106.1 FM",
+    "type": "application/x-mpegURL",
+    "signal": "106.1 FM",
+    "url": "https://www.emisorasparaguay.com.py/",
+    "cros": false,
+    "stream": "https://www.desde-paraguay.com/movemisoras2/movemisoras2.stream/playlist.m3u8",
+    "features": "/img/south-america/paraguay/106-1.png",
+    "source": "instant-audio"
+  },
+  "amor": {
+    "title": "Radio Amor",
+    "type": "application/x-mpegURL",
+    "signal": "95.9 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://www.desde-paraguay.com/movamor/movamor.stream/playlist.m3u8",
+    "features": "/img/south-america/paraguay/amor.png",
+    "source": "instant-audio"
+  },
+  "america-1480": {
+    "title": "Radio América",
+    "type": "audio/mpeg",
+    "signal": "1480 AM",
+    "url": "https://radioiglesia.com/radio-en-linea",
+    "cros": false,
+    "stream": "https://stream.radioiglesia.com/hq",
+    "features": "/img/south-america/paraguay/america-1480.png",
+    "source": "instant-audio"
+  },
+  "aspen": {
+    "title": "Radio Aspen",
+    "type": "application/x-mpegURL",
+    "signal": "102.7 FM",
+    "url": "https://www.radioaspen.com.py/",
+    "cros": false,
+    "stream": "https://www.desde-paraguay.com/movaspen/movaspen.stream/playlist.m3u8",
+    "features": "/img/south-america/paraguay/aspen.png",
+    "source": "instant-audio"
+  },
+  "montecarlo": {
+    "title": "Radio Montecarlo",
+    "type": "audio/aac",
+    "signal": "100.9 FM",
+    "url": "https://www.radiomontecarlo.com.py/",
+    "cros": false,
+    "stream": "https://cast1.asurahosting.com/proxy/montecarlonew/stream",
+    "streams": [
+      {
+        "url": "https://cast1.asurahosting.com/proxy/montecarlonew/stream",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://cast1.asurahosting.com:7127/stream",
+        "type": "audio/aac",
+        "cros": true
+      }
+    ],
+    "features": "/img/south-america/paraguay/montecarlo.png",
+    "source": "instant-audio"
+  },
+  "venus": {
+    "title": "Radio Venus",
+    "type": "application/x-mpegURL",
+    "signal": "105.1 FM",
+    "url": "https://www.venus.com.py/",
+    "cros": false,
+    "stream": "https://tigocloud.desdeparaguay.net/movvenus/movvenus.stream/playlist.m3u8",
+    "features": "/img/south-america/paraguay/venus.png",
+    "source": "instant-audio"
   }
 }

@@ -158,9 +158,27 @@
     "type": "audio/mpeg",
     "url": "https://www.zabavni.hr/",
     "cros": false,
-    "stream": "https://genf196.server4you.de:8585/stream/1/",
+    "stream": "https://radiocentar.hr:8585/stream/1/",
     "features": "/img/europe/croatia/zabavni.png",
-    "schedule": "https://api.webrad.io/data/playlist/77/zabavni?time="
+    "schedule": "https://api.webrad.io/data/playlist/77/zabavni?time=",
+    "streams": [
+      {
+        "url": "https://radiocentar.hr:8585/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://radiocentar.hr:8585/stream.aac",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://genf196.server4you.de:8585/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "90.3 FM"
   },
   "hr-r-rijeka": {
     "title": "HR R Rijeka",
@@ -218,12 +236,30 @@
   },
   "studio-m": {
     "title": "Radio Studio M",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.studiom.hr/",
     "cros": false,
-    "stream": "https://azuracast.novi-net.net/radio/8040/studiom.aac",
+    "stream": "https://a4.asurahosting.com:7090/studiom.aac",
     "features": "/img/europe/croatia/studio-m.png",
-    "schedule": "https://api.webrad.io/data/playlist/77/studio-m?time="
+    "schedule": "https://api.webrad.io/data/playlist/77/studio-m?time=",
+    "streams": [
+      {
+        "url": "https://a4.asurahosting.com:7090/studiom.aac",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://a4.asurahosting.com:7090/studiom.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://azuracast.novi-net.net/radio/8040/studiom.aac",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "98.8 FM"
   },
   "hrvatski-zupanja": {
     "title": "Hrvatski Radio Zupanja",
@@ -280,11 +316,24 @@
   },
   "dunav": {
     "title": "Radio Dunav",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://radio-dunav.com/",
-    "cros": true,
-    "stream": "http://cp8.shoutcheap.com:8203/stream/1/",
-    "features": "/img/europe/croatia/dunav.png"
+    "cros": false,
+    "stream": "https://radio.shoutcheap.com/proxy/nernjako/stream",
+    "features": "/img/europe/croatia/dunav.png",
+    "streams": [
+      {
+        "url": "https://radio.shoutcheap.com/proxy/nernjako/stream",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://cp8.shoutcheap.com:8203/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "101.5 FM"
   },
   "gold": {
     "title": "Gold",
@@ -306,11 +355,29 @@
   },
   "gradski-trogir": {
     "title": "Gradski Radio Trogir",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://trogirskiportal.hr/radio_trogir/",
     "cros": true,
-    "stream": "http://144.76.39.214:6022/stream/1/",
-    "features": "/img/europe/croatia/gradski-trogir.png"
+    "stream": "http://144.76.31.108:10047/stream/1/",
+    "features": "/img/europe/croatia/gradski-trogir.png",
+    "streams": [
+      {
+        "url": "http://144.76.31.108:10047/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://144.76.31.108:10047/stream",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://144.76.39.214:6022/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "95.6 FM"
   },
   "brac": {
     "title": "Radio Brač",
@@ -369,9 +436,22 @@
     "type": "audio/mpeg",
     "url": "https://www.radio-ludbreg.hr/",
     "cros": false,
-    "stream": "https://a1.asurahosting.com:9670/stream/1/",
+    "stream": "https://a1.asurahosting.com/listen/radioludbreg/radio.mp3",
     "features": "/img/europe/croatia/ludbreg.png",
-    "schedule": "https://api.webrad.io/data/playlist/77/ludbreg?time="
+    "schedule": "https://api.webrad.io/data/playlist/77/ludbreg?time=",
+    "streams": [
+      {
+        "url": "https://a1.asurahosting.com/listen/radioludbreg/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://a1.asurahosting.com:9670/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "93.4 FM"
   },
   "sibenik": {
     "title": "Radio Sibenik",

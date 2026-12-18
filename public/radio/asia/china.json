@@ -385,9 +385,21 @@
     "type": "application/x-mpegURL",
     "signal": "92.4 FM",
     "url": "http://www.radiofoshan.com.cn/fm924/index.html",
-    "cros": true,
-    "stream": "https://play.radiofoshan.com.cn/live/1400389414_BSID_42_audio.m3u8",
-    "features": "/img/asia/china/fu-shan924.png"
+    "cros": false,
+    "stream": "https://radiopull.radiofoshan.com.cn/live/1400820947_BSID_42_audio.m3u8",
+    "features": "/img/asia/china/fu-shan924.png",
+    "streams": [
+      {
+        "url": "https://radiopull.radiofoshan.com.cn/live/1400820947_BSID_42_audio.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://play.radiofoshan.com.cn/live/1400389414_BSID_42_audio.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "an-hui-nong-cun": {
     "title": "安徽农村广播",
@@ -397,5 +409,35 @@
     "cros": false,
     "stream": "https://lhttp.qingting.fm/live/1950/64k.mp3",
     "features": "/img/asia/china/an-hui-nong-cun.png"
+  },
+  "chinese-music": {
+    "title": "中国古典音乐",
+    "type": "audio/ogg",
+    "signal": "Stream",
+    "url": "https://chinesemusicworld.com/",
+    "cros": false,
+    "stream": "https://radio.chinesemusicworld.com/chinesemusic.ogg",
+    "features": "/img/asia/china/chinese-music.png",
+    "source": "instant-audio"
+  },
+  "zhejiang-ladies": {
+    "title": "浙江女主播电台",
+    "type": "application/x-mpegURL",
+    "signal": "104.5 FM",
+    "url": "https://www.cztv.com/broadcast/",
+    "cros": false,
+    "stream": "https://ali-m-l.cztv.com/channels/lantian/fm1045/128k.m3u8",
+    "features": "/img/asia/china/zhejiang-ladies.png",
+    "source": "instant-audio"
+  },
+  "xiang-gang5tai": {
+    "title": "香港电台网站第5台",
+    "type": "application/x-mpegURL",
+    "signal": "99.4 FM",
+    "url": "https://www.rthk.hk/radio/radio5",
+    "cros": false,
+    "stream": "https://rthkaudio5-lh.akamaihd.net/i/radio5_1@355868/master.m3u8",
+    "features": "/img/asia/china/xiang-gang5tai.png",
+    "source": "instant-audio"
   }
 }

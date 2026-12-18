@@ -186,21 +186,47 @@
   },
   "sol-mendoza": {
     "title": "Estación del Sol (Mendoza)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://estaciondelsol.elsol.com.ar/",
     "cros": false,
-    "stream": "https://streamserver-2.xyz/listen/estacion_del_sol/radio.aac",
+    "stream": "https://estaciondelsolonline.com.ar:8000/radio.aac",
     "features": "/img/south-america/argentina/sol-mendoza.png",
-    "schedule": "https://api.webrad.io/data/playlist/18/sol-mendoza?time="
+    "schedule": "https://api.webrad.io/data/playlist/18/sol-mendoza?time=",
+    "streams": [
+      {
+        "url": "https://estaciondelsolonline.com.ar:8000/radio.aac",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://streamserver-2.xyz/listen/estacion_del_sol/radio.aac",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "100.9 FM"
   },
   "tkm-radio": {
     "title": "Radio One",
     "type": "application/x-mpegURL",
     "url": "https://www.radioone1037.fm/",
     "cros": false,
-    "stream": "https://s8.stweb.tv/one/live/playlist.m3u8",
+    "stream": "https://one.stweb.tv/one/live/playlist.m3u8",
     "features": "/img/south-america/argentina/tkm-radio.png",
-    "schedule": "https://api.webrad.io/data/playlist/18/tkm-radio?time="
+    "schedule": "https://api.webrad.io/data/playlist/18/tkm-radio?time=",
+    "streams": [
+      {
+        "url": "https://one.stweb.tv/one/live/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://s8.stweb.tv/one/live/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "103.7 FM"
   },
   "rosario-3": {
     "title": "Radio Rosario 3",
@@ -365,5 +391,27 @@
     "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/OKTUBRE_SC",
     "features": "/img/south-america/argentina/oktubre-fm.png",
     "schedule": "https://api.webrad.io/data/playlist/18/oktubre-fm?time="
+  },
+  "radio-dos": {
+    "title": "Radio 2",
+    "type": "audio/aac",
+    "signal": "1230 AM",
+    "url": "https://www.rosario3.com/",
+    "cros": true,
+    "stream": "http://streaming320tb.locucionar.com:8000/stream/1/",
+    "streams": [
+      {
+        "url": "http://streaming320tb.locucionar.com:8000/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://streaming320tb.locucionar.com:8000/stream",
+        "type": "audio/aac",
+        "cros": true
+      }
+    ],
+    "features": "/img/south-america/argentina/radio-dos.png",
+    "source": "instant-audio"
   }
 }

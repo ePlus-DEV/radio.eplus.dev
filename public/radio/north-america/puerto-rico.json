@@ -1,21 +1,47 @@
 {
   "noti-uno": {
     "title": "Noti Uno",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.notiuno.com/",
     "cros": true,
-    "stream": "https://server20.servistreaming.com:9022/stream",
+    "stream": "http://server20.servistreaming.com:8022/stream",
     "features": "/img/north-america/puerto-rico/noti-uno.png",
-    "favorite": true
+    "favorite": true,
+    "streams": [
+      {
+        "url": "http://server20.servistreaming.com:8022/stream",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://server20.servistreaming.com:9022/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "630 AM"
   },
   "mega": {
     "title": "La Mega",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.lamusica.com/stations/wmeg",
     "cros": false,
-    "stream": "https://live.wostreaming.net/direct/sbsystems-wmegfmaac-imc1",
+    "stream": "https://liveaudio.lamusica.com/PR_WMEG_icy",
     "features": "/img/north-america/puerto-rico/mega.png",
-    "schedule": "https://api.webrad.io/data/playlist/46/mega?time="
+    "schedule": "https://api.webrad.io/data/playlist/46/mega?time=",
+    "streams": [
+      {
+        "url": "https://liveaudio.lamusica.com/PR_WMEG_icy",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://live.wostreaming.net/direct/sbsystems-wmegfmaac-imc1",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "106.9 FM"
   },
   "nueva-vida": {
     "title": "Nueva Vida",
@@ -31,8 +57,21 @@
     "type": "audio/mpeg",
     "url": "https://magic973.com",
     "cros": false,
-    "stream": "https://stream.eleden.com:8210/magic.aac",
-    "features": "/img/north-america/puerto-rico/magic.png"
+    "stream": "https://a4.asurahosting.com:6760/radio.mp3",
+    "features": "/img/north-america/puerto-rico/magic.png",
+    "streams": [
+      {
+        "url": "https://a4.asurahosting.com:6760/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.eleden.com:8210/magic.aac",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "97.3 FM"
   },
   "kq105": {
     "title": "KQ105",
@@ -45,12 +84,25 @@
   },
   "zeta": {
     "title": "Zeta",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.lamusica.com/stations/wznt",
     "cros": false,
-    "stream": "https://live.wostreaming.net/direct/sbsystems-wzntfmaac-imc1",
+    "stream": "https://liveaudio.lamusica.com/PR_WZNT_icy",
     "features": "/img/north-america/puerto-rico/zeta.png",
-    "schedule": "https://api.webrad.io/data/playlist/46/zeta?time="
+    "schedule": "https://api.webrad.io/data/playlist/46/zeta?time=",
+    "streams": [
+      {
+        "url": "https://liveaudio.lamusica.com/PR_WZNT_icy",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://live.wostreaming.net/direct/sbsystems-wzntfmaac-imc1",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "93.7 FM"
   },
   "redentor": {
     "title": "Redentor",
@@ -62,12 +114,25 @@
   },
   "la-nueva": {
     "title": "La Nueva",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.lamusica.com/stations/woda",
     "cros": false,
-    "stream": "https://live.wostreaming.net/direct/sbsystems-wodafmaac-imc1",
+    "stream": "https://liveaudio.lamusica.com/PR_WODA_icy",
     "features": "/img/north-america/puerto-rico/la-nueva.png",
-    "schedule": "https://api.webrad.io/data/playlist/46/la-nueva?time="
+    "schedule": "https://api.webrad.io/data/playlist/46/la-nueva?time=",
+    "streams": [
+      {
+        "url": "https://liveaudio.lamusica.com/PR_WODA_icy",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://live.wostreaming.net/direct/sbsystems-wodafmaac-imc1",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "94.7 FM"
   },
   "salsoul": {
     "title": "Salsoul (San Juan)",
@@ -91,10 +156,28 @@
     "title": "Radio Renacer",
     "type": "audio/mpeg",
     "url": "",
-    "cros": true,
-    "stream": "http://unoredradio.com:9850/;",
+    "cros": false,
+    "stream": "https://sp.unoredcdn.net/8150/stream/1/",
     "features": "/img/north-america/puerto-rico/renacer.png",
-    "schedule": "https://api.webrad.io/data/playlist/46/renacer?time="
+    "schedule": "https://api.webrad.io/data/playlist/46/renacer?time=",
+    "streams": [
+      {
+        "url": "https://sp.unoredcdn.net/8150/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://sp.unoredcdn.net:8150/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://unoredradio.com:9850/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "106.1 FM"
   },
   "la-x": {
     "title": "La X",
@@ -149,12 +232,25 @@
   },
   "universidad": {
     "title": "Radio Universidad",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.wrtu.pr/",
-    "cros": true,
-    "stream": "http://streaming.radiouniversidad.pr:8062/;",
+    "cros": false,
+    "stream": "https://cast3.my-control-panel.com/proxy/wrtu/stream",
     "features": "/img/north-america/puerto-rico/universidad.png",
-    "schedule": "https://api.webrad.io/data/playlist/46/universidad?time="
+    "schedule": "https://api.webrad.io/data/playlist/46/universidad?time=",
+    "streams": [
+      {
+        "url": "https://cast3.my-control-panel.com/proxy/wrtu/stream",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://streaming.radiouniversidad.pr:8062/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "89.7 FM"
   },
   "familia": {
     "title": "La Estación de La Familia",
@@ -220,11 +316,24 @@
   },
   "sacra": {
     "title": "Radio Sacra",
-    "type": "application/x-mpegURL",
-    "url": "",
+    "type": "audio/aac",
+    "url": "https://sacrafm.com/",
     "cros": false,
-    "stream": "https://stream.eleden.com:1936/rsacrac.aac/rsacrac.aac.stream/playlist.m3u8?DVR",
-    "features": "/img/north-america/puerto-rico/sacra.png"
+    "stream": "https://stream.eleden.com:8112/rsacrac.aac",
+    "features": "/img/north-america/puerto-rico/sacra.png",
+    "streams": [
+      {
+        "url": "https://stream.eleden.com:8112/rsacrac.aac",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stream.eleden.com:1936/rsacrac.aac/rsacrac.aac.stream/playlist.m3u8?DVR",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "91.7 FM"
   },
   "paraiso": {
     "title": "Radio Paraíso",
@@ -274,9 +383,22 @@
     "type": "audio/mpeg",
     "url": "https://new.unicaradioam.com/",
     "cros": true,
-    "stream": "https://stream.zenolive.com/mynk236wt4zuv",
+    "stream": "http://whsh4u-server.com:11020/stream",
     "features": "/img/north-america/puerto-rico/unica.png",
-    "schedule": "https://api.webrad.io/data/playlist/46/unica?time="
+    "schedule": "https://api.webrad.io/data/playlist/46/unica?time=",
+    "streams": [
+      {
+        "url": "http://whsh4u-server.com:11020/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://stream.zenolive.com/mynk236wt4zuv",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "1230 AM"
   },
   "wipr": {
     "title": "WIPR AM",
@@ -371,8 +493,73 @@
     "title": "X61 Radio",
     "type": "audio/mpeg",
     "url": "https://www.x61radio.com/",
+    "cros": false,
+    "stream": "https://us1.streamingpulse.com/ssl/X61Radio",
+    "features": "/img/north-america/puerto-rico/x61.png",
+    "streams": [
+      {
+        "url": "https://us1.streamingpulse.com/ssl/X61Radio",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://unoredradio.com:9842/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "610 AM"
+  },
+  "altitud-estereo": {
+    "title": "Altitud Estéreo",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://altitudestereo.com/",
+    "cros": false,
+    "stream": "https://az01-uk.autopo.st/listen/altitud_estereo/radio.mp3",
+    "features": "/img/north-america/puerto-rico/altitud-estereo.png",
+    "source": "instant-audio"
+  },
+  "estereo-tempo": {
+    "title": "Estéreo Tempo",
+    "type": "audio/aac",
+    "signal": "96.5 FM",
+    "url": "https://www.lamusica.com/",
+    "cros": false,
+    "stream": "https://liveaudio.lamusica.com/PR_WRXD_icy",
+    "features": "/img/north-america/puerto-rico/estereo-tempo.png",
+    "source": "instant-audio"
+  },
+  "maxima-99-9-san-juan": {
+    "title": "Máxima 99.9 (San Juan)",
+    "type": "audio/mpeg",
+    "signal": "99.9 FM",
+    "url": "",
     "cros": true,
-    "stream": "http://unoredradio.com:9842/;",
-    "features": "/img/north-america/puerto-rico/x61.png"
+    "stream": "http://us3.streamingpulse.com:7068/stream/1/",
+    "features": "/img/north-america/puerto-rico/maxima-99-9-san-juan.png",
+    "source": "instant-audio"
+  },
+  "wiac-san-juan": {
+    "title": "WIAC (San Juan)",
+    "type": "audio/mpeg",
+    "signal": "740 AM",
+    "url": "https://wiac740.com/",
+    "cros": false,
+    "stream": "https://sp.unoredcdn.net:8044/stream/1/",
+    "streams": [
+      {
+        "url": "https://sp.unoredcdn.net:8044/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://sp.unoredcdn.net/8044/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "features": "/img/north-america/puerto-rico/wiac-san-juan.png",
+    "source": "instant-audio"
   }
 }

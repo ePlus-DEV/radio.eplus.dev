@@ -196,9 +196,10 @@
     "title": "Telugu One Tori FM UK GMT",
     "type": "audio/mpeg",
     "url": "https://www.toucheradio.com/",
-    "cros": false,
-    "stream": "https://stream.teluguoneradio.com/index.html?sid=1",
-    "features": "/img/asia/india/teluguone-tori.png"
+    "cros": true,
+    "stream": "http://stream.teluguoneradio.com:8164/stream/1/",
+    "features": "/img/asia/india/teluguone-tori.png",
+    "signal": "Stream"
   },
   "chann-pardesi": {
     "title": "Radio Chann Pardesi",
@@ -222,9 +223,22 @@
     "type": "audio/mpeg",
     "url": "https://tamilchristianradio.org/",
     "cros": false,
-    "stream": "https://eu2.fastcast4u.com/proxy/tamilchristianradio?mp=/stream/1/",
+    "stream": "https://centova71.instainternet.com/proxy/tamilchristianradio?mp=/stream/1/",
     "features": "/img/asia/india/tamil-christian.png",
-    "schedule": "https://api.webrad.io/data/playlist/3/tamil-christian?time="
+    "schedule": "https://api.webrad.io/data/playlist/3/tamil-christian?time=",
+    "streams": [
+      {
+        "url": "https://centova71.instainternet.com/proxy/tamilchristianradio?mp=/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://eu2.fastcast4u.com/proxy/tamilchristianradio?mp=/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "india": {
     "title": "Radio India",
@@ -309,5 +323,213 @@
     "cros": false,
     "stream": "https://stream.sssmediacentre.org:8000/autobhajan",
     "features": "/img/asia/india/sai-global-harmony.png"
+  },
+  "big-92-7": {
+    "title": "Big FM",
+    "type": "audio/mpeg",
+    "signal": "92.7 FM",
+    "url": "https://www.bigfmindia.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/dbstwo3dvhhtv",
+    "features": "/img/asia/india/big-92-7.png",
+    "source": "instant-audio"
+  },
+  "canadian-tamil": {
+    "title": "Canadian Tamil Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://ctr24.com/",
+    "cros": false,
+    "stream": "https://ctr24-backend.vercel.app/api/stream/live",
+    "features": "/img/asia/india/canadian-tamil.png",
+    "source": "instant-audio"
+  },
+  "gtbc": {
+    "title": "GTBC FM",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream-287.surfernetwork.com/ngpcnj4t56gvv",
+    "features": "/img/asia/india/gtbc.png",
+    "source": "instant-audio"
+  },
+  "afsana": {
+    "title": "Radio Afsana",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://radio-afsana-live.base44.app/",
+    "cros": false,
+    "stream": "https://us9.maindigitalstream.com/stream/radioafsana",
+    "streams": [
+      {
+        "url": "https://us9.maindigitalstream.com/stream/radioafsana",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://us9.streamingpulse.com:7058/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/india/afsana.png",
+    "source": "instant-audio"
+  },
+  "islam-malayalam": {
+    "title": "Radio Islam",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://radioislam.in/",
+    "cros": false,
+    "stream": "https://radioislamin.out.airtime.pro:8000/radioislamin_a",
+    "features": "/img/asia/india/islam-malayalam.png",
+    "source": "instant-audio"
+  },
+  "maria": {
+    "title": "Radio Maria",
+    "type": "audio/aac",
+    "signal": "Stream",
+    "url": "https://www.radiomaria.org.in/",
+    "cros": false,
+    "stream": "https://dreamsiteradiocp2.com/proxy/rmindia1?mp=/stream/1/",
+    "streams": [
+      {
+        "url": "https://dreamsiteradiocp2.com/proxy/rmindia1?mp=/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://dreamsiteradiocp.com:8002/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/india/maria.png",
+    "source": "instant-audio"
+  },
+  "mirchi-fm": {
+    "title": "Radio Mirchi",
+    "type": "audio/aac",
+    "signal": "98.3 FM",
+    "url": "https://mirchi.in/stories",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/NJS_HIN_ESTAAC_SC",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NJS_HIN_ESTAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NJS_HIN_EST_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "features": "/img/asia/india/mirchi-fm.png",
+    "source": "instant-audio"
+  },
+  "sangeet": {
+    "title": "Radio Sangeet",
+    "type": "audio/mpeg",
+    "signal": "106.1 FM",
+    "url": "https://sangeet1061.com/",
+    "cros": false,
+    "stream": "https://audio-edge-3mayu.fra.h.radiomast.io/22e2c991-fc0c-4242-8cba-0a64d0aea809",
+    "features": "/img/asia/india/sangeet.png",
+    "source": "instant-audio"
+  },
+  "sher-e-punjabi": {
+    "title": "Sher-E-Punjab",
+    "type": "application/x-mpegURL",
+    "signal": "600 AM",
+    "url": "https://www.sherepunjabradio.ca/",
+    "cros": false,
+    "stream": "https://ais-sa1.streamon.fm/7676_48k.aac/playlist.m3u8",
+    "features": "/img/asia/india/sher-e-punjabi.png",
+    "source": "instant-audio"
+  },
+  "sunrise": {
+    "title": "Sunrise Radio (Yorkshire)",
+    "type": "audio/mpeg",
+    "signal": "103.2 FM",
+    "url": "https://www.sunriseradio.fm/",
+    "cros": false,
+    "stream": "https://stream1.themediasite.co.uk/8070/high",
+    "features": "/img/asia/india/sunrise.png",
+    "source": "instant-audio"
+  },
+  "olli": {
+    "title": "Tamil Olli",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "http://www.trttamilolli.com/",
+    "cros": true,
+    "stream": "http://radio3.pro-fhi.net:9035/stream.mp3",
+    "features": "/img/asia/india/olli.png",
+    "source": "instant-audio"
+  },
+  "teluguone": {
+    "title": "Telugu One",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://teluguoneradio.com/",
+    "cros": true,
+    "stream": "http://stream.teluguoneradio.com:8164/stream/1/",
+    "features": "/img/asia/india/teluguone.png",
+    "source": "instant-audio"
+  },
+  "classics-punjabi": {
+    "title": "The Classics",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://sikhnet.com/",
+    "cros": false,
+    "stream": "https://radio.sikhnet.com/proxy/channel6/autodj",
+    "streams": [
+      {
+        "url": "https://radio.sikhnet.com/proxy/channel6/autodj",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://radio2.sikhnet.com:8501/autodj",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/india/classics-punjabi.png",
+    "source": "instant-audio"
+  },
+  "shivam-tamil": {
+    "title": "Thiruneriya Thamizhosai",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://shaivam.org/radio-thiruneriya-thamizhosai/",
+    "cros": false,
+    "stream": "https://radio.shaivam.org/listen/thiruneriya-thamizhosai/radio.mp3",
+    "features": "/img/asia/india/shivam-tamil.png",
+    "source": "instant-audio"
+  },
+  "thuthi-fm": {
+    "title": "Thuthi FM",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://www.thuthi.fm/",
+    "cros": false,
+    "stream": "https://streams.radio.co/s790fe269d/listen",
+    "features": "/img/asia/india/thuthi-fm.png",
+    "source": "instant-audio"
+  },
+  "vaanmalar": {
+    "title": "Vaanmalar FM",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "http://www.vaanmalarfm.in/",
+    "cros": false,
+    "stream": "https://cast4.my-control-panel.com/proxy/vaanmalar2/stream",
+    "features": "/img/asia/india/vaanmalar.png",
+    "source": "instant-audio"
   }
 }

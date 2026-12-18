@@ -60,13 +60,40 @@
   },
   "one-fm": {
     "title": "One FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "91.3 FM",
     "url": "https://www.onefm.sg",
     "cros": false,
-    "stream": "https://23743.live.streamtheworld.com/ONE_FM_913_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913AAC_SC",
     "features": "/img/asia/singapore/one-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/one-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/one-fm?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ONE_FM_913_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://22243.live.streamtheworld.com/ONE_FM_913AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22283.live.streamtheworld.com/ONE_FM_913_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://23743.live.streamtheworld.com/ONE_FM_913_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "oli": {
     "title": "Radio Oli",
@@ -100,13 +127,40 @@
   },
   "ufm-1003": {
     "title": "Radio UFM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "100.3 FM",
     "url": "https://www.ufm1003.sg/",
     "cros": false,
-    "stream": "https://23743.live.streamtheworld.com/UFM_1003_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC_SC",
     "features": "/img/asia/singapore/ufm-1003.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/ufm-1003?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/ufm-1003?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://28093.live.streamtheworld.com/UFM_1003AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://27223.live.streamtheworld.com/UFM_1003_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://23743.live.streamtheworld.com/UFM_1003_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "warna": {
     "title": "Radio Warna",
@@ -220,13 +274,40 @@
   },
   "money-89-3": {
     "title": "Money FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "89.3 FM",
     "url": "https://www.moneyfm893.sg",
     "cros": false,
-    "stream": "https://23683.live.streamtheworld.com/MONEY_893_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893AAC_SC",
     "features": "/img/asia/singapore/money-89-3.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/money-89-3?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/money-89-3?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MONEY_893_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://22243.live.streamtheworld.com/MONEY_893AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://28093.live.streamtheworld.com/MONEY_893_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://23683.live.streamtheworld.com/MONEY_893_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "973fm": {
     "title": "Radio 973 FM",
@@ -254,9 +335,21 @@
     "signal": "Stream",
     "url": "https://www.nagafm.com/",
     "cros": false,
-    "stream": "https://rdopanel.cobrasoftwares.org:1065/stream",
+    "stream": "https://api.cobrasoftwares.in/api/radio/public/stations/b899c83d-46fe-4f85-9b59-db89eb9f8eee/listen?tenant_id=1d8d0fa4-a69e-45e9-b4e5-8e78bd3e202d&mount=%2Fmp3&portal_host=live.nagafm.in&t=1792572108432",
     "features": "/img/asia/singapore/naga-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/naga-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/naga-fm?time=",
+    "streams": [
+      {
+        "url": "https://api.cobrasoftwares.in/api/radio/public/stations/b899c83d-46fe-4f85-9b59-db89eb9f8eee/listen?tenant_id=1d8d0fa4-a69e-45e9-b4e5-8e78bd3e202d&mount=%2Fmp3&portal_host=live.nagafm.in&t=1792572108432",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://rdopanel.cobrasoftwares.org:1065/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "ccn-cyprus-chinese": {
     "title": "CCN Cyprus Chinese Radio Tv",
@@ -274,9 +367,21 @@
     "signal": "Stream",
     "url": "https://www.rmelody.net",
     "cros": false,
-    "stream": "https://bjornfalcon-gecko.radioca.st/autodj",
+    "stream": "https://ssl.geckohost.nz/proxy/bjorn?mp=/stream",
     "features": "/img/asia/singapore/melody-with-brother-bjorn.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/melody-with-brother-bjorn?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/melody-with-brother-bjorn?time=",
+    "streams": [
+      {
+        "url": "https://ssl.geckohost.nz/proxy/bjorn?mp=/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://bjornfalcon-gecko.radioca.st/autodj",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "orion-station": {
     "title": "Orion Station",
@@ -351,8 +456,80 @@
     "type": "audio/mpeg",
     "url": "http://www.axr.online/",
     "cros": false,
-    "stream": "https://23743.live.streamtheworld.com/AXRAAC_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/AXR_SINGAPORE_SC",
     "features": "/img/asia/singapore/axr.png",
-    "schedule": "https://api.webrad.io/data/playlist/66/axr?time="
+    "schedule": "https://api.webrad.io/data/playlist/66/axr?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AXR_SINGAPORE_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://28103.live.streamtheworld.com/AXR_SINGAPORE_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://23743.live.streamtheworld.com/AXRAAC_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
+  },
+  "88-3jia-k-pop": {
+    "title": "88.3JIA K-Pop",
+    "type": "audio/aac",
+    "signal": "Stream",
+    "url": "https://www.camokakis.sg/",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/JIA_KPOP_S01AAC_SC",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JIA_KPOP_S01AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JIA_KPOP_S01_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://22283.live.streamtheworld.com/JIA_KPOP_S01AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22273.live.streamtheworld.com/JIA_KPOP_S01_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "features": "/img/asia/singapore/88-3jia-k-pop.png",
+    "source": "instant-audio"
+  },
+  "88-3jia-web-hits": {
+    "title": "88.3JIA Web Hits",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/883JIA_SC",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/883JIA_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://27253.live.streamtheworld.com/883JIA_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "features": "/img/asia/singapore/88-3jia-web-hits.png",
+    "source": "instant-audio"
   }
 }

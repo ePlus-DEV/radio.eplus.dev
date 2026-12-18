@@ -99,12 +99,30 @@
   },
   "m-1": {
     "title": "m-1",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "http://m-1.lt/",
-    "cros": true,
-    "stream": "http://radio.m-1.fm/lietus/MP3320",
+    "cros": false,
+    "stream": "https://stream.m-1.fm/m1/aacp64",
     "features": "https://s3.eplus.dev/i/station-on-air.png",
-    "source": "radio-browser:4a097926-fed9-4d61-8ed0-bc8fcf66df83"
+    "source": "radio-browser:4a097926-fed9-4d61-8ed0-bc8fcf66df83",
+    "streams": [
+      {
+        "url": "https://stream.m-1.fm/m1/aacp64",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://radio.m-1.fm/m1/aacp64",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://radio.m-1.fm/lietus/MP3320",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "105.9 FM"
   },
   "laluna-aac": {
     "title": "Laluna [AAC]",
@@ -774,5 +792,146 @@
     "stream": "http://sigi2kas.asuscomm.com:8000/stream",
     "features": "https://s3.eplus.dev/i/station-on-air.png",
     "source": "radio-browser:35162bfe-068b-47c4-a247-a50d4aa19625"
+  },
+  "fm99": {
+    "title": "FM99",
+    "type": "audio/mpeg",
+    "signal": "99.0 FM",
+    "url": "https://fm99.lt/",
+    "cros": false,
+    "stream": "https://securestream.casthost.net:8617/fm99",
+    "features": "/img/europe/lithuania/fm99.png",
+    "source": "instant-audio"
+  },
+  "jazz-fm": {
+    "title": "Jazz FM",
+    "type": "application/x-mpegURL",
+    "signal": "99.3 FM",
+    "url": "https://jazzfm.lt/",
+    "cros": true,
+    "stream": "http://wowzaott1.penki.lt:1935/jazzfm/jazzfm.stream/playlist.m3u8",
+    "features": "/img/europe/lithuania/jazz-fm.png",
+    "source": "instant-audio"
+  },
+  "power-hit": {
+    "title": "Power Hit Radio",
+    "type": "audio/aac",
+    "signal": "95.9 FM",
+    "url": "https://powerhitradio.tv3.lt/",
+    "cros": false,
+    "stream": "https://n03a-eu.rcs.revma.com/f31w7e0fveuvv",
+    "features": "/img/europe/lithuania/power-hit.png",
+    "source": "instant-audio"
+  },
+  "radijo-stotis-kelyje": {
+    "title": "Radijo Stotis Kelyje ( Klaipėda)",
+    "type": "audio/mpeg",
+    "signal": "99.8 FM",
+    "url": "https://radijaskelyje.lt/",
+    "cros": false,
+    "stream": "https://solid55.streamupsolutions.com/proxy/ugeiluxh?mp=/live",
+    "streams": [
+      {
+        "url": "https://solid55.streamupsolutions.com/proxy/ugeiluxh?mp=/live",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://solid55.streamupsolutions.com/proxy/ugeiluxh?mp=/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://solid55.streamupsolutions.com:8024/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/europe/lithuania/radijo-stotis-kelyje.png",
+    "source": "instant-audio"
+  },
+  "lietus": {
+    "title": "Radio Lietus",
+    "type": "audio/aac",
+    "signal": "103.7 FM",
+    "url": "https://m1play.15min.lt/lietus",
+    "cros": false,
+    "stream": "https://stream.m-1.fm/lietus/aacp64",
+    "streams": [
+      {
+        "url": "https://stream.m-1.fm/lietus/aacp64",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://radio.m-1.fm/lietus/aacp64",
+        "type": "audio/aac",
+        "cros": false
+      }
+    ],
+    "features": "/img/europe/lithuania/lietus.png",
+    "source": "instant-audio"
+  },
+  "znad-wilii": {
+    "title": "Radio Znad Wilii",
+    "type": "audio/mpeg",
+    "signal": "103.8 FM",
+    "url": "https://zw.lt/",
+    "cros": false,
+    "stream": "https://plays.zw.lt/zw128",
+    "features": "/img/europe/lithuania/znad-wilii.png",
+    "source": "instant-audio"
+  },
+  "relax-fm": {
+    "title": "Relax FM",
+    "type": "audio/mpeg",
+    "signal": "104.3 FM",
+    "url": "https://relaxfm.lt/",
+    "cros": false,
+    "stream": "https://stream4.radijas.lt/relaxfm",
+    "features": "/img/europe/lithuania/relax-fm.png",
+    "source": "instant-audio"
+  },
+  "rs2": {
+    "title": "RS2",
+    "type": "audio/mpeg",
+    "signal": "97.8 FM",
+    "url": "https://rs2.lt/",
+    "cros": true,
+    "stream": "http://rs2online.eu:8000/stream/1/",
+    "features": "/img/europe/lithuania/rs2.png",
+    "source": "instant-audio"
+  },
+  "taktas-fm": {
+    "title": "Taktas FM",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://taktasfm.lt/",
+    "cros": false,
+    "stream": "https://c20.radioboss.fm:8752/stream",
+    "features": "/img/europe/lithuania/taktas-fm.png",
+    "source": "instant-audio"
+  },
+  "upso": {
+    "title": "UPSO Radijas",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://www.upsoradijas.lt/",
+    "cros": false,
+    "stream": "https://klausyk.upsoradijas.lt/upsas_320",
+    "streams": [
+      {
+        "url": "https://klausyk.upsoradijas.lt/upsas_320",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://upsas.eu:8000/upsas_320",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/europe/lithuania/upso.png",
+    "source": "instant-audio"
   }
 }

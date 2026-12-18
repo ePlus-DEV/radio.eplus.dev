@@ -32,18 +32,54 @@
     "type": "audio/mpeg",
     "url": "https://radiocorporacionelsalvador.com/",
     "cros": false,
-    "stream": "https://streaming.rcs.com.sv/8008/stream",
+    "stream": "https://streaming.rcs.com.sv/proxy/abc/stream",
     "features": "/img/central-america/el-salvador/abc.png",
-    "schedule": "https://api.webrad.io/data/playlist/36/abc?time="
+    "schedule": "https://api.webrad.io/data/playlist/36/abc?time=",
+    "streams": [
+      {
+        "url": "https://streaming.rcs.com.sv/proxy/abc/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://51.159.6.58:8008/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://streaming.rcs.com.sv/8008/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "100.1 FM"
   },
   "radio-la-chevere": {
     "title": "Radio La Chévere (San Salvador)",
     "type": "audio/mpeg",
     "url": "https://radiocorporacionelsalvador.com/",
     "cros": false,
-    "stream": "https://streaming.rcs.com.sv/8006/stream",
+    "stream": "https://streaming.rcs.com.sv/proxy/chevere/stream",
     "features": "/img/central-america/el-salvador/radio-la-chevere.png",
-    "schedule": "https://api.webrad.io/data/playlist/36/radio-la-chevere?time="
+    "schedule": "https://api.webrad.io/data/playlist/36/radio-la-chevere?time=",
+    "streams": [
+      {
+        "url": "https://streaming.rcs.com.sv/proxy/chevere/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://51.159.6.58:8009/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://streaming.rcs.com.sv/8006/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "100.9 FM"
   },
   "scan": {
     "title": "Scan (San Salvador)",
@@ -119,20 +155,46 @@
   "que-buena-san-salvador": {
     "title": "Radio Que Buena FM (San Salvador)",
     "type": "audio/mpeg",
-    "url": "",
+    "url": "https://www.quebuena.com.sv/",
     "cros": false,
-    "stream": "https://streamingv2.shoutcast.com/radio-que-buena",
+    "stream": "https://cast3.my-control-panel.com/proxy/gabriel4/stream",
     "features": "/img/central-america/el-salvador/que-buena-san-salvador.png",
-    "schedule": "https://api.webrad.io/data/playlist/36/que-buena-san-salvador?time="
+    "schedule": "https://api.webrad.io/data/playlist/36/que-buena-san-salvador?time=",
+    "streams": [
+      {
+        "url": "https://cast3.my-control-panel.com/proxy/gabriel4/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://streamingv2.shoutcast.com/radio-que-buena",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "88.9 FM"
   },
   "pantera-san-salvador": {
     "title": "Radio La Pantera (San Salvador)",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://lapantera981.com/",
-    "cros": true,
-    "stream": "http://144.91.98.151:8020/live",
+    "cros": false,
+    "stream": "https://live-ca1.cdnrad.com/hls/radio-2116/live.m3u8",
     "features": "/img/central-america/el-salvador/pantera-san-salvador.png",
-    "schedule": "https://api.webrad.io/data/playlist/36/pantera-san-salvador?time="
+    "schedule": "https://api.webrad.io/data/playlist/36/pantera-san-salvador?time=",
+    "streams": [
+      {
+        "url": "https://live-ca1.cdnrad.com/hls/radio-2116/live.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://144.91.98.151:8020/live",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "98.1 FM"
   },
   "verdad": {
     "title": "Radio Verdad (San Salvador)",
@@ -216,10 +278,23 @@
     "title": "Radio Paz (San Salvador)",
     "type": "audio/mpeg",
     "url": "https://www.radiopaz.com.sv/",
-    "cros": true,
-    "stream": "http://cp4.shoutcheap.com:8107/stream/1/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/ub7p7k2wgdeuv",
     "features": "/img/central-america/el-salvador/paz-san-salvador.png",
-    "schedule": "https://api.webrad.io/data/playlist/36/paz-san-salvador?time="
+    "schedule": "https://api.webrad.io/data/playlist/36/paz-san-salvador?time=",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/ub7p7k2wgdeuv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://cp4.shoutcheap.com:8107/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "88.5 FM"
   },
   "laser-san-salvador": {
     "title": "Laser Espanol (San Salvador)",
@@ -260,9 +335,22 @@
     "type": "application/x-mpegURL",
     "url": "https://megavision.univtec.com/#!/live/radio",
     "cros": false,
-    "stream": "https://mgv-fuego.akamaized.net/hls/live/2039834/MGV_FUEGO/0/streamPlaylist.m3u8",
+    "stream": "https://mgvfuego-ioriver-cdn.encoders.immergo.tv/master.m3u8",
     "features": "/img/central-america/el-salvador/fuego-san-salvador.png",
-    "schedule": "https://api.webrad.io/data/playlist/36/fuego-san-salvador?time="
+    "schedule": "https://api.webrad.io/data/playlist/36/fuego-san-salvador?time=",
+    "streams": [
+      {
+        "url": "https://mgvfuego-ioriver-cdn.encoders.immergo.tv/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://mgv-fuego.akamaized.net/hls/live/2039834/MGV_FUEGO/0/streamPlaylist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "107.7 FM"
   },
   "doremix": {
     "title": "Radio Doremix (Santa Ana)",
@@ -312,8 +400,21 @@
     "type": "audio/mpeg",
     "url": "https://www.radiorxfm.com/",
     "cros": false,
-    "stream": "https://media.dominiocreativo.com/proxy/radiorxfm/radiorx",
-    "features": "/img/central-america/el-salvador/rx.png"
+    "stream": "https://media.dominiocreativo.com:8010/radiorx",
+    "features": "/img/central-america/el-salvador/rx.png",
+    "streams": [
+      {
+        "url": "https://media.dominiocreativo.com:8010/radiorx",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://media.dominiocreativo.com/proxy/radiorxfm/radiorx",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "99.7 FM"
   },
   "102-1-fm-san-salvador": {
     "title": "Vive FM",
@@ -375,5 +476,145 @@
     "stream": "http://streaming.radionomy.com/JamendoLounge",
     "features": "/img/central-america/el-salvador/coco.png",
     "schedule": "https://api.webrad.io/data/playlist/36/coco?time="
+  },
+  "agape": {
+    "title": "Agape Radio Oriente",
+    "type": "audio/mpeg",
+    "signal": "96.5 FM",
+    "url": "https://agaperadio.com.sv/",
+    "cros": true,
+    "stream": "http://inventarioti.agape.org.sv:8000/stream.m3u",
+    "features": "/img/central-america/el-salvador/agape.png",
+    "source": "instant-audio"
+  },
+  "astral": {
+    "title": "Astral (San Salvador)",
+    "type": "audio/mpeg",
+    "signal": "102.9 FM",
+    "url": "https://radiocorporacionelsalvador.com/",
+    "cros": false,
+    "stream": "https://streaming.rcs.com.sv/proxy/astral/stream",
+    "streams": [
+      {
+        "url": "https://streaming.rcs.com.sv/proxy/astral/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://streaming.rcs.com.sv:8010/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/central-america/el-salvador/astral.png",
+    "source": "instant-audio"
+  },
+  "aura-fm-san-salvador": {
+    "title": "Aura FM (San Salvador)",
+    "type": "audio/mpeg",
+    "signal": "99.3 FM",
+    "url": "https://auraradio.fm/",
+    "cros": false,
+    "stream": "https://stream.miradio.in/proxy/aura/stream/1/",
+    "streams": [
+      {
+        "url": "https://stream.miradio.in/proxy/aura/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://stream.miradio.in:8407/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://stream.miradio.in:8407/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/central-america/el-salvador/aura-fm-san-salvador.png",
+    "source": "instant-audio"
+  },
+  "guapa": {
+    "title": "La Guapa",
+    "type": "audio/mpeg",
+    "signal": "99.7 FM",
+    "url": "https://radiocorporacionelsalvador.com/",
+    "cros": false,
+    "stream": "https://streaming.rcs.com.sv/proxy/guapa/stream",
+    "streams": [
+      {
+        "url": "https://streaming.rcs.com.sv/proxy/guapa/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://51.159.6.58:8012/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/central-america/el-salvador/guapa.png",
+    "source": "instant-audio"
+  },
+  "la-urbana": {
+    "title": "La Urbana",
+    "type": "audio/mpeg",
+    "signal": "94.9 FM",
+    "url": "https://radiocorporacionelsalvador.com/",
+    "cros": false,
+    "stream": "https://streaming.rcs.com.sv/proxy/urbana/stream",
+    "streams": [
+      {
+        "url": "https://streaming.rcs.com.sv/proxy/urbana/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://51.159.6.58:8007/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/central-america/el-salvador/la-urbana.png",
+    "source": "instant-audio"
+  },
+  "radio-el-salvador": {
+    "title": "Radio El Salvador",
+    "type": "audio/mpeg",
+    "signal": "96.9 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://streamingcwsradio30.com/8156/stream/1/",
+    "streams": [
+      {
+        "url": "https://streamingcwsradio30.com/8156/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://streamingcwsradio30.com:8156/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://streamingcwsradio30.com:8156/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/central-america/el-salvador/radio-el-salvador.png",
+    "source": "instant-audio"
+  },
+  "fabulosa-santa-rosa-de-lima": {
+    "title": "Radio La Fabulosa (Santa Rosa de Lima)",
+    "type": "audio/mpeg",
+    "signal": "94.1 FM",
+    "url": "http://jelafabulosa.com/",
+    "cros": true,
+    "stream": "http://jelafabulosa.com:8000/live.m3u",
+    "features": "/img/central-america/el-salvador/fabulosa-santa-rosa-de-lima.png",
+    "source": "instant-audio"
   }
 }

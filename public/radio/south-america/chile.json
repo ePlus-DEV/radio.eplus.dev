@@ -20,12 +20,25 @@
   },
   "disney": {
     "title": "Radio Disney",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://cl.radiodisney.com/",
     "cros": false,
-    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_CHI_SA_SC",
+    "stream": "https://mdstrm.com/audio/67fe714d82a1ac0e129ae3cc/live.m3u8",
     "features": "/img/south-america/chile/disney.png",
-    "schedule": "https://api.webrad.io/data/playlist/1/disney?time="
+    "schedule": "https://api.webrad.io/data/playlist/1/disney?time=",
+    "streams": [
+      {
+        "url": "https://mdstrm.com/audio/67fe714d82a1ac0e129ae3cc/live.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_CHI_SA_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "95.3 FM"
   },
   "cooperativa": {
     "title": "Radio Cooperativa",
@@ -219,9 +232,27 @@
     "type": "audio/mpeg",
     "url": "https://radio.uchile.cl/",
     "cros": false,
-    "stream": "https://streamuchile.teslati.com/liveruch",
+    "stream": "https://sonic-us.arkeo.cl/8094/stream/1/",
     "features": "/img/south-america/chile/universidad-chile.png",
-    "schedule": "https://api.webrad.io/data/playlist/1/universidad-chile?time="
+    "schedule": "https://api.webrad.io/data/playlist/1/universidad-chile?time=",
+    "streams": [
+      {
+        "url": "https://sonic-us.arkeo.cl/8094/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://sonic-us.arkeo.cl:8094/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://streamuchile.teslati.com/liveruch",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "102.5 FM"
   },
   "punto-7": {
     "title": "Radio Punto 7",
@@ -287,12 +318,25 @@
   },
   "ritoque-valparaiso": {
     "title": "Radio Ritoque (Valparaíso)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://ritoquefm.cl/",
     "cros": false,
-    "stream": "https://sonando-us.digitalproserver.com/ritoquefm_aac",
+    "stream": "https://audio.purum.cl:8000/ritoquefm",
     "features": "/img/south-america/chile/ritoque-valparaiso.png",
-    "schedule": "https://api.webrad.io/data/playlist/1/ritoque-valparaiso?time="
+    "schedule": "https://api.webrad.io/data/playlist/1/ritoque-valparaiso?time=",
+    "streams": [
+      {
+        "url": "https://audio.purum.cl:8000/ritoquefm",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://sonando-us.digitalproserver.com/ritoquefm_aac",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "107.9 FM"
   },
   "sol": {
     "title": "Radio Sol",
@@ -353,5 +397,52 @@
     "stream": "https://archi-us.digitalproserver.com/austral.aac",
     "features": "/img/south-america/chile/austral-valdivia.png",
     "schedule": "https://api.webrad.io/data/playlist/1/austral-valdivia?time="
+  },
+  "radio-carolina": {
+    "title": "Carolina",
+    "type": "application/x-mpegURL",
+    "signal": "99.3 FM",
+    "url": "https://www.carolina.cl/",
+    "cros": false,
+    "stream": "https://mdstrm.com/audio/637f68ddce4b1208597d8a86/live.m3u8",
+    "features": "/img/south-america/chile/radio-carolina.png",
+    "source": "instant-audio"
+  },
+  "radio-atacama": {
+    "title": "Radio Atacama",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://www.radioatacama.cl/",
+    "cros": false,
+    "stream": "https://stream.conectaapp.cl/api/token/radioatacama.cl?apikey=z7nDKDtvOkYxkGUGIt6LCQ",
+    "features": "/img/south-america/chile/radio-atacama.png",
+    "source": "instant-audio"
+  },
+  "nostalgica-copiapo": {
+    "title": "Radio Nostálgica",
+    "type": "audio/mpeg",
+    "signal": "88.1 FM",
+    "url": "https://www.nostalgica.cl/",
+    "cros": false,
+    "stream": "https://video.mediawebchile.com:8032/stream/1/",
+    "streams": [
+      {
+        "url": "https://video.mediawebchile.com:8032/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://video.mediawebchile.com:2000/stream/8032",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://video.mediawebchile.com:8032/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/south-america/chile/nostalgica-copiapo.png",
+    "source": "instant-audio"
   }
 }

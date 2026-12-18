@@ -41,13 +41,30 @@
   },
   "hot": {
     "title": "Hot FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "97.6 FM",
     "url": "https://www.hotfm.audio/",
     "cros": false,
-    "stream": "https://mediaprima.rastream.com/mediaprima-hotfm.web.hls/playlist.m3u8?listenerid=&playerid=HotFM_WebPlayer&setLanguage=true&lan=%5B%22ms%22%5D&awparams=companionads%3Atrue%3Bstationid%3Amediaprima-hotfm%3Btags%3Awebplayer%3B&authtoken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE2MzY5NzExODMsImlhdCI6MTYzNjg4NDc4Mywib2lkIjoibWVkaWFwcmltYSJ9.7UO0xGcCEsF9kXs3zBTkdG8j1NZin2LQ1iV7Ey8zt1w",
+    "stream": "https://stream.rcs.revma.com/drakdf8mtd3vv",
     "features": "/img/asia/malaysia/hot.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/hot?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/hot?time=",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/drakdf8mtd3vv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stream-us.rcs.revma.com/drakdf8mtd3vv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://mediaprima.rastream.com/mediaprima-hotfm.web.hls/playlist.m3u8?listenerid=&playerid=HotFM_WebPlayer&setLanguage=true&lan=%5B%22ms%22%5D&awparams=companionads%3Atrue%3Bstationid%3Amediaprima-hotfm%3Btags%3Awebplayer%3B&authtoken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE2MzY5NzExODMsImlhdCI6MTYzNjg4NDc4Mywib2lkIjoibWVkaWFwcmltYSJ9.7UO0xGcCEsF9kXs3zBTkdG8j1NZin2LQ1iV7Ey8zt1w",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "one-fm": {
     "title": "One FM (Kuala Lumpur)",
@@ -71,13 +88,30 @@
   },
   "fly": {
     "title": "Fly",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "95.8 FM",
     "url": "https://www.flyfm.audio/",
     "cros": false,
-    "stream": "https://mediaprima.rastream.com/mediaprima-flyfm",
+    "stream": "https://stream-us.rcs.revma.com/q17aka9mtd3vv",
     "features": "/img/asia/malaysia/fly.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/fly?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/fly?time=",
+    "streams": [
+      {
+        "url": "https://stream-us.rcs.revma.com/q17aka9mtd3vv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stream.rcs.revma.com/q17aka9mtd3vv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://mediaprima.rastream.com/mediaprima-flyfm",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "lite": {
     "title": "Lite FM",
@@ -120,43 +154,96 @@
   },
   "cats-fm": {
     "title": "Cats FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "99.3 FM",
     "url": "http://www.catsfm.my/",
-    "cros": true,
-    "stream": "http://catsfm64.cspixel.com:7111/stream/1/",
+    "cros": false,
+    "stream": "https://stream.rcs.revma.com/51qe53rv0y3vv.m4a",
     "features": "/img/asia/malaysia/cats-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/cats-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/cats-fm?time=",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/51qe53rv0y3vv.m4a",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://catsfm64.cspixel.com:7111/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "bapakku-fm": {
     "title": "Bapakku FM",
     "type": "audio/mpeg",
     "signal": "Stream",
-    "url": false,
-    "cros": true,
-    "stream": "http://radio.bapakku.fm:8000/stream/1/",
+    "url": "https://bapakkufm.webradiosite.com/",
+    "cros": false,
+    "stream": "https://servidor30-2.brlogic.com:7048/live",
     "features": "/img/asia/malaysia/bapakku-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/bapakku-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/bapakku-fm?time=",
+    "streams": [
+      {
+        "url": "https://servidor30-2.brlogic.com:7048/live",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://radio.bapakku.fm:8000/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "minnal": {
     "title": "Minnal FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "92.3 FM",
     "url": "https://minnalfm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://minnalfmmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch021/rtm-ch021.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/MINNAL_FMAAC_SC",
     "features": "/img/asia/malaysia/minnal.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/minnal?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/minnal?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MINNAL_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://27223.live.streamtheworld.com/MINNAL_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://minnalfmmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch021/rtm-ch021.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "melody": {
     "title": "Melody FM",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "signal": "103.0 FM",
     "url": "https://melody.my/",
     "cros": false,
-    "stream": "https://astro3.rastream.com/melody",
+    "stream": "https://stream.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8",
     "features": "/img/asia/malaysia/melody.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/melody?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/melody?time=",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/2u1n6dtbv4uvv/hls.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://astro3.rastream.com/melody",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "bfm": {
     "title": "BFM",
@@ -170,83 +257,224 @@
   },
   "kelantan": {
     "title": "Radio Kelantan FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "102.9 FM",
     "url": "https://kelantanfm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://kelantanfmmobile.secureswiftcontent.com/rtm-ch032/rtm-ch032/playlist.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC_SC",
     "features": "/img/asia/malaysia/kelantan.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/kelantan?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/kelantan?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://14623.live.streamtheworld.com/KELANTAN_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://kelantanfmmobile.secureswiftcontent.com/rtm-ch032/rtm-ch032/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "ai-kuala-lumpur": {
     "title": "Radio Ai FM (Kuala Lumpur)",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "89.3 FM",
     "url": "https://www.aifm.net.my/",
     "cros": false,
-    "stream": "https://klfmmobile.secureswiftcontent.com/rtm-ch020/rtm-ch020/playlist.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/AI_FMAAC_SC",
     "features": "/img/asia/malaysia/ai-kuala-lumpur.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/ai-kuala-lumpur?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/ai-kuala-lumpur?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AI_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://28093.live.streamtheworld.com/AI_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://klfmmobile.secureswiftcontent.com/rtm-ch020/rtm-ch020/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "johor": {
     "title": "Johor FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "101.9 FM",
     "url": "https://johorfm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://johorfmmobile.secureswiftcontent.com/rtm-ch035/rtm-ch035_aac/playlist.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOHOR_FMAAC_SC",
     "features": "/img/asia/malaysia/johor.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/johor?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/johor?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOHOR_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22273.live.streamtheworld.com/JOHOR_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://johorfmmobile.secureswiftcontent.com/rtm-ch035/rtm-ch035_aac/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "mutiara": {
     "title": "Mutiara FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "95.7 FM",
     "url": "https://mutiarafm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://mutiarafmmobile.secureswiftcontent.com/rtm-ch039/rtm-ch039/playlist.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/MUTIARA_FMAAC_SC",
     "features": "/img/asia/malaysia/mutiara.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/mutiara?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/mutiara?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MUTIARA_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22283.live.streamtheworld.com/MUTIARA_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://mutiarafmmobile.secureswiftcontent.com/rtm-ch039/rtm-ch039/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "rtm-sabah-fm": {
     "title": "RTM Sabah FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "89.9 FM",
     "url": "https://sabahfm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://sabahfmmobile.secureswiftcontent.com/rtm-ch049/rtm-ch049/playlist.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC_SC",
     "features": "/img/asia/malaysia/rtm-sabah-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/rtm-sabah-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/rtm-sabah-fm?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22253.live.streamtheworld.com/SABAH_VFMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://sabahfmmobile.secureswiftcontent.com/rtm-ch049/rtm-ch049/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "terengganu": {
     "title": "Terengganu FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "88.7 FM",
     "url": "https://terengganufm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://terengganufmmobile.secureswiftcontent.com/rtm-ch033/rtm-ch033/tm-ch033-96000.m3u8",
+    "stream": "https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC",
     "features": "/img/asia/malaysia/terengganu.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/terengganu?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/terengganu?time=",
+    "streams": [
+      {
+        "url": "https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/TERENGGANU_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/TERENGGANU_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://terengganufmmobile.secureswiftcontent.com/rtm-ch033/rtm-ch033/tm-ch033-96000.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "melaka": {
     "title": "Melaka FM (Melaka)",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "102.3 FM",
     "url": "https://melakafm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://melakafmmobile.secureswiftcontent.com/rtm-ch041/rtm-ch041/playlist.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/MELAKA_FMAAC_SC",
     "features": "/img/asia/malaysia/melaka.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/melaka?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/melaka?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MELAKA_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22283.live.streamtheworld.com/MELAKA_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://melakafmmobile.secureswiftcontent.com/rtm-ch041/rtm-ch041/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "rtm-perak-fm": {
     "title": "Perak FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "95.6 FM",
     "url": "https://perakfm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://perakfmmobile.secureswiftcontent.com/rtm-ch038/rtm-ch038/playlist.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/PERAK_FMAAC_SC",
     "features": "/img/asia/malaysia/rtm-perak-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/rtm-perak-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/rtm-perak-fm?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/PERAK_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://27223.live.streamtheworld.com/PERAK_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://perakfmmobile.secureswiftcontent.com/rtm-ch038/rtm-ch038/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "bernama": {
     "title": "Bernama Radio",
@@ -259,33 +487,84 @@
   },
   "sandakan": {
     "title": "Radio Sandakan",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "90.1 FM",
     "url": "https://sandakanfm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://sandakanfm.secureswiftcontent.com/rtm-ch049/rtm-ch049/playlist.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC",
     "features": "/img/asia/malaysia/sandakan.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/sandakan?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/sandakan?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://27253.live.streamtheworld.com/SANDAKAN_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://sandakanfm.secureswiftcontent.com/rtm-ch049/rtm-ch049/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "perlis": {
     "title": "Perlis FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "102.9 FM",
     "url": "https://perlisfm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://perlisfmmobile.secureswiftcontent.com/rtm-ch040/rtm-ch040/playlist.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/PERLIS_FMAAC_SC",
     "features": "/img/asia/malaysia/perlis.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/perlis?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/perlis?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/PERLIS_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22243.live.streamtheworld.com/PERLIS_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://perlisfmmobile.secureswiftcontent.com/rtm-ch040/rtm-ch040/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "klasik-kuala-lumpur": {
     "title": "Radio Klasik (Kuala Lumpur)",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "98.3 FM",
     "url": "https://radioklasik.rtm.gov.my/",
     "cros": false,
-    "stream": "https://radioklasikmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch016/rtm-ch016.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIKAAC_SC",
     "features": "/img/asia/malaysia/klasik-kuala-lumpur.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/klasik-kuala-lumpur?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/klasik-kuala-lumpur?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIKAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://27253.live.streamtheworld.com/RADIO_KLASIKAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://radioklasikmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch016/rtm-ch016.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "buletin": {
     "title": "Buletin FM",
@@ -318,33 +597,79 @@
   },
   "manis": {
     "title": "Manis FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "90.6 FM",
     "url": "https://www.manis.fm/",
     "cros": false,
-    "stream": "https://n09.rcs.revma.com/nzgauqq1v7zuv",
+    "stream": "https://stream.rcs.revma.com/nzgauqq1v7zuv",
     "features": "/img/asia/malaysia/manis.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/manis?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/manis?time=",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/nzgauqq1v7zuv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://n09.rcs.revma.com/nzgauqq1v7zuv",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "kupi-kupi": {
     "title": "Kupi Kupi FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "96.3 FM",
     "url": "http://kupikupifm.my/",
     "cros": false,
-    "stream": "https://censemedia.rastream.com/censemedia-kupitv.web.hls/playlist.m3u8?awparams=companionads%3Atrue%3Btags%3Aradioactive%3Btags%3Akupitv%3Btags%3Acensemedia-joox%3Bstationid%3Acensemedia-kupitv&playerid=Kupi%20TV_web&authtoken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvaWQiOiJsYXlsaW8iLCJpYXQiOjE2NDgzNjY5OTksImV4cCI6MTY0ODQ1MzM5OX0.zvs6dGaIKeor_R0qyovWNGVKtxGx8LZizsCoJW4Yrjk&lan=%5B%22ms%22%5D&setLanguage=true",
+    "stream": "https://stream.rcs.revma.com/axht8yawe1bwv",
     "features": "/img/asia/malaysia/kupi-kupi.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/kupi-kupi?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/kupi-kupi?time=",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/axht8yawe1bwv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://n05-us1.rcs.revma.com/axht8yawe1bwv?rj-ttl=5&rj-tok=AAABoodjaMYATmQHPDM-ta22pA",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://censemedia.rastream.com/censemedia-kupitv.web.hls/playlist.m3u8?awparams=companionads%3Atrue%3Btags%3Aradioactive%3Btags%3Akupitv%3Btags%3Acensemedia-joox%3Bstationid%3Acensemedia-kupitv&playerid=Kupi%20TV_web&authtoken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvaWQiOiJsYXlsaW8iLCJpYXQiOjE2NDgzNjY5OTksImV4cCI6MTY0ODQ1MzM5OX0.zvs6dGaIKeor_R0qyovWNGVKtxGx8LZizsCoJW4Yrjk&lan=%5B%22ms%22%5D&setLanguage=true",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "nasional": {
     "title": "Nasional FM (Klang Valley)",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "95.3 FM",
     "url": "https://nasionalfm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://nasionalfmmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch017/rtm-ch017-96000.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FMAAC_SC",
     "features": "/img/asia/malaysia/nasional.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/nasional?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/nasional?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22253.live.streamtheworld.com/NASIONAL_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://nasionalfmmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch017/rtm-ch017-96000.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "durian-fm": {
     "title": "Durian FM",
@@ -367,22 +692,56 @@
   },
   "traxx-kuala-lumpur": {
     "title": "TraXX FM (Kuala Lumpur)",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "90.3 FM",
     "url": "https://traxxfm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://traxxfmmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch019/rtm-ch019.m3u8",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/TRAXX_FMAAC_SC",
     "features": "/img/asia/malaysia/traxx-kuala-lumpur.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/traxx-kuala-lumpur?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/traxx-kuala-lumpur?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/TRAXX_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22253.live.streamtheworld.com/TRAXX_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://traxxfmmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch019/rtm-ch019.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "asyik-kuala-lumpur": {
     "title": "Asyik FM (Kuala Lumpur)",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "102.5 FM",
     "url": "https://asyikfm.rtm.gov.my/",
     "cros": false,
-    "stream": "https://salamfmmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch022/rtm-ch022.m3u8",
-    "features": "/img/asia/malaysia/asyik-kuala-lumpur.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FMAAC_SC",
+    "features": "/img/asia/malaysia/asyik-kuala-lumpur.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://27253.live.streamtheworld.com/ASYIK_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://salamfmmobile.secureswiftcontent.com/memorystreams/HLS/rtm-ch022/rtm-ch022.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "jei-fm": {
     "title": "Jei FM",
@@ -406,22 +765,171 @@
   },
   "wai-fm": {
     "title": "Wai FM (Iban)",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "signal": "101.3 FM",
     "url": "https://rtmklik.rtm.gov.my/channel/radio/WAIFM-IBAN",
-    "cros": true,
-    "stream": "https://waifmibanmobile.secureswiftcontent.com/rtm-ch042/rtm-ch042/playlist.m3u8",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBANAAC_SC",
     "features": "/img/asia/malaysia/wai-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/wai-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/wai-fm?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBANAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://waifmibanmobile.secureswiftcontent.com/rtm-ch042/rtm-ch042/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "suria-fm": {
     "title": "Suria FM",
     "type": "audio/mpeg",
     "signal": "105.3 FM",
     "url": "https://www.suria.my/",
-    "cros": true,
-    "stream": "https://22253.live.streamtheworld.com/SURIA_FMAAC.aac",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FM.mp3",
     "features": "/img/asia/malaysia/suria-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/65/suria-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/65/suria-fm?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FM.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://22253.live.streamtheworld.com/SURIA_FMAAC.aac",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
+  },
+  "best": {
+    "title": "Best",
+    "type": "audio/aac",
+    "signal": "104.1 FM",
+    "url": "https://bestfm.com.my/dengar/",
+    "cros": false,
+    "stream": "https://stream.rcs.revma.com/h34x4kgg9hhvv",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/h34x4kgg9hhvv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://n06-us1.rcs.revma.com/h34x4kgg9hhvv?rj-ttl=5&rj-tok=AAABoodjXGEAq5r_SEXMz-g5qA",
+        "type": "audio/aac",
+        "cros": false
+      }
+    ],
+    "features": "/img/asia/malaysia/best.png",
+    "source": "instant-audio"
+  },
+  "bfm-kuala-lumpur": {
+    "title": "BFM Wilayah (Persekutuan)",
+    "type": "audio/aac",
+    "signal": "89.9 FM",
+    "url": "https://www.bfm.my/",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/BFMAAC_SC",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BFMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22253.live.streamtheworld.com/BFMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      }
+    ],
+    "features": "/img/asia/malaysia/bfm-kuala-lumpur.png",
+    "source": "instant-audio"
+  },
+  "8-fm-kuala-lumpur": {
+    "title": "Eight FM",
+    "type": "audio/aac",
+    "signal": "88.1 FM",
+    "url": "https://www.eight.audio/",
+    "cros": false,
+    "stream": "https://stream-us.rcs.revma.com/qp0xrd9mtd3vv",
+    "streams": [
+      {
+        "url": "https://stream-us.rcs.revma.com/qp0xrd9mtd3vv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stream.rcs.revma.com/qp0xrd9mtd3vv",
+        "type": "audio/aac",
+        "cros": false
+      }
+    ],
+    "features": "/img/asia/malaysia/8-fm-kuala-lumpur.png",
+    "source": "instant-audio"
+  },
+  "hot-ipoh": {
+    "title": "Hot FM (Ipoh)",
+    "type": "audio/aac",
+    "signal": "90.1 FM",
+    "url": "https://www.hotfm.audio/",
+    "cros": false,
+    "stream": "https://n04-us.rcs.revma.com/drakdf8mtd3vv",
+    "features": "/img/asia/malaysia/hot-ipoh.png",
+    "source": "instant-audio"
+  },
+  "labuan": {
+    "title": "Labuan FM",
+    "type": "audio/aac",
+    "signal": "89.4 FM",
+    "url": "https://rtmklik.rtm.gov.my/radio/tempatan/radiolabuanfm",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/LABUAN_FMAAC_SC",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LABUAN_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://27223.live.streamtheworld.com/LABUAN_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      }
+    ],
+    "features": "/img/asia/malaysia/labuan.png",
+    "source": "instant-audio"
+  },
+  "ikim-kuala-lumpur": {
+    "title": "Radio Ikim FM (Kuala Lumpur)",
+    "type": "audio/aac",
+    "signal": "91.1 FM",
+    "url": "https://ikimhub.my/",
+    "cros": false,
+    "stream": "https://stream.rcs.revma.com/kz3pdu9wz2nwv",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/kz3pdu9wz2nwv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://n04-us1.rcs.revma.com/kz3pdu9wz2nwv?rj-ttl=5&rj-tok=AAABoodjXEkArNKJ9TNudo4Ofg",
+        "type": "audio/aac",
+        "cros": false
+      }
+    ],
+    "features": "/img/asia/malaysia/ikim-kuala-lumpur.png",
+    "source": "instant-audio"
   }
 }

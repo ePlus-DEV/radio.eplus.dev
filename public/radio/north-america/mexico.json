@@ -1,12 +1,30 @@
 {
   "los-40": {
     "title": "Los 40 Principales",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://los40.com.mx/",
     "cros": false,
-    "stream": "https://25103.live.streamtheworld.com/LOS40_MEXICOAAC_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MEXICOAAC_SC",
     "features": "/img/north-america/mexico/los-40.png",
-    "favorite": true
+    "favorite": true,
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MEXICOAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_MEXICO_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://25103.live.streamtheworld.com/LOS40_MEXICOAAC_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "101.7 FM"
   },
   "amor-cdmx": {
     "title": "Radio Amor (Ciudad de México)",
@@ -37,21 +55,47 @@
   },
   "alfa": {
     "title": "Alfa Radio",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://alfaenlinea.com/",
     "cros": false,
-    "stream": "https://18693.live.streamtheworld.com/XHFAJ_FMAAC_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFAJ_FMAAC_SC",
     "features": "/img/north-america/mexico/alfa.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/alfa?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/alfa?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHFAJ_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://18693.live.streamtheworld.com/XHFAJ_FMAAC_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "91.3 FM"
   },
   "la-z-fm": {
     "title": "La Z FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://laz.mx/",
     "cros": false,
-    "stream": "https://18723.live.streamtheworld.com/XEQR_FMAAC_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC_SC",
     "features": "/img/north-america/mexico/la-z-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/la-z-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/la-z-fm?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEQR_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://18723.live.streamtheworld.com/XEQR_FMAAC_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "107.3 FM"
   },
   "universal": {
     "title": "Universal Stereo",
@@ -64,21 +108,52 @@
   },
   "stereo-joya": {
     "title": "Stereo Joya 93.7 (Ciudad de México)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://joya937.mx/",
     "cros": false,
-    "stream": "https://24863.live.streamtheworld.com/XEJP_FMAAC_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_FMAAC_SC",
     "features": "/img/north-america/mexico/stereo-joya.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/stereo-joya?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/stereo-joya?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://24863.live.streamtheworld.com/XEJP_FMAAC_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "93.7 FM"
   },
   "sabrosita": {
     "title": "Sabrosita 590 AM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://sabrositadigital.mx/",
     "cros": false,
-    "stream": "https://24883.live.streamtheworld.com/XEPHAMAAC_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEPHAMAAC_SC",
     "features": "/img/north-america/mexico/sabrosita.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/sabrosita?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/sabrosita?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEPHAMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEPHAM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://24883.live.streamtheworld.com/XEPHAMAAC_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "590 AM"
   },
   "beat-100-9": {
     "title": "Beat",
@@ -91,21 +166,47 @@
   },
   "noticias": {
     "title": "88.9 Noticias",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://889noticias.mx/",
     "cros": false,
-    "stream": "https://24863.live.streamtheworld.com/XHMFM_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMFMAAC_SC",
     "features": "/img/north-america/mexico/noticias.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/noticias?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/noticias?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHMFMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://24863.live.streamtheworld.com/XHMFM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "88.9 FM"
   },
   "exa-104-9": {
     "title": "Exa",
     "type": "audio/mpeg",
     "url": "https://exafm.com/",
     "cros": false,
-    "stream": "https://25093.live.streamtheworld.com/XHEXA_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEXA_SC",
     "features": "/img/north-america/mexico/exa-104-9.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/exa-104-9?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/exa-104-9?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEXA_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://25093.live.streamtheworld.com/XHEXA_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "104.9 FM"
   },
   "disney": {
     "title": "Disney",
@@ -129,9 +230,22 @@
     "type": "audio/mpeg",
     "url": "https://wradio.com.mx/",
     "cros": false,
-    "stream": "https://18723.live.streamtheworld.com/W_RADIO_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/W_RADIO_SC",
     "features": "/img/north-america/mexico/w-96-9.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/w-96-9?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/w-96-9?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/W_RADIO_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://18723.live.streamtheworld.com/W_RADIO_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "96.9 FM"
   },
   "reactor": {
     "title": "Reactor",
@@ -144,30 +258,79 @@
   },
   "la-z-ciudad-juarez": {
     "title": "La Z (Ciudad Juárez Chihuahua)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "http://lazradio.com.mx/juarez/",
     "cros": false,
-    "stream": "https://18733.live.streamtheworld.com/XHEM_FM_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEM_FMAAC_SC",
     "features": "/img/north-america/mexico/la-z-ciudad-juarez.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/la-z-ciudad-juarez?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/la-z-ciudad-juarez?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEM_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHEM_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://18733.live.streamtheworld.com/XHEM_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "720 AM"
   },
   "oye": {
     "title": "Oye",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://oye897.com.mx/",
     "cros": false,
-    "stream": "https://24863.live.streamtheworld.com/XEOYEFMAAC_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEOYEFMAAC_SC",
     "features": "/img/north-america/mexico/oye.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/oye?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/oye?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEOYEFMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEOYEFM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://24863.live.streamtheworld.com/XEOYEFMAAC_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "89.7 FM"
   },
   "mix-cdmx": {
     "title": "Mix (Ciudad de México)",
     "type": "audio/mpeg",
     "url": "https://mixfm.mx/",
     "cros": false,
-    "stream": "https://24863.live.streamtheworld.com/XEOYEFMAAC_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHDFMFM_SC",
     "features": "/img/north-america/mexico/mix-cdmx.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/mix-cdmx?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/mix-cdmx?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHDFMFM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://24863.live.streamtheworld.com/XEOYEFMAAC_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "106.5 FM"
   },
   "banda-monterrey": {
     "title": "Banda (Monterrey)",
@@ -197,21 +360,52 @@
   },
   "rancherita-piedras-negras": {
     "title": "La Rancherita del Aire",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://rancherita.com.mx/",
     "cros": false,
-    "stream": "https://ais-sa2.cdnstream1.com/2577_64.aac",
+    "stream": "https://drmx.streamguys1.com/rancherita",
     "features": "/img/north-america/mexico/rancherita-piedras-negras.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/rancherita-piedras-negras?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/rancherita-piedras-negras?time=",
+    "streams": [
+      {
+        "url": "https://drmx.streamguys1.com/rancherita",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://ais-sa2.cdnstream1.com/2577_64.aac",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "580 AM"
   },
   "fiesta-mexicana": {
     "title": "Fiesta Mexicana  (Guadalajara)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.fiestamexicanafm.com/",
-    "cros": true,
-    "stream": "http://streaming1.promomedios.com:8004/stream/1/",
+    "cros": false,
+    "stream": "https://stream.promomedios.com:8002/stream/1/",
     "features": "/img/north-america/mexico/fiesta-mexicana.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/fiesta-mexicana?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/fiesta-mexicana?time=",
+    "streams": [
+      {
+        "url": "https://stream.promomedios.com:8002/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://stream.promomedios.com:8002/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://streaming1.promomedios.com:8004/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "92.3 FM"
   },
   "la-mejor-ciudad-de-mexico": {
     "title": "La Mejor (Ciudad de México)",
@@ -260,19 +454,50 @@
     "title": "El Heraldo Radio",
     "type": "audio/mpeg",
     "url": "https://heraldodemexico.com.mx/",
-    "cros": true,
-    "stream": "http://n0d.radiojar.com:80/g33sp4yqd6quv",
+    "cros": false,
+    "stream": "https://stream.radiojar.com/ce31v3yah8nwv",
     "features": "/img/north-america/mexico/el-heraldo.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/el-heraldo?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/el-heraldo?time=",
+    "streams": [
+      {
+        "url": "https://stream.radiojar.com/ce31v3yah8nwv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://stream.radiojar.com/ce31v3yah8nwv",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://n0d.radiojar.com:80/g33sp4yqd6quv",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "98.5 FM"
   },
   "match-fm": {
     "title": "Match FM",
     "type": "audio/mpeg",
     "url": "https://matchmx.fm/",
     "cros": false,
-    "stream": "https://25023.live.streamtheworld.com/XHPOPFM_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHPOPFM_SC",
     "features": "/img/north-america/mexico/match-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/match-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/match-fm?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHPOPFM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://25023.live.streamtheworld.com/XHPOPFM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "99.3 FM"
   },
   "felicidad": {
     "title": "Radio Felicidad (CDMX)",
@@ -305,27 +530,66 @@
     "title": "Casa de Oración Radio",
     "type": "audio/mpeg",
     "url": "https://casadeoracionmexico.com/",
-    "cros": true,
-    "stream": "https://stream.zenolive.com/grd5cv8bgy5tv",
+    "cros": false,
+    "stream": "https://stream1.rcast.net/70759",
     "features": "/img/north-america/mexico/casa-de-oracion.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/casa-de-oracion?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/casa-de-oracion?time=",
+    "streams": [
+      {
+        "url": "https://stream1.rcast.net/70759",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.zenolive.com/grd5cv8bgy5tv",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "grande-leon": {
     "title": "LG La Grande (León)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://lglagrande-fm.mx/",
-    "cros": true,
-    "stream": "http://node-20.zeno.fm:80/hzwy93arcwzuv",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/9ty3tty0ra0uv",
     "features": "/img/north-america/mexico/grande-leon.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/grande-leon?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/grande-leon?time=",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/9ty3tty0ra0uv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://node-20.zeno.fm:80/hzwy93arcwzuv",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "95.5 FM"
   },
   "unam": {
     "title": "UNAM",
     "type": "audio/mpeg",
     "url": "https://www.radio.unam.mx/",
-    "cros": true,
-    "stream": "http://server1.usatelk.com:27547/stream/1/",
-    "features": "/img/north-america/mexico/unam.png"
+    "cros": false,
+    "stream": "https://tv.radiohosting.online:9486/stream",
+    "features": "/img/north-america/mexico/unam.png",
+    "streams": [
+      {
+        "url": "https://tv.radiohosting.online:9486/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://server1.usatelk.com:27547/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "860 AM"
   },
   "maquina-xalapa": {
     "title": "La Máquina (Xalapa)",
@@ -341,8 +605,21 @@
     "type": "audio/mpeg",
     "url": "http://www.kebuena940.com.mx/",
     "cros": false,
-    "stream": "https://22833.live.streamtheworld.com/BESAME_SC",
-    "features": "/img/north-america/mexico/ke-buena-940.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_SC",
+    "features": "/img/north-america/mexico/ke-buena-940.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://22833.live.streamtheworld.com/BESAME_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "940 AM"
   },
   "stereorey-mexico": {
     "title": "Stereorey",
@@ -355,21 +632,57 @@
   },
   "globo-mexicali": {
     "title": "FM Globo (Mexicali)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://fmglobo.com/",
     "cros": false,
-    "stream": "https://18683.live.streamtheworld.com/XHPFFM_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHPFFMAAC_SC",
     "features": "/img/north-america/mexico/globo-mexicali.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/globo-mexicali?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/globo-mexicali?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHPFFMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XHPFFM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://18683.live.streamtheworld.com/XHPFFM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "101.9 FM"
   },
   "centro-690": {
     "title": "Radio Centro y El Fonógrafo",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://radiocentroelfonografo.com/",
     "cros": false,
-    "stream": "https://24933.live.streamtheworld.com/XEN_AM_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEN_AMAAC_SC",
     "features": "/img/north-america/mexico/centro-690.png",
-    "schedule": "https://api.webrad.io/data/playlist/15/centro-690?time="
+    "schedule": "https://api.webrad.io/data/playlist/15/centro-690?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEN_AMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/XEN_AM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://24933.live.streamtheworld.com/XEN_AM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "690 AM"
   },
   "centro-df": {
     "title": "Radio Centro y El Fonógrafo",
@@ -379,5 +692,15 @@
     "stream": "https://22963.live.streamtheworld.com/XEQR_AM_SC",
     "features": "/img/north-america/mexico/centro-df.png",
     "schedule": "https://api.webrad.io/data/playlist/15/centro-df?time="
+  },
+  "radio-formula-104-1-fm": {
+    "title": "Radio Fórmula 104.1 FM (CDMX)",
+    "type": "application/x-mpegURL",
+    "signal": "104.1 FM",
+    "url": "https://www.radioformula.com.mx/",
+    "cros": false,
+    "stream": "https://mdstrm.com/audio/61e1dfd2658baf082814e25d/live.m3u8",
+    "features": "/img/north-america/mexico/radio-formula-104-1-fm.png",
+    "source": "instant-audio"
   }
 }

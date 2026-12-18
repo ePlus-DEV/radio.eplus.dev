@@ -374,5 +374,139 @@
     "stream": "https://centova47.instainternet.com/proxy/radiosun?mp=/stream&1589213234923",
     "features": "/img/north-america/haiti/sun-gonaives.png",
     "schedule": "https://api.webrad.io/data/playlist/112/sun-gonaives?time="
+  },
+  "laguerre": {
+    "title": "Laguerre.RTL",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://radiolaguerrehaiti-20.webself.net/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/ndqhuv7f5w6uv",
+    "features": "/img/north-america/haiti/laguerre.png",
+    "source": "instant-audio"
+  },
+  "pam-desdunes": {
+    "title": "PAM FM Stéréo (Desdunes)",
+    "type": "audio/mpeg",
+    "signal": "92.5 FM",
+    "url": "https://pamproductions.wixsite.com/pamfm",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/uzprud00e4duv",
+    "features": "/img/north-america/haiti/pam-desdunes.png",
+    "source": "instant-audio"
+  },
+  "continentale": {
+    "title": "Radio Antenne Continentale (Gonaïves)",
+    "type": "audio/mpeg",
+    "signal": "99.5 FM",
+    "url": "https://www.continentalehaiti.com/",
+    "cros": false,
+    "stream": "https://cp12.serverse.com/proxy/radioantenne?mp=/stream/1/",
+    "streams": [
+      {
+        "url": "https://cp12.serverse.com/proxy/radioantenne?mp=/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://cp12.serverse.com:8080/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/north-america/haiti/continentale.png",
+    "source": "instant-audio"
+  },
+  "flamax-miragoane": {
+    "title": "Radio Flamax (Miragoane)",
+    "type": "audio/mpeg",
+    "signal": "99.9 FM",
+    "url": "https://www.radioflamax.com/",
+    "cros": false,
+    "stream": "https://studio.sitegenial.com/8072/stream/1/",
+    "features": "/img/north-america/haiti/flamax-miragoane.png",
+    "source": "instant-audio"
+  },
+  "oasis-fm": {
+    "title": "Radio Oasis",
+    "type": "audio/mpeg",
+    "signal": "100.5 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://rad2.prokro.com:8020/live.mp3",
+    "features": "/img/north-america/haiti/oasis-fm.png",
+    "source": "instant-audio"
+  },
+  "puissance": {
+    "title": "Radio Puissance",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://www.puissance.org/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/a7gr86vuqceuv",
+    "features": "/img/north-america/haiti/puissance.png",
+    "source": "instant-audio"
+  },
+  "tapinozet": {
+    "title": "Radio Tapinozet",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/nte7q35dfkeuv",
+    "features": "/img/north-america/haiti/tapinozet.png",
+    "source": "instant-audio"
+  },
+  "tele-boston": {
+    "title": "Radio Tele Boston",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/0xxya3qu1ceuv",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/0xxya3qu1ceuv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://s1.voscast.com:8272/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/north-america/haiti/tele-boston.png",
+    "source": "instant-audio"
+  },
+  "radio-tele-formidable-inter-port-de-paix": {
+    "title": "Radio Tele Formidable Inter (Port-de-Paix)",
+    "type": "audio/mpeg",
+    "signal": "101.5 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/cq5m469504zuv",
+    "features": "/img/north-america/haiti/radio-tele-formidable-inter-port-de-paix.png",
+    "source": "instant-audio"
+  },
+  "ideal-port-de-paix": {
+    "title": "Radio Tele Ideal FM Plus (Port De Paix)",
+    "type": "audio/mpeg",
+    "signal": "107.1 FM",
+    "url": "https://www.radioidealfm.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/6kv2qqapgvduv",
+    "features": "/img/north-america/haiti/ideal-port-de-paix.png",
+    "source": "instant-audio"
+  },
+  "xplosion": {
+    "title": "Radio Xplosion",
+    "type": "audio/mpeg",
+    "signal": "96.5 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://cp11.serverse.com/proxy/rriluhlg/stream",
+    "features": "/img/north-america/haiti/xplosion.png",
+    "source": "instant-audio"
   }
 }
