@@ -6,7 +6,10 @@
         <input type="file" accept=".json,application/json" class="mt-2 block min-h-11 w-full text-base" :disabled="reading" @change="readFile" />
       </label>
       <p v-if="loading" role="status">{{ $t('search.loading') }}</p>
-      <p v-else-if="error" role="alert">{{ $t('search.unavailable') }}</p>
+      <div v-else-if="error" role="alert" class="flex flex-wrap items-center gap-2 text-sm text-rose-700 dark:text-rose-300">
+        <span>{{ $t('search.unavailable') }}</span>
+        <UButton size="xs" color="neutral" variant="outline" @click="void load()">{{ $t('player.retry') }}</UButton>
+      </div>
       <p v-if="invalid" role="alert" class="text-sm text-rose-700 dark:text-rose-300">{{ $t('transfer.invalid') }}</p>
       <template v-if="preview">
         <p role="status" class="text-sm leading-6">{{ $t('transfer.preview', { add: preview.additions.length, duplicate: preview.duplicates, missing: preview.missing, overflow: preview.overflow }) }}</p>
@@ -30,7 +33,8 @@ import { FAVORITES_FILE_LIMIT, parseFavoritesFile, previewFavoritesImport } from
 defineEmits(['close']);
 const open = ref(true);
 const listening = useListeningStore();
-const { index, loading, error } = useStationSearchIndex();
+const { index, loading, error, load } = useStationSearchIndex();
+onMounted(() => { void load(); });
 const urls = ref<string[] | null>(null);
 const invalid = ref(false);
 const reading = ref(false);
@@ -49,6 +53,7 @@ const readFile = async (event: Event) => {
   invalid.value = false;
   done.value = false;
   if (!file) return;
+  if (!loading.value && (error.value || !index.value.length)) void load();
   reading.value = true;
   try {
     if (file.size > FAVORITES_FILE_LIMIT) throw new Error('File too large');

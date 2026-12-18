@@ -73,3 +73,17 @@ test('December security updates pin every resolved affected package', async () =
     }
   }
 });
+
+// GHSA-p4f5-76q4-ffq7: Vite >=8.3.0 <8.3.7 permits RCE on network-exposed dev servers.
+test('Vite overrides and lockfile exclude versions vulnerable to GHSA-p4f5-76q4-ffq7', async () => {
+  const manifest = JSON.parse(await read('package.json'));
+  const lock = JSON.parse(await read('package-lock.json'));
+  assert.equal(manifest.overrides?.vite, '8.3.8');
+  const entries = Object.entries(lock.packages).filter(([path]) =>
+    path === 'node_modules/vite' || path.endsWith('/node_modules/vite'));
+  assert.ok(entries.length, 'vite must be present in package-lock.json');
+  for (const [path, entry] of entries) {
+    assert.equal(entry.version, '8.3.8', 'Unpatched vite copy: ' + path);
+    assert.match(entry.integrity, /^sha512-/);
+  }
+});

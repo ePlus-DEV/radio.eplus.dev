@@ -654,6 +654,10 @@ const tryPlay = async (): Promise<void> => {
     clearFallbackProbeTimer();
     return;
   }
+  if (!online.value) {
+    waiting.value = false;
+    return;
+  }
   const version = sourceVersion;
   const request = ++playVersion;
 
@@ -703,7 +707,7 @@ const tryPlay = async (): Promise<void> => {
     ) {
       if (!preferences.autoReconnect) { stopPlaybackFailure(); return; }
       pendingAutoPlay.value = true;
-      waiting.value = true;
+      waiting.value = online.value;
       startFallbackProbe();
       return;
     }
@@ -715,6 +719,10 @@ const tryPlay = async (): Promise<void> => {
 };
 
 const startFallbackProbe = (): void => {
+  if (!online.value) {
+    waiting.value = false;
+    return;
+  }
   // Repeated waiting/canplay events must not extend a silent attempt forever.
   if (fallbackProbeTimer || userPaused.value || !online.value || !sourceList.value.length) return;
 
@@ -887,6 +895,11 @@ const configureHlsSource = async (
     waiting.value = false;
     playing.value = false;
 
+    if (!online.value) {
+      clearFallbackProbeTimer();
+      return;
+    }
+
     if (
       data.type === Hls.ErrorTypes.NETWORK_ERROR &&
       hlsNetworkRecoveryCount < 1
@@ -980,15 +993,16 @@ const applySource = async (
   streamError.value = false;
   playing.value = false;
   pendingAutoPlay.value = autoplay && !userPaused.value;
-  waiting.value = autoplay && !userPaused.value;
+  waiting.value = autoplay && !userPaused.value && online.value;
 
   extensionsUsed = 0;
   clearReconnectTimer();
   clearFallbackProbeTimer();
   clearStablePlaybackTimer();
+  destroyHls();
   // Start before playlist fetch / HLS manifest parsing so every candidate
   // (including a single or last source) has an upper bound on silence.
-  if (pendingAutoPlay.value) startConnectClock();
+  if (pendingAutoPlay.value && online.value) startConnectClock();
   if (pendingAutoPlay.value) startFallbackProbe();
 
   try {
@@ -1037,7 +1051,12 @@ const advanceFallbackSource = (): boolean => {
 };
 
 const scheduleReconnect = (): void => {
-  if (!online.value || userPaused.value || reconnectTimer) return;
+  if (!online.value) {
+    waiting.value = false;
+    clearFallbackProbeTimer();
+    return;
+  }
+  if (userPaused.value || reconnectTimer) return;
   if (!preferences.autoReconnect) { stopPlaybackFailure(); return; }
 
   clearFallbackProbeTimer();
@@ -1076,6 +1095,13 @@ const onPlay = async (): Promise<void> => {
   userPaused.value = false;
   streamError.value = false;
   pendingAutoPlay.value = true;
+
+  if (!online.value) {
+    waiting.value = false;
+    clearConnectClock();
+    clearFallbackProbeTimer();
+    return;
+  }
 
   if (activeResolvedSrc && mediaElement.value) {
     if (shouldReconnectToLive({
@@ -1247,6 +1273,7 @@ const onVolumeInput = (event: Event): void => {
 
   const target = event.target as HTMLInputElement;
   const nextVolume = Math.max(0, Math.min(1, Number(target.value)));
+  if (!Number.isFinite(nextVolume)) return;
   media.volume = nextVolume;
 
   if (nextVolume > 0 && media.muted) {

@@ -49,6 +49,7 @@
           <NuxtLink
             to="/statistics"
             class="radio-interactive inline-flex h-11 items-center justify-center rounded-xl border border-[var(--radio-border)] bg-[var(--radio-surface-soft)] px-5 text-sm font-semibold text-[var(--radio-text)] hover:bg-[var(--radio-hover)]"
+            @click="goToStatistics"
           >
             {{ t("navmenu.statistics") }}
           </NuxtLink>
@@ -93,5 +94,11 @@ useHead(() => ({
 
 const goHome = async (): Promise<void> => {
   await clearError({ redirect: "/" });
+};
+
+const goToStatistics = async (event: MouseEvent): Promise<void> => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+  event.preventDefault();
+  await clearError({ redirect: "/statistics" });
 };
 </script>
