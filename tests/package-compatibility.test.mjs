@@ -22,7 +22,7 @@ test("Nuxt security patch keeps DevTools and removes vulnerable simple-git 3.x",
   assert.equal(installed["node_modules/@nuxt/vite-builder"]?.version, "4.6.4");
   assert.equal(installed["node_modules/nitropack"]?.version, "2.13.6");
   assert.equal(installed["node_modules/undici"]?.version, "8.12.3");
-  assert.equal(installed["node_modules/node-forge"]?.version, "1.4.3");
+  assert.equal(installed["node_modules/node-forge"]?.version, "1.4.5");
   assert.equal(installed["node_modules/simple-git"], undefined,
     "Do not reintroduce vulnerable simple-git 3.x through Nuxt DevTools");
   assert.equal(pkg.overrides?.["simple-git"], undefined,

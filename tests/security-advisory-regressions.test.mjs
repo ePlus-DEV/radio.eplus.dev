@@ -24,21 +24,23 @@ test('patched Vue I18n tree does not include unsupported/vulnerable v10 copies',
   }
 });
 
-// GHSA-3g3m-2fjr-6pw4 (glob <=14.0.1) and GHSA-g3hv-75wg-m249 (minimatch <11.0.1).
-// Nitro 2.13.6 still declares glob ^13 and minimatch ^10. These overrides select
-// the patched majors. deepmerge has no patched release and is intentionally not overridden.
-test('glob and minimatch resolve to the patched majors Nitro parents do not declare', async () => {
+// GHSA-3g3m-2fjr-6pw4, GHSA-c6wh-w8c3-cv3g, GHSA-qxr8-q827-836c (glob),
+// GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4, GHSA-3924-r96c-gp9w, GHSA-hqmv-qgp3-jx75 (minimatch),
+// GHSA-6jpm-p5cq-9q44 (terser), and GHSA-w73w-hhm4-q25p (node-forge).
+test('glob, minimatch, terser, and node-forge resolve to patched versions', async () => {
   const manifest = JSON.parse(await read('package.json'));
   const lock = JSON.parse(await read('package-lock.json'));
-  assert.equal(manifest.overrides.glob, '14.0.4');
-  assert.equal(manifest.overrides.minimatch, '11.0.7');
+  assert.equal(manifest.overrides.glob, '14.0.9');
+  assert.equal(manifest.overrides.minimatch, '11.0.18');
   assert.equal(manifest.overrides['readdir-glob'], '4.0.0');
+  assert.equal(manifest.overrides.terser, '5.51.4');
+  assert.equal(manifest.overrides['node-forge'], '1.4.5');
   assert.equal(manifest.overrides.deepmerge, undefined);
 
   const installed = (name) => Object.entries(lock.packages)
     .filter(([path]) => path === 'node_modules/' + name || path.endsWith('/node_modules/' + name));
 
-  for (const name of ['glob', 'minimatch', 'readdir-glob']) {
+  for (const name of ['glob', 'minimatch', 'readdir-glob', 'terser', 'node-forge']) {
     const entries = installed(name);
     assert.ok(entries.length, 'Package missing: ' + name);
     for (const [path, entry] of entries) {
