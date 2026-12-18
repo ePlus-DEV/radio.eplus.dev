@@ -39,27 +39,71 @@
     "type": "audio/mpeg",
     "url": "https://www.riosdeaguaviva.com.ni/",
     "cros": false,
-    "stream": "https://stream2.305stream.com/proxy/client032?mp=/stream",
+    "stream": "https://stream5.305stream.com:7031/stream/1/",
     "features": "/img/central-america/nicaragua/maranatha.png",
-    "schedule": "https://api.webrad.io/data/playlist/20/maranatha?time="
+    "schedule": "https://api.webrad.io/data/playlist/20/maranatha?time=",
+    "streams": [
+      {
+        "url": "https://stream5.305stream.com:7031/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://stream5.305stream.com:6062/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://stream2.305stream.com/proxy/client032?mp=/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "103.5 FM"
   },
   "hit": {
     "title": "Radio Hit",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://radiohit1047.com/",
     "cros": false,
-    "stream": "https://video1.getstreamhosting.com:8074/stream",
+    "stream": "https://centova.playerfullhd.com/proxy/riixnnfl/stream",
     "features": "/img/central-america/nicaragua/hit.png",
-    "schedule": "https://api.webrad.io/data/playlist/20/hit?time="
+    "schedule": "https://api.webrad.io/data/playlist/20/hit?time=",
+    "streams": [
+      {
+        "url": "https://centova.playerfullhd.com/proxy/riixnnfl/stream",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://video1.getstreamhosting.com:8074/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "104.7 FM"
   },
   "tigre": {
     "title": "Radio Tigre",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://radiotigre.com/",
-    "cros": true,
-    "stream": "http://66.113.177.13:8000/;",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/muckqtmpfvatv",
     "features": "/img/central-america/nicaragua/tigre.png",
-    "schedule": "https://api.webrad.io/data/playlist/20/tigre?time="
+    "schedule": "https://api.webrad.io/data/playlist/20/tigre?time=",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/muckqtmpfvatv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://66.113.177.13:8000/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "93.9 FM"
   },
   "juvenil": {
     "title": "Radio Juvenil",
@@ -117,10 +161,33 @@
     "title": "The Sound of the Caribbean Radio",
     "type": "audio/mpeg",
     "url": "http://thesoundofthecarebian.com/",
-    "cros": true,
-    "stream": "http://net1.citrus3.com:8324/stream/1/",
+    "cros": false,
+    "stream": "https://a10.asurahosting.com:8570/stream/1/",
     "features": "/img/central-america/nicaragua/the-sound-of-the-carebbian.png",
-    "schedule": "https://api.webrad.io/data/playlist/20/the-sound-of-the-carebbian?time="
+    "schedule": "https://api.webrad.io/data/playlist/20/the-sound-of-the-carebbian?time=",
+    "streams": [
+      {
+        "url": "https://a10.asurahosting.com:8570/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://a10.asurahosting.com:8570/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://a10.asurahosting.com:8570/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://net1.citrus3.com:8324/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "radio-guarachera-96-5-fm": {
     "title": "Radio Darío",
@@ -197,17 +264,58 @@
     "type": "audio/mpeg",
     "url": "https://radioactiva1011.com/",
     "cros": false,
-    "stream": "https://media.dominiocreativo.com/activafm",
-    "features": "/img/central-america/nicaragua/activa-101-1-fm.png"
+    "stream": "https://server.multimediamb.com/8026/stream/1/",
+    "features": "/img/central-america/nicaragua/activa-101-1-fm.png",
+    "streams": [
+      {
+        "url": "https://server.multimediamb.com/8026/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://server.multimediamb.com:8026/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://media.dominiocreativo.com/activafm",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "101.1 FM"
   },
   "rumbos-105-7": {
     "title": "Radio Rumbos",
     "type": "audio/mpeg",
     "url": "https://larumbos.com/",
     "cros": false,
-    "stream": "https://stream9.mexiserver.com/8358/;",
+    "stream": "https://stream9.mexiserver.com:8156/stream/1/",
     "features": "/img/central-america/nicaragua/rumbos-105-7.png",
-    "schedule": "https://api.webrad.io/data/playlist/20/rumbos-105-7?time="
+    "schedule": "https://api.webrad.io/data/playlist/20/rumbos-105-7?time=",
+    "streams": [
+      {
+        "url": "https://stream9.mexiserver.com:8156/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://stream9.mexiserver.com:8156/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://stream9.mexiserver.com:8156/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://stream9.mexiserver.com/8358/;",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "96.9 FM"
   },
   "la-costenisima": {
     "title": "La Costeñísima",
@@ -320,9 +428,22 @@
     "title": "Radio Stereo Yes",
     "type": "audio/mpeg",
     "url": "",
-    "cros": true,
-    "stream": "https://stream.zeno.fm/2swf8e057reuv",
-    "features": "/img/central-america/nicaragua/yes.png"
+    "cros": false,
+    "stream": "https://stream.zeno.fm/dr0ew345em0uv",
+    "features": "/img/central-america/nicaragua/yes.png",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/dr0ew345em0uv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.zeno.fm/2swf8e057reuv",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "90.1 FM"
   },
   "hermanos-96-3": {
     "title": "Radio Hermanos",
@@ -336,10 +457,23 @@
     "title": "Radio Poder de Cristo",
     "type": "audio/mpeg",
     "url": "https://poderdecristo.com/",
-    "cros": false,
-    "stream": "https://poderdecristo1049.radioca.st/stream",
+    "cros": true,
+    "stream": "http://poderdecristo1049.radioca.st/stream.m3u",
     "features": "/img/central-america/nicaragua/poder-de-cristo.png",
-    "schedule": "https://api.webrad.io/data/playlist/20/poder-de-cristo?time="
+    "schedule": "https://api.webrad.io/data/playlist/20/poder-de-cristo?time=",
+    "streams": [
+      {
+        "url": "http://poderdecristo1049.radioca.st/stream.m3u",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://poderdecristo1049.radioca.st/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "104.9 FM"
   },
   "centro-870-am": {
     "title": "Radio Centro",
@@ -356,5 +490,55 @@
     "cros": false,
     "stream": "https://polaris.hostingnica.net/8006/stream/1/",
     "features": "/img/central-america/nicaragua/zinica-fm.png"
+  },
+  "futura": {
+    "title": "Futura",
+    "type": "audio/mpeg",
+    "signal": "91.3 FM",
+    "url": "https://www.radiofuturanicaragua.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/iwmolyow6tivv",
+    "features": "/img/central-america/nicaragua/futura.png",
+    "source": "instant-audio"
+  },
+  "monumental-96-5": {
+    "title": "Monumental",
+    "type": "audio/mpeg",
+    "signal": "96.5 FM",
+    "url": "https://monumental96.com/",
+    "cros": false,
+    "stream": "https://server.multimediamb.com/9328/stream",
+    "features": "/img/central-america/nicaragua/monumental-96-5.png",
+    "source": "instant-audio"
+  },
+  "musun": {
+    "title": "Radio Estéreo Musun",
+    "type": "audio/mpeg",
+    "signal": "93.3 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/muuytxn8bkhvv",
+    "features": "/img/central-america/nicaragua/musun.png",
+    "source": "instant-audio"
+  },
+  "jinotega": {
+    "title": "Radio Jinotega",
+    "type": "audio/aac",
+    "signal": "102.1 FM",
+    "url": "https://radiojinotega.com/",
+    "cros": false,
+    "stream": "https://stream.pinedahost.com/radio/8060/radio",
+    "features": "/img/central-america/nicaragua/jinotega.png",
+    "source": "instant-audio"
+  },
+  "ritmo-latino-100-5-fm": {
+    "title": "Ritmo Latino",
+    "type": "audio/mpeg",
+    "signal": "100.5 FM",
+    "url": "https://radioritmolatino.com/",
+    "cros": false,
+    "stream": "https://sd1.puroradio.net:2020/stream/radioritmolatino",
+    "features": "/img/central-america/nicaragua/ritmo-latino-100-5-fm.png",
+    "source": "instant-audio"
   }
 }

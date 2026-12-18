@@ -101,10 +101,28 @@
     "title": "城市廣播網-大苗栗廣播",
     "type": "audio/mpeg",
     "url": "http://www.cityfm.tw/",
-    "cros": true,
-    "stream": "http://fm983.cityfm.tw:8080/983.mp3",
+    "cros": false,
+    "stream": "https://fm983.cityfm.com.tw:8083/983",
     "features": "/img/asia/taiwan/city-fm-98-3.png",
-    "schedule": "https://api.webrad.io/data/playlist/142/city-fm-98-3?time="
+    "schedule": "https://api.webrad.io/data/playlist/142/city-fm-98-3?time=",
+    "streams": [
+      {
+        "url": "https://fm983.cityfm.com.tw:8083/983",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://fm929.cityfm.com.tw:8083/929",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://fm983.cityfm.tw:8080/983.mp3",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "98.3 FM"
   },
   "good-news-fm": {
     "title": "佳音廣播電台",
@@ -132,11 +150,24 @@
   },
   "national-education": {
     "title": "國立教育廣播電臺",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://www.ner.gov.tw/",
-    "cros": true,
-    "stream": "https://cast.ner.gov.tw/1",
-    "features": "/img/asia/taiwan/national-education.png"
+    "cros": false,
+    "stream": "https://wowza1.ner.gov.tw/TPFM/1/playlist.m3u8",
+    "features": "/img/asia/taiwan/national-education.png",
+    "streams": [
+      {
+        "url": "https://wowza1.ner.gov.tw/TPFM/1/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://cast.ner.gov.tw/1",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "101.7 FM"
   },
   "shih-hsin-station": {
     "title": "世新廣播電台",
@@ -170,5 +201,208 @@
     "cros": true,
     "stream": "http://59.125.209.209:8081/",
     "features": "/img/asia/taiwan/smile-taiwan-tainan.png"
+  },
+  "bao-dao-991": {
+    "title": "Bao Dao Radio 大千電台",
+    "type": "audio/mpeg",
+    "signal": "99.1 FM",
+    "url": "https://www.baodaoradio.com.tw/",
+    "cros": true,
+    "stream": "http://125.227.87.206:8000/FM99.1",
+    "features": "/img/asia/taiwan/bao-dao-991.png",
+    "source": "instant-audio"
+  },
+  "bao-dao-985": {
+    "title": "Bao Dao Radio 寶島新聲",
+    "type": "audio/mpeg",
+    "signal": "98.5 FM",
+    "url": "https://www.baodaoradio.com.tw/",
+    "cros": true,
+    "stream": "http://125.227.87.206:8000/FM98.5",
+    "features": "/img/asia/taiwan/bao-dao-985.png",
+    "source": "instant-audio"
+  },
+  "asia-fm-92-7": {
+    "title": "亞洲廣播網－亞洲電台",
+    "type": "audio/aac",
+    "signal": "92.7 FM",
+    "url": "https://www.asiafm.com.tw/",
+    "cros": false,
+    "stream": "https://stream.rcs.revma.com/xpgtqc74hv8uv",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/xpgtqc74hv8uv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://n02-us1.rcs.revma.com/xpgtqc74hv8uv?rj-ttl=5&rj-tok=AAABoodjW1kAPayJzkR0Y15YkQ",
+        "type": "audio/aac",
+        "cros": false
+      }
+    ],
+    "features": "/img/asia/taiwan/asia-fm-92-7.png",
+    "source": "instant-audio"
+  },
+  "mnational-broadcast": {
+    "title": "全國廣播FM106",
+    "type": "audio/aac",
+    "signal": "106.1 FM",
+    "url": "https://www.mradio.com.tw/",
+    "cros": false,
+    "stream": "https://stream.rcs.revma.com/044q61ha7a0uv",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/044q61ha7a0uv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stream-us.rcs.revma.com/044q61ha7a0uv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://n06-us1.rcs.revma.com/044q61ha7a0uv?rj-ttl=5&rj-tok=AAABoodjYowAFgFfslIb3LAKIw",
+        "type": "audio/aac",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/taiwan/mnational-broadcast.png",
+    "source": "instant-audio"
+  },
+  "voice-of-hakka": {
+    "title": "大漢之音FM97.1",
+    "type": "audio/mpeg",
+    "signal": "97.1 FM",
+    "url": "https://www.fm971.com.tw/",
+    "cros": true,
+    "stream": "http://taiwan-radio.tw:8000/ML.FM97.1",
+    "features": "/img/asia/taiwan/voice-of-hakka.png",
+    "source": "instant-audio"
+  },
+  "sunny": {
+    "title": "太陽電台FM89.1",
+    "type": "audio/mpeg",
+    "signal": "89.1 FM",
+    "url": "https://www.sunny891.com.tw/",
+    "cros": true,
+    "stream": "http://211.20.119.102:8081/",
+    "features": "/img/asia/taiwan/sunny.png",
+    "source": "instant-audio"
+  },
+  "bravo-fm": {
+    "title": "好家庭聯播網-台北都會音樂台",
+    "type": "audio/mpeg",
+    "signal": "91.3 FM",
+    "url": "https://www.bravo913.com.tw/",
+    "cros": false,
+    "stream": "https://onair.bravo913.com.tw:9130/live.mp3",
+    "features": "/img/asia/taiwan/bravo-fm.png",
+    "source": "instant-audio"
+  },
+  "formosa-hakka": {
+    "title": "寶島客家電台FM93.7",
+    "type": "audio/mpeg",
+    "signal": "93.7 FM",
+    "url": "https://www.formosa937.org/",
+    "cros": true,
+    "stream": "http://taiwan-radio.tw:8000/TP.FM93.7",
+    "features": "/img/asia/taiwan/formosa-hakka.png",
+    "source": "instant-audio"
+  },
+  "smile-taiwan-happy": {
+    "title": "微微笑廣播網-歡喜之聲",
+    "type": "audio/mpeg",
+    "signal": "105.5 FM",
+    "url": "https://www.smileradio.com.tw/radio-list.asp?pg=2",
+    "cros": true,
+    "stream": "http://59.125.41.65:8081/",
+    "features": "/img/asia/taiwan/smile-taiwan-happy.png",
+    "source": "instant-audio"
+  },
+  "happy-taipei": {
+    "title": "快樂聯播網-台北台",
+    "type": "audio/mpeg",
+    "signal": "89.3 FM",
+    "url": "https://www.happyradio.com.tw/",
+    "cros": false,
+    "stream": "https://happyradio.com.tw/live",
+    "features": "/img/asia/taiwan/happy-taipei.png",
+    "source": "instant-audio"
+  },
+  "vnccu": {
+    "title": "政大之聲",
+    "type": "audio/mpeg",
+    "signal": "88.7 FM",
+    "url": "https://vnccu.nccu.edu.tw/home.jsp?lang=tw",
+    "cros": false,
+    "stream": "https://vnccuonair.nccu.edu.tw/ade.taiwan.mp3",
+    "streams": [
+      {
+        "url": "https://vnccuonair.nccu.edu.tw/ade.taiwan.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://vnccuonair.nccu.edu.tw:8000/ade.taiwan.mp3",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/taiwan/vnccu.png",
+    "source": "instant-audio"
+  },
+  "chengsheng-broadcasting-fm-tai": {
+    "title": "正聲廣播",
+    "type": "application/x-mpegURL",
+    "signal": "104.1 FM",
+    "url": "https://www.csbc.com.tw/",
+    "cros": false,
+    "stream": "https://flv.ccdntech.com/live/_definst_/mp4:vod117_Live/live2/playlist.m3u8",
+    "features": "/img/asia/taiwan/chengsheng-broadcasting-fm-tai.png",
+    "source": "instant-audio"
+  },
+  "uni": {
+    "title": "環宇廣播電台FM96.7",
+    "type": "audio/aac",
+    "signal": "96.7 FM",
+    "url": "https://www.uni967.com/newweb/index.php?page=1",
+    "cros": false,
+    "stream": "https://stream.rcs.revma.com/srn5f9kmwxhvv",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/srn5f9kmwxhvv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://n06-us1.rcs.revma.com/srn5f9kmwxhvv?rj-ttl=5&rj-tok=AAABoodjW00A47qmoUZwKzfWRA",
+        "type": "audio/aac",
+        "cros": false
+      }
+    ],
+    "features": "/img/asia/taiwan/uni.png",
+    "source": "instant-audio"
+  },
+  "pbs-national": {
+    "title": "警察廣播電台-全國治安交通網",
+    "type": "application/x-mpegURL",
+    "signal": "104.9 FM",
+    "url": "https://www.pbs.npa.gov.tw/ch/index",
+    "cros": false,
+    "stream": "https://stream.pbs.gov.tw/live/PBS/playlist.m3u8",
+    "features": "/img/asia/taiwan/pbs-national.png",
+    "source": "instant-audio"
+  },
+  "police-broadcasting-service-ta": {
+    "title": "警察廣播電台-台北台",
+    "type": "application/x-mpegURL",
+    "signal": "94.3 FM",
+    "url": "https://www.pbs.npa.gov.tw/ch/index",
+    "cros": false,
+    "stream": "https://stream.pbs.gov.tw/live/TPS/playlist.m3u8",
+    "features": "/img/asia/taiwan/police-broadcasting-service-ta.png",
+    "source": "instant-audio"
   }
 }

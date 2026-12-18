@@ -229,11 +229,24 @@
   },
   "voa-deewa": {
     "title": "VOA Deewa",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://www.voadeewanews.com/",
     "cros": false,
-    "stream": "https://stream.radiojar.com/gw0kuxvna3quv",
-    "features": "/img/asia/pakistan/voa-deewa.png"
+    "stream": "https://voa-ingest.akamaized.net/hls/live/2035145/151_123R/master.m3u8",
+    "features": "/img/asia/pakistan/voa-deewa.png",
+    "streams": [
+      {
+        "url": "https://voa-ingest.akamaized.net/hls/live/2035145/151_123R/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://stream.radiojar.com/gw0kuxvna3quv",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "pakistan-toronto": {
     "title": "Radio Pakistan (Toronto)",
@@ -282,10 +295,23 @@
     "title": "FM World",
     "type": "audio/mpeg",
     "url": "https://www.fmworld.pk/",
-    "cros": true,
-    "stream": "http://radio.itelservices.net:8612/stream/1/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/tty4gmu30ehvv",
     "features": "/img/asia/pakistan/fm-world.png",
-    "schedule": "https://api.webrad.io/data/playlist/63/fm-world?time="
+    "schedule": "https://api.webrad.io/data/playlist/63/fm-world?time=",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/tty4gmu30ehvv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://radio.itelservices.net:8612/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "sunrise-hasan-abda": {
     "title": "Sunrise Radio FM (Hasan Abdal)",
@@ -359,5 +385,113 @@
     "cros": true,
     "stream": "http://72.255.62.220:7070/live107",
     "features": "/img/asia/pakistan/apna-karachi.png"
+  },
+  "100-lahore": {
+    "title": "100 FM (Lahore)",
+    "type": "audio/mpeg",
+    "signal": "100.0 FM",
+    "url": "https://fm100pakistan.com/",
+    "cros": false,
+    "stream": "https://cast4.servcast.net/proxy/fm100lhr/stream/1/",
+    "features": "/img/asia/pakistan/100-lahore.png",
+    "source": "instant-audio"
+  },
+  "101-fm-karachi": {
+    "title": "101 FM (Karachi)",
+    "type": "audio/mpeg",
+    "signal": "101.0 FM",
+    "url": "https://www.radio.gov.pk/",
+    "cros": false,
+    "stream": "https://whmsonic.radio.gov.pk:8048/stream/1/",
+    "streams": [
+      {
+        "url": "https://whmsonic.radio.gov.pk:8048/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://whmsonic.radio.gov.pk:8048/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/pakistan/101-fm-karachi.png",
+    "source": "instant-audio"
+  },
+  "fm-100-islamabad": {
+    "title": "FM 101 (Islamabad)",
+    "type": "audio/mpeg",
+    "signal": "101.0 FM",
+    "url": "https://www.radio.gov.pk/",
+    "cros": false,
+    "stream": "https://whmsonic.radio.gov.pk:7003/stream/1/",
+    "streams": [
+      {
+        "url": "https://whmsonic.radio.gov.pk:7003/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://whmsonic.radio.gov.pk:8008/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/pakistan/fm-100-islamabad.png",
+    "source": "instant-audio"
+  },
+  "pcb-lahore": {
+    "title": "PBC (Lahore)",
+    "type": "audio/mpeg",
+    "signal": "101.0 FM",
+    "url": "https://www.radio.gov.pk/",
+    "cros": false,
+    "stream": "https://whmsonic.radio.gov.pk:7000/101lahore",
+    "streams": [
+      {
+        "url": "https://whmsonic.radio.gov.pk:7000/101lahore",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://101.50.87.129:8004/101lahore",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/pakistan/pcb-lahore.png",
+    "source": "instant-audio"
+  },
+  "planet-87-6": {
+    "title": "Planet FM",
+    "type": "audio/mpeg",
+    "signal": "87.6 FM",
+    "url": "https://www.radio.gov.pk/",
+    "cros": false,
+    "stream": "https://whmsonic.radio.gov.pk:7042/stream/1/",
+    "streams": [
+      {
+        "url": "https://whmsonic.radio.gov.pk:7042/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://whmsonic.radio.gov.pk:8086/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/pakistan/planet-87-6.png",
+    "source": "instant-audio"
+  },
+  "the-hit-fm": {
+    "title": "The Hit FM",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://hitfm.tiiny.site/",
+    "cros": false,
+    "stream": "https://stream.rcast.net/69464",
+    "features": "/img/asia/pakistan/the-hit-fm.png",
+    "source": "instant-audio"
   }
 }

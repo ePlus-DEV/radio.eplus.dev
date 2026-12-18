@@ -5,9 +5,21 @@
     "signal": "93.9 FM",
     "url": "https://www.cbs.co.kr/radio/",
     "cros": false,
-    "stream": "https://aac.cbs.co.kr/cbs939/_definst_/cbs939.stream/playlist.m3u8",
+    "stream": "https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8",
     "features": "/img/asia/korea/cbs-eum-agfm-seuteuliming.png",
-    "favorite": true
+    "favorite": true,
+    "streams": [
+      {
+        "url": "https://m-aac.cbs.co.kr/mweb_cbs939/_definst_/cbs939.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://aac.cbs.co.kr/cbs939/_definst_/cbs939.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "kbs-keullaesig-ladio": {
     "title": "KBS 클래식FM",
@@ -19,13 +31,25 @@
     "features": "/img/asia/korea/kbs-keullaesig-ladio.png"
   },
   "ebs-ladio-bangsong": {
-    "title": "KBS 클래식FM",
+    "title": "EBS 라디오 FM",
     "type": "application/x-mpegURL",
     "signal": "104.5 FM",
     "url": "https://www.ebs.co.kr/radio/home",
-    "cros": true,
-    "stream": "http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
-    "features": "/img/asia/korea/ebs-ladio-bangsong.png"
+    "cros": false,
+    "stream": "https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8",
+    "features": "/img/asia/korea/ebs-ladio-bangsong.png",
+    "streams": [
+      {
+        "url": "https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://ebsonairiosaod.ebs.co.kr/fmradiobandiaod/bandiappaac/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "arirang-radio": {
     "title": "아리랑 라디오 FM (Arirang Radio)",
@@ -33,7 +57,7 @@
     "signal": "88.7 FM",
     "url": "http://www.arirang.co.kr/Radio/Radio_index.asp",
     "cros": false,
-    "stream": "https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8",
+    "stream": "https://amdlive-ch03-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
     "features": "/img/asia/korea/arirang-radio.png"
   },
   "tbs-fm-onlain": {
@@ -42,8 +66,20 @@
     "signal": "95.1 FM",
     "url": "http://www.tbs.seoul.kr",
     "cros": false,
-    "stream": "https://tbs.hscdn.com/tbsradio/fm/playlist.m3u8",
-    "features": "/img/asia/korea/tbs-fm-onlain.png"
+    "stream": "https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/playlist.m3u8",
+    "features": "/img/asia/korea/tbs-fm-onlain.png",
+    "streams": [
+      {
+        "url": "https://cdnfm.tbs.seoul.kr/tbs/_definst_/tbs_fm_web_360.smil/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://tbs.hscdn.com/tbsradio/fm/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "tbs-efm-ladio-cheongchwi": {
     "title": "TBS eFM",
@@ -59,8 +95,8 @@
     "type": "application/x-mpegURL",
     "signal": "95.9 FM",
     "url": "http://www.imbc.com/broad/radio/index.html",
-    "cros": false,
-    "stream": "https://mini.imbc.com/webapp_v3/mini.html?channel=sfm",
+    "cros": true,
+    "stream": "http://211.33.246.4:32954/radio_stfm/myStream.sdp/playlist.m3u8",
     "features": "/img/asia/korea/mbc-pyojunfm-ladio.png"
   },
   "ytn-ladio-deudgi": {
@@ -69,8 +105,20 @@
     "signal": "94.5 FM",
     "url": "https://radio.ytn.co.kr/",
     "cros": false,
-    "stream": "https://slive.ytn.co.kr/live/_definst_/fmlive_0624_1.sdp/playlist.m3u8",
-    "features": "/img/asia/korea/ytn-ladio-deudgi.png"
+    "stream": "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8",
+    "features": "/img/asia/korea/ytn-ladio-deudgi.png",
+    "streams": [
+      {
+        "url": "https://radiolive.ytn.co.kr/radio/_definst_/20211118_fmlive/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://slive.ytn.co.kr/live/_definst_/fmlive_0624_1.sdp/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "mbc-fm4u-deudgi": {
     "title": "MBC FM4U FM",
@@ -78,7 +126,7 @@
     "signal": "91.9 FM",
     "url": "http://www.imbc.com/broad/radio/index.html",
     "cros": true,
-    "stream": "https://mini.imbc.com/webapp_v3/mini.html?channel=mfm",
+    "stream": "http://211.33.246.4:32954/radio_fm/myStream.sdp/playlist.m3u8",
     "features": "/img/asia/korea/mbc-fm4u-deudgi.png"
   },
   "cbs-pyojunfm-onlain-laibeu": {
@@ -87,8 +135,20 @@
     "signal": "98.1 FM",
     "url": "https://www.cbs.co.kr/radio/",
     "cros": false,
-    "stream": "https://aac.cbs.co.kr/cbs981/_definst_/cbs981.stream/playlist.m3u8",
-    "features": "/img/asia/korea/cbs-pyojunfm-onlain-laibeu.png"
+    "stream": "https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8",
+    "features": "/img/asia/korea/cbs-pyojunfm-onlain-laibeu.png",
+    "streams": [
+      {
+        "url": "https://m-aac.cbs.co.kr/mweb_cbs981/_definst_/cbs981.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://aac.cbs.co.kr/cbs981/_definst_/cbs981.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "no-1pawomyujig-inlaibeu-cheong": {
     "title": "UBS 울산방송 FM",
@@ -124,7 +184,19 @@
     "url": "http://seoul.febc.net/",
     "cros": false,
     "stream": "https://mlive2.febc.net/live/seoulfm/playlist.m3u8",
-    "features": "/img/asia/korea/simjangsoli-inlaibeu-deudgi.png"
+    "features": "/img/asia/korea/simjangsoli-inlaibeu-deudgi.png",
+    "streams": [
+      {
+        "url": "https://mlive2.febc.net/live/seoulfm/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://mlive2.febc.net:1935/live/seoulfm/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "gwangju-yeong-eo-ladio": {
     "title": "광주영어FM",
@@ -141,8 +213,20 @@
     "signal": "101.9 FM",
     "url": "https://www.bbsi.co.kr/HOME/",
     "cros": false,
-    "stream": "https://bbslive.clouducs.com/bbsradio-mlive/livestream/playlist.m3u8",
-    "features": "/img/asia/korea/bulgyobangsong-ladio-cheongchw.png"
+    "stream": "https://bbslive.clouducs.com/bbsradio-mlive/radio.stream/playlist.m3u8",
+    "features": "/img/asia/korea/bulgyobangsong-ladio-cheongchw.png",
+    "streams": [
+      {
+        "url": "https://bbslive.clouducs.com/bbsradio-mlive/radio.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://bbslive.clouducs.com/bbsradio-mlive/livestream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "kbs-1ladio-laibeu-seuteuliming": {
     "title": "KBS 3라디오 FM",
@@ -230,9 +314,21 @@
     "type": "application/x-mpegURL",
     "signal": "100.5 FM",
     "url": "http://mokpo.febc.net/",
-    "cros": true,
-    "stream": "http://mlive2.febc.net:1935/live/mplive/playlist.m3u8",
-    "features": "/img/asia/korea/pohang-geugdongbangsong-fm-lad.png"
+    "cros": false,
+    "stream": "https://mlive3.febc.net/live5/mplive/playlist.m3u8",
+    "features": "/img/asia/korea/pohang-geugdongbangsong-fm-lad.png",
+    "streams": [
+      {
+        "url": "https://mlive3.febc.net/live5/mplive/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://mlive2.febc.net:1935/live/mplive/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "amalanseu-inlaibeu-cheongchwi": {
     "title": "부산극동방송 FM 라디오 FM",
@@ -267,8 +363,20 @@
     "signal": "102.1 FM",
     "url": "https://www.cbs.co.kr/radio/",
     "cros": false,
-    "stream": "https://aac.cbs.co.kr/busan981/_definst_/busan981.stream/playlist.m3u8",
-    "features": "/img/asia/korea/busancbs-eum-agfm-bangsong-che.png"
+    "stream": "https://m-aac.cbs.co.kr/busan981/_definst_/busan981.stream/playlist.m3u8",
+    "features": "/img/asia/korea/busancbs-eum-agfm-bangsong-che.png",
+    "streams": [
+      {
+        "url": "https://m-aac.cbs.co.kr/busan981/_definst_/busan981.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://aac.cbs.co.kr/busan981/_definst_/busan981.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "24sigan-udong-ine-inlaibeu-sil": {
     "title": "부산CBS 표준FM",
@@ -276,8 +384,20 @@
     "signal": "102.9 FM",
     "url": "https://www.cbs.co.kr/radio/",
     "cros": false,
-    "stream": "https://aac.cbs.co.kr/cbs939/_definst_/cbs939.stream/playlist.m3u8",
-    "features": "/img/asia/korea/24sigan-udong-ine-inlaibeu-sil.png"
+    "stream": "https://m-aac.cbs.co.kr/busan939/_definst_/busan939.stream/playlist.m3u8",
+    "features": "/img/asia/korea/24sigan-udong-ine-inlaibeu-sil.png",
+    "streams": [
+      {
+        "url": "https://m-aac.cbs.co.kr/busan939/_definst_/busan939.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://aac.cbs.co.kr/cbs939/_definst_/cbs939.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "jeonjubangsong-ladio-deudgi": {
     "title": "마포FM",
@@ -320,9 +440,21 @@
     "type": "audio/mpeg",
     "signal": "89.7 FM",
     "url": "http://www.wbsi.kr/",
-    "cros": true,
-    "stream": "http://45.76.71.4:8000/wbs-smok",
-    "features": "/img/asia/korea/won-eumbangsong-ladio-deudgi.png"
+    "cros": false,
+    "stream": "https://wbsradio.kr/wbs-seoul",
+    "features": "/img/asia/korea/won-eumbangsong-ladio-deudgi.png",
+    "streams": [
+      {
+        "url": "https://wbsradio.kr/wbs-seoul",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://45.76.71.4:8000/wbs-smok",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "kbs-3ladio-onlain-laibeu": {
     "title": "원음방송 라디오 FM",
@@ -330,7 +462,7 @@
     "signal": "90.1 FM",
     "url": "https://jtv.co.kr/2012/",
     "cros": false,
-    "stream": "mms://61.85.197.50/magicfm_live",
+    "stream": "",
     "features": "/img/asia/korea/kbs-3ladio-onlain-laibeu.png"
   },
   "aleumdaun-in-yeon-4050-inlaibe": {
@@ -339,7 +471,7 @@
     "signal": "1170 AM",
     "url": "https://www.kbs.co.kr/",
     "cros": false,
-    "stream": null,
+    "stream": "",
     "features": "/img/asia/korea/aleumdaun-in-yeon-4050-inlaibe.png"
   },
   "seongseogongdongchefm-ladio-ba": {
@@ -348,8 +480,25 @@
     "signal": "89.1 FM",
     "url": "http://scnfm.or.kr/",
     "cros": true,
-    "stream": "http://onair.scnfm.kr:8000/stream/2/",
-    "features": "/img/asia/korea/seongseogongdongchefm-ladio-ba.png"
+    "stream": "http://115.85.182.39/stream/3/",
+    "features": "/img/asia/korea/seongseogongdongchefm-ladio-ba.png",
+    "streams": [
+      {
+        "url": "http://115.85.182.39/stream/3/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://115.85.182.39/scnfm",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://onair.scnfm.kr:8000/stream/2/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "breez-onlain-seuteuliming": {
     "title": "Breez",
@@ -366,8 +515,20 @@
     "signal": "102.1 FM",
     "url": "http://www.jncbs.co.kr",
     "cros": false,
-    "stream": "https://aac.cbs.co.kr/jeonnam/_definst_/jeonnam.stream/playlist.m3u8",
-    "features": "/img/asia/korea/jeonnamcbs-pyojunfm-silsigan.png"
+    "stream": "https://m-aac.cbs.co.kr/jeonnam/_definst_/jeonnam.stream/playlist.m3u8",
+    "features": "/img/asia/korea/jeonnamcbs-pyojunfm-silsigan.png",
+    "streams": [
+      {
+        "url": "https://m-aac.cbs.co.kr/jeonnam/_definst_/jeonnam.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://aac.cbs.co.kr/jeonnam/_definst_/jeonnam.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "yeongdong-geugdongbangsong-fm": {
     "title": "영동극동방송 FM 라디오 FM",
@@ -375,8 +536,20 @@
     "signal": "90.1 FM",
     "url": "https://yeongdong.febc.net/",
     "cros": false,
-    "stream": "https://mlive2.febc.net/live/ydlive/playlist.m3u8",
-    "features": "/img/asia/korea/yeongdong-geugdongbangsong-fm.png"
+    "stream": "https://mlive3.febc.net/live5/ydlive/playlist.m3u8",
+    "features": "/img/asia/korea/yeongdong-geugdongbangsong-fm.png",
+    "streams": [
+      {
+        "url": "https://mlive3.febc.net/live5/ydlive/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://mlive2.febc.net/live/ydlive/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "daegupyeonghwabangsong-ladio-c": {
     "title": "대구평화방송 라디오 FM",
@@ -384,7 +557,69 @@
     "signal": "93.1 FM",
     "url": "http://www.dgpbc.co.kr",
     "cros": true,
-    "stream": "http://live.dgpbc.co.kr/cdnlive-hls/dgpbclive/_definst_/liveevent/livestream.m3u8",
-    "features": "/img/asia/korea/daegupyeonghwabangsong-ladio-c.png"
+    "stream": "http://live.dgcpbc.co.kr/dgcpbclive/livestream/playlist.m3u8",
+    "features": "/img/asia/korea/daegupyeonghwabangsong-ladio-c.png",
+    "streams": [
+      {
+        "url": "http://live.dgcpbc.co.kr/dgcpbclive/livestream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      },
+      {
+        "url": "http://live.dgpbc.co.kr/cdnlive-hls/dgpbclive/_definst_/liveevent/livestream.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
+  },
+  "gang-won-yeongdongcbs-pyojunfm": {
+    "title": "강원영동CBS 표준FM",
+    "type": "application/x-mpegURL",
+    "signal": "91.5 FM",
+    "url": "https://cjcbs.co.kr/",
+    "cros": false,
+    "stream": "https://m-aac.cbs.co.kr/cheongju/_definst_/cheongju.stream/playlist.m3u8",
+    "features": "/img/asia/korea/gang-won-yeongdongcbs-pyojunfm.png",
+    "source": "instant-audio"
+  },
+  "gwangjupyeonghwabangsong-onlai": {
+    "title": "광주평화방송 라디오 FM",
+    "type": "application/x-mpegURL",
+    "signal": "99.9 FM",
+    "url": "",
+    "cros": true,
+    "stream": "http://pbcradio.dynamicsmart.com:1935/radio/kjpbc2/index.m3u8",
+    "features": "/img/asia/korea/gwangjupyeonghwabangsong-onlai.png",
+    "source": "instant-audio"
+  },
+  "busanpyeonghwabangsong-ladio-c": {
+    "title": "부산평화방송 라디오 FM",
+    "type": "application/x-mpegURL",
+    "signal": "101.1 FM",
+    "url": "http://www.pbcbs.co.kr/main/index.asp",
+    "cros": true,
+    "stream": "http://pbcradio.dynamicsmart.com:1935/radio/bscpbc-radio/index.m3u8",
+    "features": "/img/asia/korea/busanpyeonghwabangsong-ladio-c.png",
+    "source": "instant-audio"
+  },
+  "ulsancbs-pyojunfm-bangsong": {
+    "title": "울산CBS 표준FM",
+    "type": "application/x-mpegURL",
+    "signal": "100.3 FM",
+    "url": "https://www.uscbs.co.kr/",
+    "cros": false,
+    "stream": "https://m-aac.cbs.co.kr/ulsan/_definst_/ulsan.stream/playlist.m3u8",
+    "features": "/img/asia/korea/ulsancbs-pyojunfm-bangsong.png",
+    "source": "instant-audio"
+  },
+  "jejucbs-pyojunfm-bangsong": {
+    "title": "제주CBS 표준FM",
+    "type": "application/x-mpegURL",
+    "signal": "93.3 FM",
+    "url": "http://jj.local.cbs.co.kr/",
+    "cros": false,
+    "stream": "https://m-aac.cbs.co.kr/jeju/_definst_/jeju.stream/playlist.m3u8",
+    "features": "/img/asia/korea/jejucbs-pyojunfm-bangsong.png",
+    "source": "instant-audio"
   }
 }

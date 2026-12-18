@@ -31,9 +31,22 @@
     "type": "audio/mpeg",
     "url": "https://grupocentro.com.bo/",
     "cros": false,
-    "stream": "https://radio.yoemito.net:8004/stream",
+    "stream": "https://radio.yoemito.net/listen/centrofm/stream",
     "features": "/img/south-america/bolivia/grupo-centro.png",
-    "schedule": "https://api.webrad.io/data/playlist/43/grupo-centro?time="
+    "schedule": "https://api.webrad.io/data/playlist/43/grupo-centro?time=",
+    "streams": [
+      {
+        "url": "https://radio.yoemito.net/listen/centrofm/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://radio.yoemito.net:8004/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "96.1 FM"
   },
   "radio-illimani": {
     "title": "Radio Illimani",
@@ -46,21 +59,57 @@
   },
   "melodia-la-paz": {
     "title": "Radio Melodía (La Paz)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://radiomelodia.fm/",
-    "cros": true,
-    "stream": "http://stream.consultoradas.com:8194/stream/1/",
+    "cros": false,
+    "stream": "https://stream.consultoradas.com/8244/stream/1/",
     "features": "/img/south-america/bolivia/melodia-la-paz.png",
-    "schedule": "https://api.webrad.io/data/playlist/43/melodia-la-paz?time="
+    "schedule": "https://api.webrad.io/data/playlist/43/melodia-la-paz?time=",
+    "streams": [
+      {
+        "url": "https://stream.consultoradas.com/8244/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://stream.consultoradas.com:8244/stream",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://stream.consultoradas.com:8194/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "99.1 FM"
   },
   "radio-disney": {
     "title": "Radio Disney (Bolivia)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://bo.radiodisney.com/",
     "cros": false,
-    "stream": "https://22823.live.streamtheworld.com/DISNEY_BOL_SCAAC_SC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BOL_SCAAC.aac?dist=web-radiodisney&bundle-id=com.disney.radiodisneybrazil_goo",
     "features": "/img/south-america/bolivia/radio-disney.png",
-    "schedule": "https://api.webrad.io/data/playlist/43/radio-disney?time="
+    "schedule": "https://api.webrad.io/data/playlist/43/radio-disney?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BOL_SCAAC.aac?dist=web-radiodisney&bundle-id=com.disney.radiodisneybrazil_goo",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://24383.live.streamtheworld.com/DISNEY_BOL_SCAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22823.live.streamtheworld.com/DISNEY_BOL_SCAAC_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "102.7 FM"
   },
   "stereo-la-paz": {
     "title": "Radio Stereo (La Paz)",
@@ -76,8 +125,26 @@
     "type": "audio/mpeg",
     "url": "https://www.radioglobalbolivia.com/",
     "cros": false,
-    "stream": "https://ares.disfrutaenlared.com/6048/stream/1/",
-    "features": "/img/south-america/bolivia/global-sucre.png"
+    "stream": "https://stream.radioglobalbolivia.com/stream",
+    "features": "/img/south-america/bolivia/global-sucre.png",
+    "streams": [
+      {
+        "url": "https://stream.radioglobalbolivia.com/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://stream.radioglobalbolivia.com:8000/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://ares.disfrutaenlared.com/6048/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "106.9 FM"
   },
   "activa": {
     "title": "Radio Activa (Santa Cruz)",
@@ -101,9 +168,32 @@
     "type": "audio/mpeg",
     "url": "https://eldeber.com.bo/eldeberradio",
     "cros": false,
-    "stream": "https://cast.az-streamingserver.com/proxy/grupoeld?mp=/stream",
+    "stream": "https://cast5.asurahosting.com/proxy/eldeberm/stream/1/",
     "features": "/img/south-america/bolivia/el-deber.png",
-    "schedule": "https://api.webrad.io/data/playlist/43/el-deber?time="
+    "schedule": "https://api.webrad.io/data/playlist/43/el-deber?time=",
+    "streams": [
+      {
+        "url": "https://cast5.asurahosting.com/proxy/eldeberm/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://cast5.asurahosting.com:8776/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://cast5.asurahosting.com:8776/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://cast.az-streamingserver.com/proxy/grupoeld?mp=/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "103.3 FM"
   },
   "fmbolivia": {
     "title": "FM Bolivia (La Paz)",
@@ -142,12 +232,30 @@
   },
   "estelar-fm-92-5": {
     "title": "Estelar",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "http://www.estelarfm.com/",
     "cros": false,
-    "stream": "https://turadioweb.net:8370/radio",
+    "stream": "https://emiteradio.com/proxy/estelar?mp=/stream",
     "features": "/img/south-america/bolivia/estelar-fm-92-5.png",
-    "schedule": "https://api.webrad.io/data/playlist/43/estelar-fm-92-5?time="
+    "schedule": "https://api.webrad.io/data/playlist/43/estelar-fm-92-5?time=",
+    "streams": [
+      {
+        "url": "https://emiteradio.com/proxy/estelar?mp=/stream",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://emiteradio.com:8301/stream",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://turadioweb.net:8370/radio",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "92.5 FM"
   },
   "kollasuyo": {
     "title": "Radio Kollasuyo (Potosí)",
@@ -263,9 +371,32 @@
     "title": "Radio Uno",
     "type": "audio/mpeg",
     "url": "https://radiounobolivia.com/",
-    "cros": true,
-    "stream": "http://radio.livestreamingmundial.com:8016/stream/1/",
-    "features": "/img/south-america/bolivia/uno.png"
+    "cros": false,
+    "stream": "https://live.turadiotv.com:8188/stream/1/",
+    "features": "/img/south-america/bolivia/uno.png",
+    "streams": [
+      {
+        "url": "https://live.turadiotv.com:8188/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://live.turadiotv.com/8188/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://live.turadiotv.com:8188/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://radio.livestreamingmundial.com:8016/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "89.7 FM"
   },
   "splendid-la-paz": {
     "title": "Radio Splendid (La Paz)",
@@ -278,12 +409,35 @@
   },
   "el-sonido-de-la-vida-la-paz": {
     "title": "Radio El Sonido de la Vida (La Paz)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.sccbolivia.com/",
-    "cros": true,
-    "stream": "http://cloudstream2032.conectarhosting.com:9580/stream/1/",
+    "cros": false,
+    "stream": "https://cast6.my-control-panel.com/proxy/elsonido/stream/1/",
     "features": "/img/south-america/bolivia/el-sonido-de-la-vida-la-paz.png",
-    "schedule": "https://api.webrad.io/data/playlist/43/el-sonido-de-la-vida-la-paz?time="
+    "schedule": "https://api.webrad.io/data/playlist/43/el-sonido-de-la-vida-la-paz?time=",
+    "streams": [
+      {
+        "url": "https://cast6.my-control-panel.com/proxy/elsonido/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://cast6.my-control-panel.com:8581/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://cast6.my-control-panel.com:8581/stream",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://cloudstream2032.conectarhosting.com:9580/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "89.5 FM"
   },
   "transamericana": {
     "title": "Radio Transamericana",
@@ -367,5 +521,42 @@
     "cros": true,
     "stream": "http://radios.imd.com.bo:7791/;",
     "features": "/img/south-america/bolivia/sucre.png"
+  },
+  "bbn-radio": {
+    "title": "BBN Radio Red",
+    "type": "audio/aac",
+    "signal": "102.1 FM",
+    "url": "https://bbn1.bbnradio.org/spanish/la-paz-bolivia-102-1-fm/",
+    "cros": false,
+    "stream": "https://audio-edge-5bkfj.fra.h.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f",
+    "features": "/img/south-america/bolivia/bbn-radio.png",
+    "source": "instant-audio"
+  },
+  "eres-radio-la-paz": {
+    "title": "Eres Radio (La Paz)",
+    "type": "audio/mpeg",
+    "signal": "88.3 FM",
+    "url": "https://eresradio.bo/",
+    "cros": false,
+    "stream": "https://sp5.servidorrprivado.com/8789/stream/1/",
+    "streams": [
+      {
+        "url": "https://sp5.servidorrprivado.com/8789/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://sp5.servidorrprivado.com:8789/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://sp5.servidorrprivado.com:8789/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/south-america/bolivia/eres-radio-la-paz.png",
+    "source": "instant-audio"
   }
 }

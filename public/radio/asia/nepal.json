@@ -360,5 +360,131 @@
     "cros": false,
     "stream": "https://radio-streaming-serv-1.hamropatro.com/radio/8290/radio.mp3",
     "features": "/img/asia/nepal/b-fm.png"
+  },
+  "himal-radio-nepali-classic": {
+    "title": "Himal Radio Nepali Classic",
+    "type": "audio/aac",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://streaming.webhostnepal.com/8060/stream/1/",
+    "streams": [
+      {
+        "url": "https://streaming.webhostnepal.com/8060/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://streaming.webhostnepal.com:8060/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/nepal/himal-radio-nepali-classic.png",
+    "source": "instant-audio"
+  },
+  "jagaran-fm": {
+    "title": "Jagaran FM",
+    "type": "audio/aac",
+    "signal": "90.8 FM",
+    "url": "https://onlinejagaran.com/",
+    "cros": false,
+    "stream": "https://stream.hamropatro.com/8118",
+    "features": "/img/asia/nepal/jagaran-fm.png",
+    "source": "instant-audio"
+  },
+  "dhading": {
+    "title": "Radio Dhading",
+    "type": "audio/mpeg",
+    "signal": "106.0 FM",
+    "url": "https://www.radiodhading.org/",
+    "cros": false,
+    "stream": "https://live.itech.host:9454/live",
+    "features": "/img/asia/nepal/dhading.png",
+    "source": "instant-audio"
+  },
+  "didi-bahini": {
+    "title": "Radio Didi Bahini",
+    "type": "audio/mpeg",
+    "signal": "95.2 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://live.itech.host:8326/stream",
+    "features": "/img/asia/nepal/didi-bahini.png",
+    "source": "instant-audio"
+  },
+  "madhyapaschim": {
+    "title": "Radio Madhyapaschim",
+    "type": "audio/mpeg",
+    "signal": "91.4 FM",
+    "url": "https://www.radiomp.org/",
+    "cros": false,
+    "stream": "https://live.itech.host:9011/live",
+    "features": "/img/asia/nepal/madhyapaschim.png",
+    "source": "instant-audio"
+  },
+  "marsyangdi": {
+    "title": "Radio Marsyangdi",
+    "type": "audio/mpeg",
+    "signal": "95.0 FM",
+    "url": "https://www.radiomarsyangdi.org/",
+    "cros": false,
+    "stream": "https://live.itech.host:9120/stream",
+    "streams": [
+      {
+        "url": "https://live.itech.host:9120/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://live.itech.host:9125/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "features": "/img/asia/nepal/marsyangdi.png",
+    "source": "instant-audio"
+  },
+  "prakriti": {
+    "title": "Radio Prakriti",
+    "type": "audio/mpeg",
+    "signal": "93.4 FM",
+    "url": "https://www.radioprakriti.com/",
+    "cros": false,
+    "stream": "https://live.itech.host:8939/stream",
+    "features": "/img/asia/nepal/prakriti.png",
+    "source": "instant-audio"
+  },
+  "tikapur": {
+    "title": "Radio Tikapur",
+    "type": "audio/mpeg",
+    "signal": "101.0 FM",
+    "url": "https://www.tikapurfm.org/",
+    "cros": false,
+    "stream": "https://live.itech.host:9519/live",
+    "features": "/img/asia/nepal/tikapur.png",
+    "source": "instant-audio"
+  },
+  "tinau-fm": {
+    "title": "Tinau FM",
+    "type": "audio/mpeg",
+    "signal": "98.2 FM",
+    "url": "https://www.tinaufm.com.np/",
+    "cros": false,
+    "stream": "https://streaming.softnep.net:10854/stream/1/",
+    "streams": [
+      {
+        "url": "https://streaming.softnep.net:10854/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://streaming.softnep.net:8293/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/nepal/tinau-fm.png",
+    "source": "instant-audio"
   }
 }

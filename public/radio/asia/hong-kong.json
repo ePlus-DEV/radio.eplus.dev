@@ -1,4 +1,22 @@
 {
+  "881": {
+    "title": "叱咤903",
+    "type": "audio/mpeg",
+    "signal": "88.1 FM",
+    "url": "https://www.881903.com/live/881",
+    "cros": true,
+    "stream": "https://live.881903.com/edge-aac/881hd/l_3254926_21073164097_1756097.aac",
+    "features": "/img/asia/hong-kong/881.png"
+  },
+  "903": {
+    "title": "叱咤903",
+    "type": "application/x-mpegURL",
+    "signal": "90.3 FM",
+    "url": "https://www.my903.com/903openbox",
+    "cros": true,
+    "stream": "https://live.881903.com/edge-aac/903hd/playlist.m3u8?r=dKVJQBaA7nVqj9jJ",
+    "features": "/img/asia/hong-kong/903.png"
+  },
   "rthk-2": {
     "title": "香港電台第二台",
     "type": "application/x-mpegURL",
@@ -44,9 +62,21 @@
     "type": "application/x-mpegURL",
     "signal": "99.7 FM",
     "url": "https://www.metroradio.com.hk/997/",
-    "cros": true,
-    "stream": "http://metroradio-lh.akamaihd.net/i/997_h@349799/index_48_a-p.m3u8?sd=10&rebase=on",
-    "features": "/img/asia/hong-kong/metro-showbiz-fm.png"
+    "cros": false,
+    "stream": "https://1603884249.rsc.cdn77.org/1603884249/index.m3u8",
+    "features": "/img/asia/hong-kong/metro-showbiz-fm.png",
+    "streams": [
+      {
+        "url": "https://1603884249.rsc.cdn77.org/1603884249/index.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://metroradio-lh.akamaihd.net/i/997_h@349799/index_48_a-p.m3u8?sd=10&rebase=on",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "rthk-3": {
     "title": "香港電台第三台",
@@ -82,10 +112,22 @@
     "type": "application/x-mpegURL",
     "signal": "104.0 FM",
     "url": "https://www.metroradio.com.hk/104/",
-    "cros": true,
-    "stream": "http://metroradio-lh.akamaihd.net/i/104_h@349798/master.m3u8",
+    "cros": false,
+    "stream": "https://1716664847.rsc.cdn77.org/1716664847/index.m3u8",
     "features": "/img/asia/hong-kong/metro-finance-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/138/metro-finance-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/138/metro-finance-fm?time=",
+    "streams": [
+      {
+        "url": "https://1716664847.rsc.cdn77.org/1716664847/index.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://metroradio-lh.akamaihd.net/i/104_h@349798/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "rthk-putonghua": {
     "title": "香港電台普通話台",
@@ -162,9 +204,21 @@
     "signal": "Stream",
     "url": "https://imchk.org/radio-imc/",
     "cros": true,
-    "stream": "http://server.jvhost.net.:8021/live",
+    "stream": "http://172.105.115.96:8021/live",
     "features": "/img/asia/hong-kong/imc-broadcasting.png",
-    "schedule": "https://api.webrad.io/data/playlist/138/imc-broadcasting?time="
+    "schedule": "https://api.webrad.io/data/playlist/138/imc-broadcasting?time=",
+    "streams": [
+      {
+        "url": "http://172.105.115.96:8021/live",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://server.jvhost.net.:8021/live",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "digital-hong-kong": {
     "title": "香港數碼電台",
@@ -221,10 +275,22 @@
     "type": "application/x-mpegURL",
     "signal": "1044 AM",
     "url": "https://www.metroradio.com.hk/1044/",
-    "cros": true,
-    "stream": "http://metroradio-lh.akamaihd.net/i/1044_h@349800/master.m3u8",
+    "cros": false,
+    "stream": "https://1946218710.rsc.cdn77.org/1946218710/index.m3u8",
     "features": "/img/asia/hong-kong/1044-am.png",
-    "schedule": "https://api.webrad.io/data/playlist/138/1044-am?time="
+    "schedule": "https://api.webrad.io/data/playlist/138/1044-am?time=",
+    "streams": [
+      {
+        "url": "https://1946218710.rsc.cdn77.org/1946218710/index.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://metroradio-lh.akamaihd.net/i/1044_h@349800/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "talk": {
     "title": "講台",
@@ -255,24 +321,6 @@
     "stream": "https://billboardradio.rastream.com/gfm-clubhkgfm",
     "features": "/img/asia/hong-kong/billboard-yin-le-dian-dian-zi.png",
     "schedule": "https://api.webrad.io/data/playlist/138/billboard-yin-le-dian-dian-zi?time="
-  },
-  "903": {
-    "title": "叱咤903",
-    "type": "application/x-mpegURL",
-    "signal": "90.3 FM",
-    "url": "https://www.my903.com/903openbox",
-    "cros": true,
-    "stream": "https://live.881903.com/edge-aac/903hd/playlist.m3u8?r=dKVJQBaA7nVqj9jJ",
-    "features": "/img/asia/hong-kong/903.png"
-  },
-  "881": {
-    "title": "叱咤903",
-    "type": "audio/mpeg",
-    "signal": "88.1 FM",
-    "url": "https://www.881903.com/live/881",
-    "cros": true,
-    "stream": "https://live.881903.com/edge-aac/881hd/l_3254926_21073164097_1756097.aac",
-    "features": "/img/asia/hong-kong/881.png"
   },
   "d100-hk": {
     "title": "D100電台",

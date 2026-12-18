@@ -1,13 +1,26 @@
 {
   "romantica": {
     "title": "Ritmo Romántica",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.ritmoromantica.pe/",
     "cros": false,
-    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_RIT_SC?csegid=20001&dist=20001&ttag=20001",
+    "stream": "https://mdstrm.com/audio/6839e2376607bdf6b2fcde27/icecast.audio?property=radioscom",
     "features": "/img/south-america/peru/romantica.png",
     "schedule": "https://api.webrad.io/data/playlist/13/romantica?time=",
-    "favorite": true
+    "favorite": true,
+    "streams": [
+      {
+        "url": "https://mdstrm.com/audio/6839e2376607bdf6b2fcde27/icecast.audio?property=radioscom",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_RIT_SC?csegid=20001&dist=20001&ttag=20001",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "93.1 FM"
   },
   "rpp": {
     "title": "Radio RPP Noticias",
@@ -37,12 +50,30 @@
   },
   "moda": {
     "title": "Moda",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.moda.com.pe/",
     "cros": false,
-    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_MOD_SC?csegid=20001&dist=20001&ttag=20001",
+    "stream": "https://mdstrm.com/audio/6839e1c82cc4c480fcd318dd/icecast.audio?property=radioscom",
     "features": "/img/south-america/peru/moda.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/moda?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/moda?time=",
+    "streams": [
+      {
+        "url": "https://mdstrm.com/audio/6839e1c82cc4c480fcd318dd/icecast.audio?property=radioscom",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_MOD_SC?csegid=20001&dist=20001&ttag=20001",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "97.3 FM"
   },
   "la-zona": {
     "title": "La Zona",
@@ -72,12 +103,25 @@
   },
   "planeta": {
     "title": "Planeta",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.planeta.pe/",
     "cros": false,
-    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_PLA_SC?csegid=20001&dist=20001&ttag=20001",
+    "stream": "https://mdstrm.com/audio/6839e274f40e6b9832e37633/icecast.audio?property=radioscom",
     "features": "/img/south-america/peru/planeta.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/planeta?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/planeta?time=",
+    "streams": [
+      {
+        "url": "https://mdstrm.com/audio/6839e274f40e6b9832e37633/icecast.audio?property=radioscom",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_PLA_SC?csegid=20001&dist=20001&ttag=20001",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "107.7 FM"
   },
   "la-karibena": {
     "title": "La Karibeña",
@@ -97,12 +141,25 @@
   },
   "radiomar": {
     "title": "Radiomar",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.radiomar.pe/",
     "cros": false,
-    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_MAR_SC?csegid=20001&dist=20001&ttag=20001",
+    "stream": "https://mdstrm.com/audio/6839e261d2efddf5bfbc2d3d/icecast.audio?property=radioscom",
     "features": "/img/south-america/peru/radiomar.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/radiomar?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/radiomar?time=",
+    "streams": [
+      {
+        "url": "https://mdstrm.com/audio/6839e261d2efddf5bfbc2d3d/icecast.audio?property=radioscom",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_MAR_SC?csegid=20001&dist=20001&ttag=20001",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "106.3 FM"
   },
   "felicidad": {
     "title": "Radio Felicidad",
@@ -142,12 +199,25 @@
   },
   "nueva-q": {
     "title": "Nueva Q",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.radionuevaq.pe/",
     "cros": false,
-    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_NQ_SC?csegid=20001&dist=20001&ttag=20001",
+    "stream": "https://mdstrm.com/audio/6839e1f153fcf56d988d5943/icecast.audio?property=radioscom",
     "features": "/img/south-america/peru/nueva-q.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/nueva-q?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/nueva-q?time=",
+    "streams": [
+      {
+        "url": "https://mdstrm.com/audio/6839e1f153fcf56d988d5943/icecast.audio?property=radioscom",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_NQ_SC?csegid=20001&dist=20001&ttag=20001",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "107.1 FM"
   },
   "la-mega-lima": {
     "title": "MegaMix (Lima)",
@@ -160,12 +230,30 @@
   },
   "inolvidable": {
     "title": "La Inolvidable",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.lainolvidable.pe/",
     "cros": false,
-    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_LI_SC?csegid=20001&dist=20001&ttag=20001",
+    "stream": "https://mdstrm.com/audio/6839e24cf4eacd81ada4e6b4/icecast.audio?property=radioscom",
     "features": "/img/south-america/peru/inolvidable.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/inolvidable?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/inolvidable?time=",
+    "streams": [
+      {
+        "url": "https://mdstrm.com/audio/6839e24cf4eacd81ada4e6b4/icecast.audio?property=radioscom",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_LI_SC?csegid=20001&dist=20001&ttag=20001",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "93.7 FM"
   },
   "viva": {
     "title": "Viva FM",
@@ -178,21 +266,47 @@
   },
   "magica-lima": {
     "title": "Mágica",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.radiomagica.pe/",
     "cros": false,
-    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/MAG_SC?csegid=20001&dist=20001&ttag=20001",
+    "stream": "https://mdstrm.com/audio/6839e28eb3fdc597ac2e2e43/icecast.audio?property=radioscom",
     "features": "/img/south-america/peru/magica-lima.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/magica-lima?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/magica-lima?time=",
+    "streams": [
+      {
+        "url": "https://mdstrm.com/audio/6839e28eb3fdc597ac2e2e43/icecast.audio?property=radioscom",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MAG_SC?csegid=20001&dist=20001&ttag=20001",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "88.3 FM"
   },
   "nuevo-tiempo-peru": {
     "title": "Nuevo Tiempo Perú",
     "type": "application/x-mpegURL",
     "url": "https://www.nuevotiempo.org/radio/",
     "cros": false,
-    "stream": "https://stream.live.novotempo.com/radio/smil:radionuevotiempo.smil/playlist.m3u8",
+    "stream": "https://streamradio.novotempo.com/CDN-RADIO-ES/smil:rntLimaPE.smil/playlist.m3u8",
     "features": "/img/south-america/peru/nuevo-tiempo-peru.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/nuevo-tiempo-peru?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/nuevo-tiempo-peru?time=",
+    "streams": [
+      {
+        "url": "https://streamradio.novotempo.com/CDN-RADIO-ES/smil:rntLimaPE.smil/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://stream.live.novotempo.com/radio/smil:radionuevotiempo.smil/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "mas-91-9": {
     "title": "Radio Cumbia Mix",
@@ -214,20 +328,56 @@
   },
   "cumbia-lima": {
     "title": "Perú Cumbia Radio (Lima)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.perucumbia.com/",
     "cros": false,
-    "stream": "https://tupanel.info:8270/stream/1/",
+    "stream": "https://servistreampro.info:8330/stream/1/",
     "features": "/img/south-america/peru/cumbia-lima.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/cumbia-lima?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/cumbia-lima?time=",
+    "streams": [
+      {
+        "url": "https://servistreampro.info:8330/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://servistreampro.info:8330/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://servistreampro.info:8330/stream",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://tupanel.info:8270/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "ovacion-lima": {
     "title": "Radio Ovación (Lima)",
     "type": "application/x-mpegURL",
     "url": "https://www.ovacion.pe/",
     "cros": false,
-    "stream": "https://5c3fb01839654.streamlock.net:1963/ipradioovacion1/liveovacion1radio/playlist.m3u8",
-    "features": "/img/south-america/peru/ovacion-lima.png"
+    "stream": "https://5949aa132c8fb.streamlock.net:1963/ipradioovacion1/liveovacion1radio/playlist.m3u8",
+    "features": "/img/south-america/peru/ovacion-lima.png",
+    "streams": [
+      {
+        "url": "https://5949aa132c8fb.streamlock.net:1963/ipradioovacion1/liveovacion1radio/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://5c3fb01839654.streamlock.net:1963/ipradioovacion1/liveovacion1radio/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "620 AM"
   },
   "uno": {
     "title": "Radio Uno (Tacna)",
@@ -264,21 +414,52 @@
   },
   "bethel": {
     "title": "Bethel",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://bethel.fm/",
     "cros": false,
-    "stream": "https://stre.vox.bethelradio.live7.la:7982/stream/1/",
+    "stream": "https://alfa.betheltv.tv/radiobethel/1/icecast.audio",
     "features": "/img/south-america/peru/bethel.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/bethel?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/bethel?time=",
+    "streams": [
+      {
+        "url": "https://alfa.betheltv.tv/radiobethel/1/icecast.audio",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stre.vox.bethelradio.live7.la:7982/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "100.1 FM"
   },
   "inca": {
     "title": "Radio Inca (Lima)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.oigo.com/incasat/radioenvivo/",
     "cros": false,
-    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_INC_SC",
+    "stream": "https://mdstrm.com/audio/6839e2a7496a0f818c55b3aa/icecast.audio?property=radioscom",
     "features": "/img/south-america/peru/inca.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/inca?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/inca?time=",
+    "streams": [
+      {
+        "url": "https://mdstrm.com/audio/6839e2a7496a0f818c55b3aa/icecast.audio?property=radioscom",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/6839e2a7496a0f818c55b3aa",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRP_INC_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "540 AM"
   },
   "nova-trujillo": {
     "title": "Radio Nova (Trujillo)",
@@ -323,21 +504,57 @@
   },
   "maranon": {
     "title": "Radio Marañón (Jaén)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://radiomaranon.org.pe/",
     "cros": false,
-    "stream": "https://serverssl.innovatestream.pe:8080/http://167.114.118.120:7112/stream/1/",
+    "stream": "https://panel.innovatestream.pe:10976/stream/1/",
     "features": "/img/south-america/peru/maranon.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/maranon?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/maranon?time=",
+    "streams": [
+      {
+        "url": "https://panel.innovatestream.pe:10976/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://panel.innovatestream.pe:7112/stream",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://serverssl.innovatestream.pe:8080/http://167.114.118.120:7112/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "580 AM"
   },
   "comas": {
     "title": "Comas FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://radiocomas.com.pe/",
     "cros": false,
-    "stream": "https://tupanel.info:7390/stream/1/",
+    "stream": "https://servistreampro.info:9312/stream/1/",
     "features": "/img/south-america/peru/comas.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/comas?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/comas?time=",
+    "streams": [
+      {
+        "url": "https://servistreampro.info:9312/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://servistreampro.info:9312/stream",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://tupanel.info:7390/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "101.7 FM"
   },
   "matucana": {
     "title": "Matucana",
@@ -349,12 +566,30 @@
   },
   "turbo": {
     "title": "Turbo Mix",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.turbomix.com.pe",
     "cros": false,
-    "stream": "https://serverssl.innovatestream.pe:8080/http://167.114.118.120:7624/stream/1/",
+    "stream": "https://panel.innovatestream.pe:10998/stream/1/",
     "features": "/img/south-america/peru/turbo.png",
-    "schedule": "https://api.webrad.io/data/playlist/13/turbo?time="
+    "schedule": "https://api.webrad.io/data/playlist/13/turbo?time=",
+    "streams": [
+      {
+        "url": "https://panel.innovatestream.pe:10998/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://panel.innovatestream.pe:7624/stream",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://serverssl.innovatestream.pe:8080/http://167.114.118.120:7624/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "92.5 FM"
   },
   "elite": {
     "title": "Radio Elite (Huaral)",
@@ -364,5 +599,15 @@
     "stream": "http://149.56.241.147:8456/;",
     "features": "/img/south-america/peru/elite.png",
     "schedule": "https://api.webrad.io/data/playlist/13/elite?time="
+  },
+  "nacional": {
+    "title": "Radio Nacional",
+    "type": "application/x-mpegURL",
+    "signal": "103.9 FM",
+    "url": "https://www.radionacional.gob.pe/",
+    "cros": false,
+    "stream": "https://cdnhd.iblups.net/hls/0773874174fd4eba8bb9eff741d190dc.m3u8",
+    "features": "/img/south-america/peru/nacional.png",
+    "source": "instant-audio"
   }
 }

@@ -26,18 +26,42 @@
     "signal": "93.1 FM",
     "url": "https://www.rx931.com/",
     "cros": false,
-    "stream": "https://sg-icecast.eradioportal.com:8443/monsterrx",
+    "stream": "https://in-icecast.eradioportal.com:8443/monsterrrx",
     "features": "/img/asia/philippines/monster.png",
-    "schedule": "https://api.webrad.io/data/playlist/61/monster?time="
+    "schedule": "https://api.webrad.io/data/playlist/61/monster?time=",
+    "streams": [
+      {
+        "url": "https://in-icecast.eradioportal.com:8443/monsterrrx",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://sg-icecast.eradioportal.com:8443/monsterrx",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "dzas": {
     "title": "DZAS AM",
     "type": "audio/mpeg",
     "signal": "702 AM",
     "url": "https://dzas.febc.ph/",
-    "cros": false,
-    "stream": "https://sg-icecast.eradioportal.com:8443/febc_dzas",
-    "features": "/img/asia/philippines/dzas.png"
+    "cros": true,
+    "stream": "http://sg-icecast.eradioportal.com:8000/febc_dzas",
+    "features": "/img/asia/philippines/dzas.png",
+    "streams": [
+      {
+        "url": "http://sg-icecast.eradioportal.com:8000/febc_dzas",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://sg-icecast.eradioportal.com:8443/febc_dzas",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "qradio": {
     "title": "QRadio 105.1  (Quezon City)",
@@ -64,10 +88,22 @@
     "type": "audio/mpeg",
     "signal": "106.7 FM",
     "url": false,
-    "cros": true,
-    "stream": "http://ph-icecast.eradioportal.com:8000/energyfm_manila",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/dnddzf0osc1uv",
     "features": "/img/asia/philippines/energy-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/61/energy-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/61/energy-fm?time=",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/dnddzf0osc1uv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://ph-icecast.eradioportal.com:8000/energyfm_manila",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "dzmm-quezon-city": {
     "title": "DZMM Radyo (Patrol)",
@@ -169,13 +205,30 @@
   },
   "veritas": {
     "title": "Radio Veritas (Quezon City)",
-    "type": "text/html",
+    "type": "audio/mpeg",
     "signal": "846 AM",
     "url": "https://www.veritas846.ph/",
     "cros": false,
-    "stream": "https://www.youtube.com/embed/LF8gRSuh3qg?controls=0&modestbranding=1&rel=0&showinfo=0",
+    "stream": "https://in-icecast.eradioportal.com:8443/radyo-veritas-846",
     "features": "/img/asia/philippines/veritas.png",
-    "schedule": "https://api.webrad.io/data/playlist/61/veritas?time="
+    "schedule": "https://api.webrad.io/data/playlist/61/veritas?time=",
+    "streams": [
+      {
+        "url": "https://in-icecast.eradioportal.com:8443/radyo-veritas-846",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://in-icecast.eradioportal.com:8000/radyo-veritas-846",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://www.youtube.com/embed/LF8gRSuh3qg?controls=0&modestbranding=1&rel=0&showinfo=0",
+        "type": "text/html",
+        "cros": false
+      }
+    ]
   },
   "rj-100": {
     "title": "RJFM",
@@ -251,9 +304,21 @@
     "signal": "91.5 FM",
     "url": "https://winradioph.net/",
     "cros": false,
-    "stream": "https://streamingv2.shoutcast.com/915-win-radio-manila",
+    "stream": "https://stream.zeno.fm/2ss1hgnu6hhvv",
     "features": "/img/asia/philippines/win.png",
-    "schedule": "https://api.webrad.io/data/playlist/61/win?time="
+    "schedule": "https://api.webrad.io/data/playlist/61/win?time=",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/2ss1hgnu6hhvv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://streamingv2.shoutcast.com/915-win-radio-manila",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "rp1-cebu": {
     "title": "Radyo Pilipinas (Cebu)",
@@ -306,11 +371,23 @@
     "title": "DYTR Radio (Bohol)",
     "type": "audio/mpeg",
     "signal": "1115 AM",
-    "url": false,
+    "url": "https://dytrboholradio1116.com/",
     "cros": false,
-    "stream": "https://us3.streamingpulse.com/ssl/8052",
+    "stream": "https://stream.surfernetwork.com/gg1zav3tnywuv",
     "features": "/img/asia/philippines/dyrt-nohol.png",
-    "schedule": "https://api.webrad.io/data/playlist/61/dyrt-nohol?time="
+    "schedule": "https://api.webrad.io/data/playlist/61/dyrt-nohol?time=",
+    "streams": [
+      {
+        "url": "https://stream.surfernetwork.com/gg1zav3tnywuv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://us3.streamingpulse.com/ssl/8052",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "bombo": {
     "title": "Bombo Radyo",
@@ -363,12 +440,24 @@
   },
   "subic-bay": {
     "title": "Subic Bay FM",
-    "type": "text/html",
+    "type": "audio/mpeg",
     "signal": "89.5 FM",
     "url": "https://turntheradioon-bayfm.blogspot.com/",
     "cros": false,
-    "stream": "https://player.twitch.tv/?channel=live895subicdj&width=196&height=58&autoplay=false&parent=radio.org.ph",
-    "features": "/img/asia/philippines/subic-bay.png"
+    "stream": "https://uk3freenew.listen2myradio.com/stream.mp3?ipport=78.129.150.207_10128",
+    "features": "/img/asia/philippines/subic-bay.png",
+    "streams": [
+      {
+        "url": "https://uk3freenew.listen2myradio.com/stream.mp3?ipport=78.129.150.207_10128",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://player.twitch.tv/?channel=live895subicdj&width=196&height=58&autoplay=false&parent=radio.org.ph",
+        "type": "text/html",
+        "cros": false
+      }
+    ]
   },
   "pilipino": {
     "title": "Radyo Pilipino",
@@ -385,19 +474,43 @@
     "signal": "96.3 FM",
     "url": "https://963wrock.com/",
     "cros": false,
-    "stream": "https://wrockceb.radioca.st/stream/1/",
+    "stream": "https://wrockceb-iradioph.radioca.st/stream/1/",
     "features": "/img/asia/philippines/wrok-cebu.png",
-    "schedule": "https://api.webrad.io/data/playlist/61/wrok-cebu?time="
+    "schedule": "https://api.webrad.io/data/playlist/61/wrok-cebu?time=",
+    "streams": [
+      {
+        "url": "https://wrockceb-iradioph.radioca.st/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://wrockceb.radioca.st/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "995-play-fm": {
     "title": "99.5 Play FM",
-    "type": "text/html",
+    "type": "audio/mpeg",
     "signal": "99.5 FM",
     "url": "https://995play.fm/",
-    "cros": false,
-    "stream": "https://player.twitch.tv/?channel=995playfm&width=196&height=58&autoplay=false&parent=radio.org.ph",
+    "cros": true,
+    "stream": "http://142.4.219.8:8226/stream",
     "features": "/img/asia/philippines/995-play-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/61/995-play-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/61/995-play-fm?time=",
+    "streams": [
+      {
+        "url": "http://142.4.219.8:8226/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://player.twitch.tv/?channel=995playfm&width=196&height=58&autoplay=false&parent=radio.org.ph",
+        "type": "text/html",
+        "cros": false
+      }
+    ]
   },
   "magic": {
     "title": "Magic FM",
@@ -415,7 +528,159 @@
     "signal": "666 AM",
     "url": "https://dzrh.com.ph/",
     "cros": false,
-    "stream": "https://streamingv2.shoutcast.com/dzrhmanila",
-    "features": "/img/asia/philippines/dzrh.png"
+    "stream": "https://azura.dzrh.com.ph/listen/dzrh_manila/radio.mp3",
+    "features": "/img/asia/philippines/dzrh.png",
+    "streams": [
+      {
+        "url": "https://azura.dzrh.com.ph/listen/dzrh_manila/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://streamingv2.shoutcast.com/dzrhmanila",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
+  },
+  "98-7-dzfe": {
+    "title": "98.7 DZFE",
+    "type": "audio/mpeg",
+    "signal": "98.7 FM",
+    "url": "https://dzfe.febc.ph/",
+    "cros": true,
+    "stream": "http://sg-icecast.eradioportal.com:8000/febc_dzfe",
+    "features": "/img/asia/philippines/98-7-dzfe.png",
+    "source": "instant-audio"
+  },
+  "dzas-pasig-city": {
+    "title": "DZAS (Pasig City)",
+    "type": "audio/mpeg",
+    "signal": "702 AM",
+    "url": "https://dzas.febc.ph/",
+    "cros": true,
+    "stream": "http://sg-icecast.eradioportal.com:8000/febc_dzas",
+    "features": "/img/asia/philippines/dzas-pasig-city.png",
+    "source": "instant-audio"
+  },
+  "energy-pasig": {
+    "title": "Energy (Pasig City)",
+    "type": "audio/mpeg",
+    "signal": "106.7 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/dnddzf0osc1uv",
+    "features": "/img/asia/philippines/energy-pasig.png",
+    "source": "instant-audio"
+  },
+  "fia": {
+    "title": "FIA Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://fiaradio.org/public/fia_radio",
+    "cros": false,
+    "stream": "https://fiaradio.org/listen/fia_radio/radio.mp3",
+    "features": "/img/asia/philippines/fia.png",
+    "source": "instant-audio"
+  },
+  "gv-angeles-city": {
+    "title": "GV (Angeles City)",
+    "type": "audio/mpeg",
+    "signal": "99.1 FM",
+    "url": "https://yourdriveradio.wixsite.com/gv991",
+    "cros": false,
+    "stream": "https://edge.mixlr.com/channel/gtqpn",
+    "features": "/img/asia/philippines/gv-angeles-city.png",
+    "source": "instant-audio"
+  },
+  "love-davao": {
+    "title": "Love Radio (Davao City)",
+    "type": "audio/mpeg",
+    "signal": "90.7 FM",
+    "url": "https://www.loveradio.com.ph/",
+    "cros": false,
+    "stream": "https://loveradiodavao.radioca.st/stream/1/",
+    "features": "/img/asia/philippines/love-davao.png",
+    "source": "instant-audio"
+  },
+  "love-pasay": {
+    "title": "Love Radio (Pasay City)",
+    "type": "audio/mpeg",
+    "signal": "90.7 FM",
+    "url": "https://www.loveradio.com.ph/",
+    "cros": false,
+    "stream": "https://azura.loveradio.com.ph/listen/love_radio_manila/radio.mp3",
+    "features": "/img/asia/philippines/love-pasay.png",
+    "source": "instant-audio"
+  },
+  "monster-cebu": {
+    "title": "Monster Radio (Cebu City)",
+    "type": "audio/mpeg",
+    "signal": "105.9 FM",
+    "url": "https://monstercebu.com/",
+    "cros": false,
+    "stream": "https://in-icecast.eradioportal.com:8443/rxcebu",
+    "features": "/img/asia/philippines/monster-cebu.png",
+    "source": "instant-audio"
+  },
+  "pinoy-com": {
+    "title": "Pinoy Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://usa5.fastcast4u.com/proxy/mcbnprc?mp=/stream/1/",
+    "features": "/img/asia/philippines/pinoy-com.png",
+    "source": "instant-audio"
+  },
+  "kabayan": {
+    "title": "Radyo Kabayan",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "http://www.radyokabayan.org/",
+    "cros": false,
+    "stream": "https://rkabayan.radioca.st/stream/1/",
+    "features": "/img/asia/philippines/kabayan.png",
+    "source": "instant-audio"
+  },
+  "natin-bais": {
+    "title": "Radyo Natin (Bais City)",
+    "type": "audio/aac",
+    "signal": "105.5 FM",
+    "url": "https://1055rnbais.com/",
+    "cros": false,
+    "stream": "https://sound.amfm.link/radio/8000/dybr",
+    "features": "/img/asia/philippines/natin-bais.png",
+    "source": "instant-audio"
+  },
+  "radyo-natin-nationwide": {
+    "title": "Radyo Natin Nationwide",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://radyonatinfm.com/",
+    "cros": false,
+    "stream": "https://visayas.radyonatinfm.com:8000/stream",
+    "features": "/img/asia/philippines/radyo-natin-nationwide.png",
+    "source": "instant-audio"
+  },
+  "star-cebu": {
+    "title": "Star FM (Cebu City)",
+    "type": "audio/aac",
+    "signal": "95.5 FM",
+    "url": "https://www.bomboradyo.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/6b4sp0kyd0quv",
+    "features": "/img/asia/philippines/star-cebu.png",
+    "source": "instant-audio"
+  },
+  "star-davao": {
+    "title": "Star FM (Davao City)",
+    "type": "audio/aac",
+    "signal": "96.3 FM",
+    "url": "https://www.bomboradyo.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/536cwdq78heuv",
+    "features": "/img/asia/philippines/star-davao.png",
+    "source": "instant-audio"
   }
 }

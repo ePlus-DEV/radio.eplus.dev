@@ -10,12 +10,30 @@
   },
   "disco": {
     "title": "Radio Disco",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.rdmusica.com/",
     "cros": false,
-    "stream": "https://radio4.domint.net:8050/stream",
+    "stream": "https://radiordomi.com/8118/stream/1/",
     "features": "/img/north-america/dominican-republic/disco.png",
-    "schedule": "https://api.webrad.io/data/playlist/12/disco?time="
+    "schedule": "https://api.webrad.io/data/playlist/12/disco?time=",
+    "streams": [
+      {
+        "url": "https://radiordomi.com/8118/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://radiordomi.com:8118/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://radio4.domint.net:8050/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "106.1 FM"
   },
   "kq": {
     "title": "KQ 94.5 FM",
@@ -28,12 +46,25 @@
   },
   "amanecer": {
     "title": "Radio Amanecer Internacional",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "http://radioamanecer.org/",
-    "cros": true,
-    "stream": "http://node-15.zeno.fm:80/2h5huhvvfq5tv",
+    "cros": false,
+    "stream": "https://sp.sintonizapp.com:7003/stream/1/",
     "features": "/img/north-america/dominican-republic/amanecer.png",
-    "schedule": "https://api.webrad.io/data/playlist/12/amanecer?time="
+    "schedule": "https://api.webrad.io/data/playlist/12/amanecer?time=",
+    "streams": [
+      {
+        "url": "https://sp.sintonizapp.com:7003/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://node-15.zeno.fm:80/2h5huhvvfq5tv",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "98.1 FM"
   },
   "mortal": {
     "title": "Mortal",
@@ -63,11 +94,24 @@
   },
   "mixx-104-5": {
     "title": "MiXX",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.rdmusica.com/",
     "cros": false,
-    "stream": "https://radio4.domint.net:8112/stream",
-    "features": "/img/north-america/dominican-republic/mixx-104-5.png"
+    "stream": "https://rs2.radiordomi.com/8254/;",
+    "features": "/img/north-america/dominican-republic/mixx-104-5.png",
+    "streams": [
+      {
+        "url": "https://rs2.radiordomi.com/8254/;",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://radio4.domint.net:8112/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "104.5 FM"
   },
   "estrella": {
     "title": "Estrella",
@@ -101,8 +145,26 @@
     "type": "audio/mpeg",
     "url": "https://1001fm.net/",
     "cros": false,
-    "stream": "https://radio4.domint.net:8088/stream",
-    "features": "/img/north-america/dominican-republic/100-1-fm-santo-domingo.png"
+    "stream": "https://1001.do/live",
+    "features": "/img/north-america/dominican-republic/100-1-fm-santo-domingo.png",
+    "streams": [
+      {
+        "url": "https://1001.do/live",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://1001.do:8000/live",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://radio4.domint.net:8088/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "100.1 FM"
   },
   "cdn": {
     "title": "CDN",
@@ -124,20 +186,46 @@
   },
   "cima": {
     "title": "Radio Cima (Santo Domingo)",
-    "type": "audio/x-mpegurl",
+    "type": "audio/aac",
     "url": "https://cima100fm.com/",
     "cros": false,
-    "stream": "https://s01.digitalserver.org/8028/stream/1/",
+    "stream": "https://sonicpanel.streaming10.net:8146/stream/1/",
     "features": "/img/north-america/dominican-republic/cima.png",
-    "schedule": "https://api.webrad.io/data/playlist/12/cima?time="
+    "schedule": "https://api.webrad.io/data/playlist/12/cima?time=",
+    "streams": [
+      {
+        "url": "https://sonicpanel.streaming10.net:8146/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://s01.digitalserver.org/8028/stream/1/",
+        "type": "audio/x-mpegurl",
+        "cros": false
+      }
+    ],
+    "signal": "100.5 FM"
   },
   "super-q": {
     "title": "Radio Super Q (Santo Domingo)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://superqfm.net/",
-    "cros": true,
-    "stream": "https://turbo.2cdn.eu/s1/9756/stream/1/",
-    "features": "/img/north-america/dominican-republic/super-q.png"
+    "cros": false,
+    "stream": "https://cast10.plugstreaming.com/stream/superq",
+    "features": "/img/north-america/dominican-republic/super-q.png",
+    "streams": [
+      {
+        "url": "https://cast10.plugstreaming.com/stream/superq",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://turbo.2cdn.eu/s1/9756/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "100.9 FM"
   },
   "bacharengue": {
     "title": "El Bacharengue (Santo Domingo)",
@@ -150,12 +238,25 @@
   },
   "pura-vida": {
     "title": "Pura Vida",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://puravidafm.net/",
-    "cros": true,
-    "stream": "https://turbo.2cdn.eu/s1/9700/stream/1/",
+    "cros": false,
+    "stream": "https://cast10.plugstreaming.com/stream/pvsdq",
     "features": "/img/north-america/dominican-republic/pura-vida.png",
-    "schedule": "https://api.webrad.io/data/playlist/12/pura-vida?time="
+    "schedule": "https://api.webrad.io/data/playlist/12/pura-vida?time=",
+    "streams": [
+      {
+        "url": "https://cast10.plugstreaming.com/stream/pvsdq",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://turbo.2cdn.eu/s1/9700/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "92.9 FM"
   },
   "canal": {
     "title": "Canal",
@@ -188,10 +289,23 @@
     "title": "Independencia (Santo Domingo)",
     "type": "audio/mpeg",
     "url": "https://telemicro.com.do/web/independencia-93-3/",
-    "cros": true,
-    "stream": "https://stream.zenolive.com/s3p6r5rct7zuv.aac",
+    "cros": false,
+    "stream": "https://stream.radiojar.com/nc893hafc8zuv",
     "features": "/img/north-america/dominican-republic/independencia.png",
-    "schedule": "https://api.webrad.io/data/playlist/12/independencia?time="
+    "schedule": "https://api.webrad.io/data/playlist/12/independencia?time=",
+    "streams": [
+      {
+        "url": "https://stream.radiojar.com/nc893hafc8zuv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.zenolive.com/s3p6r5rct7zuv.aac",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "93.3 FM"
   },
   "ritmo": {
     "title": "Ritmo 96",
@@ -207,27 +321,66 @@
     "type": "audio/mpeg",
     "url": "https://emisoraraices.org.do/",
     "cros": false,
-    "stream": "https://radio5.domint.net:8120/stream",
+    "stream": "https://radiordomi.com/8680/stream/1/",
     "features": "/img/north-america/dominican-republic/raices.png",
-    "schedule": "https://api.webrad.io/data/playlist/12/raices?time="
+    "schedule": "https://api.webrad.io/data/playlist/12/raices?time=",
+    "streams": [
+      {
+        "url": "https://radiordomi.com/8680/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://radio5.domint.net:8120/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "102.9 FM"
   },
   "escape": {
     "title": "Escape (Santo Domingo)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.rdmusica.com/",
     "cros": false,
-    "stream": "https://radio4.domint.net:8094/stream",
+    "stream": "https://radiordomi.com/8612/stream",
     "features": "/img/north-america/dominican-republic/escape.png",
-    "schedule": "https://api.webrad.io/data/playlist/12/escape?time="
+    "schedule": "https://api.webrad.io/data/playlist/12/escape?time=",
+    "streams": [
+      {
+        "url": "https://radiordomi.com/8612/stream",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://radio4.domint.net:8094/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "88.9 FM"
   },
   "fuego-90-fm": {
     "title": "Fuego",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.rdmusica.com/#",
     "cros": false,
-    "stream": "https://radio5.domint.net:8110/stream",
+    "stream": "https://radiordomi.com/8390/stream/1/",
     "features": "/img/north-america/dominican-republic/fuego-90-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/12/fuego-90-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/12/fuego-90-fm?time=",
+    "streams": [
+      {
+        "url": "https://radiordomi.com/8390/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://radio5.domint.net:8110/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "90.1 FM"
   },
   "monumental": {
     "title": "Monumental (Santiago)",
@@ -261,17 +414,43 @@
     "type": "audio/mpeg",
     "url": "https://www.kv94.com.do/",
     "cros": false,
-    "stream": "https://radio4.domint.net:8064/stream",
-    "features": "/img/north-america/dominican-republic/kv94.png"
+    "stream": "https://stream.zeno.fm/po2kawctwputv",
+    "features": "/img/north-america/dominican-republic/kv94.png",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/po2kawctwputv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://radio4.domint.net:8064/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "94.7 FM"
   },
   "caliente-santo-domingo": {
     "title": "Caliente (Santo Domingo)",
     "type": "audio/mpeg",
     "url": "https://caliente104fm.com/",
     "cros": false,
-    "stream": "https://rs5.domint.net:8064/stream",
+    "stream": "https://stream.zeno.fm/2wr9tlnoomqtv",
     "features": "/img/north-america/dominican-republic/caliente-santo-domingo.png",
-    "schedule": "https://api.webrad.io/data/playlist/12/caliente-santo-domingo?time="
+    "schedule": "https://api.webrad.io/data/playlist/12/caliente-santo-domingo?time=",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/2wr9tlnoomqtv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://rs5.domint.net:8064/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "104.1 FM"
   },
   "latidos": {
     "title": "Latidos (Santo Domingo)",
@@ -287,16 +466,47 @@
     "type": "audio/mpeg",
     "url": "https://www.los40.do/",
     "cros": false,
-    "stream": "https://radio4.domint.net:8114/stream",
-    "features": "/img/north-america/dominican-republic/los-40.png"
+    "stream": "https://stream.zeno.fm/sse58hcighnvv",
+    "features": "/img/north-america/dominican-republic/los-40.png",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/sse58hcighnvv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://radio4.domint.net:8114/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "88.5 FM"
   },
   "eternidad-santo-domingo": {
     "title": "Radio Eternidad (Santo Domingo)",
     "type": "audio/mpeg",
     "url": "https://radioeternidad.com/",
     "cros": false,
-    "stream": "https://ss.redradios.net:8001/stream",
-    "features": "/img/north-america/dominican-republic/eternidad-santo-domingo.png"
+    "stream": "https://cast5.my-control-panel.com/proxy/radioete/stream",
+    "features": "/img/north-america/dominican-republic/eternidad-santo-domingo.png",
+    "streams": [
+      {
+        "url": "https://cast5.my-control-panel.com/proxy/radioete/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://cast5.my-control-panel.com:7420/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://ss.redradios.net:8001/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "990 AM"
   },
   "salsa": {
     "title": "Salsa Radio (Santo Domingo)",
@@ -321,42 +531,117 @@
     "type": "audio/mpeg",
     "url": "https://empresasradiofonicas.com.do/emisora/mega-fm/",
     "cros": false,
-    "stream": "https://radio5.domint.net:8170/stream",
-    "features": "/img/north-america/dominican-republic/mega.png"
+    "stream": "https://radiordomi.com/8122/stream/1/",
+    "features": "/img/north-america/dominican-republic/mega.png",
+    "streams": [
+      {
+        "url": "https://radiordomi.com/8122/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://radiordomi.com:8122/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://radio5.domint.net:8170/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "105.1 FM"
   },
   "merengue": {
     "title": "Sabor a Merengue (Santo Domingo)",
     "type": "audio/mpeg",
     "url": "https://saboramerengue.com/",
     "cros": false,
-    "stream": "https://radio5.domint.net:8054/stream",
+    "stream": "https://radiordomi.com/8542/stream/1/",
     "features": "/img/north-america/dominican-republic/merengue.png",
-    "schedule": "https://api.webrad.io/data/playlist/12/merengue?time="
+    "schedule": "https://api.webrad.io/data/playlist/12/merengue?time=",
+    "streams": [
+      {
+        "url": "https://radiordomi.com/8542/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://radio5.domint.net:8054/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "rumba": {
     "title": "Rumba",
     "type": "audio/mpeg",
     "url": "https://www.rumba985fm.com/",
     "cros": false,
-    "stream": "https://radio5.domint.net:8226/stream",
+    "stream": "https://stream.zeno.fm/eticl2rpposvv",
     "features": "/img/north-america/dominican-republic/rumba.png",
-    "schedule": "https://api.webrad.io/data/playlist/12/rumba?time="
+    "schedule": "https://api.webrad.io/data/playlist/12/rumba?time=",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/eticl2rpposvv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://radio5.domint.net:8226/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "98.5 FM"
   },
   "super-santiago": {
     "title": "Super Regional (Santiago)",
-    "type": "audio/mpeg",
-    "url": "",
-    "cros": true,
-    "stream": "http://72.167.33.184:8000/stream/1/",
-    "features": "/img/north-america/dominican-republic/super-santiago.png"
+    "type": "audio/aac",
+    "url": "https://superregional.com/",
+    "cros": false,
+    "stream": "https://superregional.radioca.st/stream/1/",
+    "features": "/img/north-america/dominican-republic/super-santiago.png",
+    "streams": [
+      {
+        "url": "https://superregional.radioca.st/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://superregional.radioca.st/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://72.167.33.184:8000/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "103.9 FM"
   },
   "criolla-106-1-fm": {
     "title": "Criolla",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://criolla106fm.com/",
     "cros": false,
-    "stream": "https://rgradio.net/criolla106/criolla106",
-    "features": "/img/north-america/dominican-republic/criolla-106-1-fm.png"
+    "stream": "https://streaming.grupomediosdelnorte.com:8002/stream/1/",
+    "features": "/img/north-america/dominican-republic/criolla-106-1-fm.png",
+    "streams": [
+      {
+        "url": "https://streaming.grupomediosdelnorte.com:8002/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://rgradio.net/criolla106/criolla106",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "106.1 FM"
   },
   "fm107": {
     "title": "FM 107.5 (La Romana)",
@@ -365,5 +650,35 @@
     "cros": true,
     "stream": "http://radio.domiplay.net:9200/stream/1/",
     "features": "/img/north-america/dominican-republic/fm107.png"
+  },
+  "alofoke": {
+    "title": "Alofoke",
+    "type": "audio/mpeg",
+    "signal": "99.3 FM",
+    "url": "https://alofoke.fm/",
+    "cros": false,
+    "stream": "https://radiordomi.com/8566/stream/1/",
+    "features": "/img/north-america/dominican-republic/alofoke.png",
+    "source": "instant-audio"
+  },
+  "la-n-santiago": {
+    "title": "La N (Santiago)",
+    "type": "audio/mpeg",
+    "signal": "103.5 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://rgradio.net/lan103/lan103.mp3",
+    "features": "/img/north-america/dominican-republic/la-n-santiago.png",
+    "source": "instant-audio"
+  },
+  "panorama-fm-santo-domingo": {
+    "title": "Panorama FM (Santo Domingo)",
+    "type": "audio/mpeg",
+    "signal": "96.9 FM",
+    "url": "https://panoramafm.com.do/",
+    "cros": false,
+    "stream": "https://debacker.tech/panoramafm",
+    "features": "/img/north-america/dominican-republic/panorama-fm-santo-domingo.png",
+    "source": "instant-audio"
   }
 }

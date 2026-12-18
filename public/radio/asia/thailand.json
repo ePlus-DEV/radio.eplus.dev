@@ -54,9 +54,21 @@
     "type": "audio/mpeg",
     "signal": "101.0 FM",
     "url": "https://fm101talk.com/",
-    "cros": false,
-    "stream": "https://media.login.in.th:8443/smilehost/8135",
-    "features": "/img/asia/thailand/rr-one.png"
+    "cros": true,
+    "stream": "http://media.login.in.th:8135/stream/1/",
+    "features": "/img/asia/thailand/rr-one.png",
+    "streams": [
+      {
+        "url": "http://media.login.in.th:8135/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://media.login.in.th:8443/smilehost/8135",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "met": {
     "title": "Met",
@@ -64,8 +76,20 @@
     "signal": "107.0 FM",
     "url": "https://met107.mcot.net/",
     "cros": false,
-    "stream": "https://mcotdigital-w9rpgl.cdn.byteark.com/radiocdn_edge/fm107.stream_aac/playlist.m3u8",
-    "features": "/img/asia/thailand/met.png"
+    "stream": "https://play-fm107.mcot.net/fm107/fm107.m3u8",
+    "features": "/img/asia/thailand/met.png",
+    "streams": [
+      {
+        "url": "https://play-fm107.mcot.net/fm107/fm107.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://mcotdigital-w9rpgl.cdn.byteark.com/radiocdn_edge/fm107.stream_aac/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ]
   },
   "virginhitz": {
     "title": "HITZ",
@@ -109,9 +133,21 @@
     "type": "application/x-mpegURL",
     "signal": "99.0 FM",
     "url": "https://fm99activeradio.mcot.net/index",
-    "cros": true,
-    "stream": "https://mcotdigital-gvwieh.cdn.byteark.com/radiocdn_edge/fm99.stream_aac/playlist.m3u8",
-    "features": "/img/asia/thailand/active.png"
+    "cros": false,
+    "stream": "https://play-fm99.mcot.net/fm99/fm99.m3u8",
+    "features": "/img/asia/thailand/active.png",
+    "streams": [
+      {
+        "url": "https://play-fm99.mcot.net/fm99/fm99.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://mcotdigital-gvwieh.cdn.byteark.com/radiocdn_edge/fm99.stream_aac/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "one-fm": {
     "title": "103.5 FM One",
@@ -128,29 +164,65 @@
     "type": "audio/mpeg",
     "signal": "90.3 FM",
     "url": "https://www.cityradiopattaya.com/",
-    "cros": true,
-    "stream": "http://n13.radiojar.com/493e3018b9quv",
+    "cros": false,
+    "stream": "https://media.onair.one:8200/stream/1/",
     "features": "/img/asia/thailand/city.png",
-    "schedule": "https://api.webrad.io/data/playlist/96/city?time="
+    "schedule": "https://api.webrad.io/data/playlist/96/city?time=",
+    "streams": [
+      {
+        "url": "https://media.onair.one:8200/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://n13.radiojar.com/493e3018b9quv",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "thailand-88": {
     "title": "88 FM NBT Radio Thailand (Bangkok)",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "signal": "88.0 FM",
     "url": "https://nbt.prd.go.th/",
-    "cros": true,
-    "stream": "http://prdonline.prd.go.th:8200/;",
+    "cros": false,
+    "stream": "https://cdn-edge-ott.prd.go.th/radio_vlc/9190-e863-a5b1-f5ca-44f9.stream_aac/playlist.m3u8",
     "features": "/img/asia/thailand/thailand-88.png",
-    "schedule": "https://api.webrad.io/data/playlist/96/thailand-88?time="
+    "schedule": "https://api.webrad.io/data/playlist/96/thailand-88?time=",
+    "streams": [
+      {
+        "url": "https://cdn-edge-ott.prd.go.th/radio_vlc/9190-e863-a5b1-f5ca-44f9.stream_aac/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://prdonline.prd.go.th:8200/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "mitikao905": {
     "title": "Mitikao",
     "type": "audio/mpeg",
     "signal": "90.5 FM",
     "url": "http://www.smartbomb.co.th/",
-    "cros": true,
-    "stream": "http://live3.smartbomb.co.th:8624/stream/1/",
-    "features": "/img/asia/thailand/mitikao905.png"
+    "cros": false,
+    "stream": "https://live1.smartbomb.co.th/live",
+    "features": "/img/asia/thailand/mitikao905.png",
+    "streams": [
+      {
+        "url": "https://live1.smartbomb.co.th/live",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://live3.smartbomb.co.th:8624/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "fung-fung-fung": {
     "title": "Fung Fung Fung",
@@ -172,13 +244,25 @@
   },
   "88-fm": {
     "title": "Radio Thailand FM",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "signal": "88.0 FM",
     "url": "https://nbt.prd.go.th/",
-    "cros": true,
-    "stream": "http://prdonline.prd.go.th:8200/;",
+    "cros": false,
+    "stream": "https://cdn-edge.iiptvcdn.com/radio_edge/791e-8878-8b24-1f55-9b23/playlist.m3u8",
     "features": "/img/asia/thailand/88-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/96/88-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/96/88-fm?time=",
+    "streams": [
+      {
+        "url": "https://cdn-edge.iiptvcdn.com/radio_edge/791e-8878-8b24-1f55-9b23/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://prdonline.prd.go.th:8200/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "fm91": {
     "title": "FM 91",
@@ -219,12 +303,24 @@
   },
   "sunshine": {
     "title": "Sunshine Radio (Pattaya)",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "signal": "107.8 FM",
     "url": "http://www.sunshinefm.com/pattaya/",
-    "cros": true,
-    "stream": "http://c1.hostpleng.cloud:8046/live",
-    "features": "/img/asia/thailand/sunshine.png"
+    "cros": false,
+    "stream": "https://cdn-th-vip.livestreaming.in.th/sunshine/sunshine/playlist.m3u8",
+    "features": "/img/asia/thailand/sunshine.png",
+    "streams": [
+      {
+        "url": "https://cdn-th-vip.livestreaming.in.th/sunshine/sunshine/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://c1.hostpleng.cloud:8046/live",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "anurak": {
     "title": "อนุรักษ์เรดิโอ",
@@ -400,5 +496,121 @@
     "stream": "http://atlanticthai.primcast.com:5898/stream/1/",
     "features": "/img/asia/thailand/capitol-fm-bangkok.png",
     "schedule": "https://api.webrad.io/data/playlist/96/capitol-fm-bangkok?time="
+  },
+  "96-5-bangkok": {
+    "title": "96.5 FM (Bangkok)",
+    "type": "application/x-mpegURL",
+    "signal": "96.5 FM",
+    "url": "https://thinkingradio.mcot.net/",
+    "cros": false,
+    "stream": "https://play-fm965.mcot.net/fm965/fm965.m3u8",
+    "features": "/img/asia/thailand/96-5-bangkok.png",
+    "source": "instant-audio"
+  },
+  "great-93": {
+    "title": "Great 93",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://great93.jimdofree.com/",
+    "cros": false,
+    "stream": "https://free.rcast.net/70914",
+    "features": "/img/asia/thailand/great-93.png",
+    "source": "instant-audio"
+  },
+  "great-93-bangkok": {
+    "title": "Great 93 (Bangkok)",
+    "type": "audio/aac",
+    "signal": "Stream",
+    "url": "https://great93.jimdofree.com/",
+    "cros": false,
+    "stream": "https://radio.vpsthai.net/proxy/chydhnxz/stream/1/",
+    "streams": [
+      {
+        "url": "https://radio.vpsthai.net/proxy/chydhnxz/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://radio.vpsthai.net:9005/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/thailand/great-93-bangkok.png",
+    "source": "instant-audio"
+  },
+  "met-107": {
+    "title": "Met 107 FM (Bangkok)",
+    "type": "application/x-mpegURL",
+    "signal": "107.0 FM",
+    "url": "https://met107.mcot.net/met107/th",
+    "cros": false,
+    "stream": "https://play-fm107.mcot.net/fm107/fm107.m3u8",
+    "features": "/img/asia/thailand/met-107.png",
+    "source": "instant-audio"
+  },
+  "munforward-xtra": {
+    "title": "MUNforward Xtra",
+    "type": "audio/mpeg",
+    "signal": "102.5 FM",
+    "url": "https://www.munforward.com/",
+    "cros": false,
+    "stream": "https://cdn-th2.livestreaming.in.th/shoutcast/8795",
+    "features": "/img/asia/thailand/munforward-xtra.png",
+    "source": "instant-audio"
+  },
+  "sweet-fm": {
+    "title": "Sweet FM (Bangkok)",
+    "type": "audio/mpeg",
+    "signal": "88.5 FM",
+    "url": "https://www.kcsradio.online/",
+    "cros": false,
+    "stream": "https://radio14.plathong.net/7086/stream/1/",
+    "streams": [
+      {
+        "url": "https://radio14.plathong.net/7086/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://radio14.plathong.net:7086/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/thailand/sweet-fm.png",
+    "source": "instant-audio"
+  },
+  "the-shock": {
+    "title": "The Shock 101 FM (Bangkok)",
+    "type": "application/x-mpegURL",
+    "signal": "101.0 FM",
+    "url": "https://coolzaa.com/the-shock/",
+    "cros": false,
+    "stream": "https://streaming.flexconnect.net/voiceflex/voiceflex/playlist.m3u8",
+    "streams": [
+      {
+        "url": "https://streaming.flexconnect.net/voiceflex/voiceflex/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://media.login.in.th:8135/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/thailand/the-shock.png",
+    "source": "instant-audio"
+  },
+  "the-spot-thailand": {
+    "title": "The Spot Thailand",
+    "type": "audio/aac",
+    "signal": "91.7 FM",
+    "url": "https://thespot.fm/",
+    "cros": false,
+    "stream": "https://rsas.bkk.fm/spot",
+    "features": "/img/asia/thailand/the-spot-thailand.png",
+    "source": "instant-audio"
   }
 }

@@ -109,13 +109,36 @@
   },
   "classic-fm": {
     "title": "Classic FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "category": "Âm nhạc",
     "url": "https://www.classicfm.com",
-    "cros": true,
-    "stream": "http://vis.media-ice.musicradio.com/ClassicFMMP3",
+    "cros": false,
+    "stream": "https://media-ssl.musicradio.com/ClassicFM",
     "features": "/img/europe/united-kingdom/classic-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/classic-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/classic-fm?time=",
+    "streams": [
+      {
+        "url": "https://media-ssl.musicradio.com/ClassicFM",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://media-ice.musicradio.com/ClassicFMMP3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://media-ice.musicradio.com/ClassicFM",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://vis.media-ice.musicradio.com/ClassicFMMP3",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "100.0 FM"
   },
   "capital-fm": {
     "title": "Capital FM",
@@ -144,8 +167,21 @@
     "category": "Âm nhạc",
     "url": "https://virginradio.co.uk",
     "cros": false,
-    "stream": "https://radio.virginradio.co.uk/stream",
-    "features": "/img/europe/united-kingdom/virgin.png"
+    "stream": "https://virgin.live.stream.broadcasting.news/stream",
+    "features": "/img/europe/united-kingdom/virgin.png",
+    "streams": [
+      {
+        "url": "https://virgin.live.stream.broadcasting.news/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://radio.virginradio.co.uk/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "1mix": {
     "title": "1 Mix EDM",
@@ -169,12 +205,25 @@
   },
   "rinse-fm": {
     "title": "Rinse FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "category": "Âm nhạc",
     "url": "https://rinse.fm/",
     "cros": false,
-    "stream": "https://streamer-uk.rinse.fm:8443/stream",
-    "features": "/img/europe/united-kingdom/rinse-fm.png"
+    "stream": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
+    "features": "/img/europe/united-kingdom/rinse-fm.png",
+    "streams": [
+      {
+        "url": "https://admin.stream.rinse.fm/proxy/rinse_uk/stream",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://streamer-uk.rinse.fm:8443/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "106.8 FM"
   },
   "radio-x": {
     "title": "Radio X",
@@ -311,9 +360,22 @@
     "category": "Âm nhạc",
     "url": "http://www.solarradio.com/",
     "cros": false,
-    "stream": "https://strm5.radiostreamer.co.uk/proxy/mp3high22?mp=/stream/1/",
+    "stream": "https://listen-nation.sharp-stream.com/solarhigh.mp3",
     "features": "/img/europe/united-kingdom/solar.png",
-    "schedule": "https://api.webrad.io/data/playlist/42/solar?time="
+    "schedule": "https://api.webrad.io/data/playlist/42/solar?time=",
+    "streams": [
+      {
+        "url": "https://listen-nation.sharp-stream.com/solarhigh.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://strm5.radiostreamer.co.uk/proxy/mp3high22?mp=/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "choice-london": {
     "title": "Capital Xtra (London)",

@@ -22,9 +22,27 @@
     "type": "audio/mpeg",
     "url": "https://latina.lu/",
     "cros": false,
-    "stream": "https://ice.creacast.com/radio-latina-lu-mp3",
+    "stream": "https://stream.rcs.revma.com/8b6yqgx1w68uv",
     "features": "/img/europe/luxembourg/latina.png",
-    "schedule": "https://api.webrad.io/data/playlist/150/latina?time="
+    "schedule": "https://api.webrad.io/data/playlist/150/latina?time=",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/8b6yqgx1w68uv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://n04-us1.rcs.revma.com/8b6yqgx1w68uv?rj-ttl=5&rj-tok=AAABoodqNVAA_kF5trcjL-23vw",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://ice.creacast.com/radio-latina-lu-mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "101.2 FM"
   },
   "eldoradio": {
     "title": "Eldoradio",
@@ -75,9 +93,22 @@
     "type": "audio/mpeg",
     "url": "https://rbv.lu/",
     "cros": false,
-    "stream": "https://shoutcast.datateam.center:8000/radio/rbv/;",
+    "stream": "https://stream.rbv.lu/",
     "features": "/img/europe/luxembourg/rbv.png",
-    "schedule": "https://api.webrad.io/data/playlist/150/rbv?time="
+    "schedule": "https://api.webrad.io/data/playlist/150/rbv?time=",
+    "streams": [
+      {
+        "url": "https://stream.rbv.lu/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://shoutcast.datateam.center:8000/radio/rbv/;",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "107.0 FM"
   },
   "lrb": {
     "title": "Radio LRB",
@@ -101,9 +132,22 @@
     "type": "audio/mpeg",
     "url": "https://www.radioaktiv106-5.org/",
     "cros": true,
-    "stream": "http://zeus.lrb.lu:8000/stream",
+    "stream": "http://stream.lrb.lu:8000/radioaktiv",
     "features": "/img/europe/luxembourg/aktiv.png",
-    "schedule": "https://api.webrad.io/data/playlist/150/aktiv?time="
+    "schedule": "https://api.webrad.io/data/playlist/150/aktiv?time=",
+    "streams": [
+      {
+        "url": "http://stream.lrb.lu:8000/radioaktiv",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://zeus.lrb.lu:8000/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "106.5 FM"
   },
   "gutt-laun": {
     "title": "Radio Gutt Laun",
@@ -485,5 +529,25 @@
     "stream": "http://stream.peitengonair.lu:9000/live",
     "features": "https://s3.eplus.dev/i/station-on-air.png",
     "source": "radio-browser:10a77b03-69df-486e-b3bc-a3808ab70c49"
+  },
+  "luxembourg-global-radio": {
+    "title": "Luxembourg Global Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://globalradio.lu/",
+    "cros": false,
+    "stream": "https://radio.globalradio.lu:8000/radio.mp3",
+    "features": "/img/europe/luxembourg/luxembourg-global-radio.png",
+    "source": "instant-audio"
+  },
+  "luxembourg-523": {
+    "title": "Radio Luxembourg 523",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://www.radioluxembourg.club/",
+    "cros": false,
+    "stream": "https://nrf1.newradio.it:10334/stream",
+    "features": "/img/europe/luxembourg/luxembourg-523.png",
+    "source": "instant-audio"
   }
 }

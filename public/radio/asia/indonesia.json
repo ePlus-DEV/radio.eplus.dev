@@ -60,31 +60,72 @@
   },
   "delta-fm": {
     "title": "Delta FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "99.1 FM",
     "url": "http://deltafm.net/streaming/",
-    "cros": true,
-    "stream": "http://live.deltafm.net:9002/deltafm",
+    "cros": false,
+    "stream": "https://stream.rcs.revma.com/k02rmq48kxcwv",
     "features": "/img/asia/indonesia/delta-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/57/delta-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/57/delta-fm?time=",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/k02rmq48kxcwv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://n19-eu.rcs.revma.com/k02rmq48kxcwv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://live.deltafm.net:9002/deltafm",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "bens-jakarta": {
     "title": "Bens Radio (Jakarta)",
     "type": "audio/mpeg",
     "signal": "106.2 FM",
     "url": "https://www.bensradio.com/",
-    "cros": true,
-    "stream": "https://node-16.zeno.fm/99v5msp3v68uv",
-    "features": "/img/asia/indonesia/bens-jakarta.png"
+    "cros": false,
+    "stream": "https://streaming.bensradio.com:8522/stream/1/",
+    "features": "/img/asia/indonesia/bens-jakarta.png",
+    "streams": [
+      {
+        "url": "https://streaming.bensradio.com:8522/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://node-16.zeno.fm/99v5msp3v68uv",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "ardan": {
     "title": "Ardan FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "105.9 FM",
     "url": "http://ardanradio.com/",
-    "cros": true,
-    "stream": "http://listento.ardanradio.com:1059/stream/1/",
-    "features": "/img/asia/indonesia/ardan.png"
+    "cros": false,
+    "stream": "https://stream.rcs.revma.com/ugpyzu9n5k3vv",
+    "features": "/img/asia/indonesia/ardan.png",
+    "streams": [
+      {
+        "url": "https://stream.rcs.revma.com/ugpyzu9n5k3vv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://listento.ardanradio.com:1059/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "cosmopolitan": {
     "title": "Cosmopolitan",
@@ -111,7 +152,7 @@
     "type": "audio/mpeg",
     "signal": "101.7 FM",
     "url": "https://swaragamafm.com/",
-    "cros": false,
+    "cros": true,
     "stream": "http://usa.jogjastreamers.com:8000/swaragama456789?s=67529584319283",
     "features": "/img/asia/indonesia/swaragama-jogja.png",
     "schedule": "https://api.webrad.io/data/playlist/57/swaragama-jogja?time="
@@ -147,23 +188,47 @@
   },
   "elshinta-jakarta": {
     "title": "Radio Elshinta (Jakarta)",
-    "type": "application/x-mpegURL",
+    "type": "audio/mpeg",
     "signal": "90.0 FM",
     "url": "https://elshinta.com/",
-    "cros": true,
-    "stream": "https://app-etslive-2.vidio.com/live/7166/master.m3u8?auth=aFErdkFlK1BDbXFMc3JNQ2p3QjFxbE1hTmwxQWViMUpLOHhjVmdYWVRnYlU3eUppNmhFR25HTHZUR1hXZnQxdng3SXZFbjYwbjdXVDRkRkF2VjJPbkFvZ280NzB4dEFkZDFpRXQ1WU9iNmFNSjFTN1hlVWZnRnFHaGpBMUlTeDBTM1B1SDh3YXZuckQwNzJXZWs1M1NscnVsSzdYTWUwSUtMaENNTFg5d0o3N2hJV1pOWjVFenhpcXRVK1FsVTNQSDhMNkl0dExxbzM3bVVGK0t2WDlrM2VTYXdUNVFSUUdELzFGbmVrUHA4U3g4MEo5d0drbG1hTEdzRDRwQm13cWRvTkJhdFZRdWhwRzl1MkNaNFNudmxsTHkwUGRDVURPWXdzQlVaZkErS1dEL0pqUHloL0FZRFJDa1M4cGpBSkN2dTBUYUJQTmFEZVh0akltS0dHYTc2SzJJZjNzdHg5dThYRHVqbGp1bEhuVFZzMGNXcENMWnhNYVh4NTZiYUJxUUZmTHZ0OHIzS0ZqNS9zbVpCUzJUTnY2VjdmYzNadmRzOEgxdG5hYmFtUHZPV1EwKytSYjlHRWdEZXJjUVhwQUoyOWcyM0ZiWVJlK2RLVk1aSXljRDl6NWFtUlNsQnU2OXdNeGZRd0VVUkNZajhLbERiZ1d2SmJxNHBWSTBOQ2RlRWFmcDlxakxhaFhwZHBCL29TVmd3bU1RRE5jNlJmOFZIc3BBdFhQNjBDbStWWDBsWXhyNFh6bkY2YXJYV1NINXNOeHU4WkpUa3ZDN1BYd245eXNiZjI0UXJvb2hBNGUrNWExVjNQb1RxL3Niem1QQm4xME1NUnBoNnpoNzVyT2Y2eVBCVXhIWTUzMjZwZ2ExdWNmSTFWajhzTnJSY3dxU3NENkNPY0x6WmxXM1d1aEd1MzZOaW9RRHd2U0h1Z09zU0RlbVJnRkVkT2hVMXBTU21UN3RraWp3V3FQUCtSVS9OMm0xTkIrQ01uUmFqb0tWL0dmMEs5SlZUMHBBd05DT00vR3FpcG96ZE1ZMm4xM2NtY2dadz09&trace_id=58f5c0af5528c6d11441a4490774d0b3/3513438922992833148",
+    "cros": false,
+    "stream": "https://stream-ssl.arenastreaming.com:8000/jakarta",
     "features": "/img/asia/indonesia/elshinta-jakarta.png",
-    "schedule": "https://api.webrad.io/data/playlist/57/elshinta-jakarta?time="
+    "schedule": "https://api.webrad.io/data/playlist/57/elshinta-jakarta?time=",
+    "streams": [
+      {
+        "url": "https://stream-ssl.arenastreaming.com:8000/jakarta",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://app-etslive-2.vidio.com/live/7166/master.m3u8?auth=aFErdkFlK1BDbXFMc3JNQ2p3QjFxbE1hTmwxQWViMUpLOHhjVmdYWVRnYlU3eUppNmhFR25HTHZUR1hXZnQxdng3SXZFbjYwbjdXVDRkRkF2VjJPbkFvZ280NzB4dEFkZDFpRXQ1WU9iNmFNSjFTN1hlVWZnRnFHaGpBMUlTeDBTM1B1SDh3YXZuckQwNzJXZWs1M1NscnVsSzdYTWUwSUtMaENNTFg5d0o3N2hJV1pOWjVFenhpcXRVK1FsVTNQSDhMNkl0dExxbzM3bVVGK0t2WDlrM2VTYXdUNVFSUUdELzFGbmVrUHA4U3g4MEo5d0drbG1hTEdzRDRwQm13cWRvTkJhdFZRdWhwRzl1MkNaNFNudmxsTHkwUGRDVURPWXdzQlVaZkErS1dEL0pqUHloL0FZRFJDa1M4cGpBSkN2dTBUYUJQTmFEZVh0akltS0dHYTc2SzJJZjNzdHg5dThYRHVqbGp1bEhuVFZzMGNXcENMWnhNYVh4NTZiYUJxUUZmTHZ0OHIzS0ZqNS9zbVpCUzJUTnY2VjdmYzNadmRzOEgxdG5hYmFtUHZPV1EwKytSYjlHRWdEZXJjUVhwQUoyOWcyM0ZiWVJlK2RLVk1aSXljRDl6NWFtUlNsQnU2OXdNeGZRd0VVUkNZajhLbERiZ1d2SmJxNHBWSTBOQ2RlRWFmcDlxakxhaFhwZHBCL29TVmd3bU1RRE5jNlJmOFZIc3BBdFhQNjBDbStWWDBsWXhyNFh6bkY2YXJYV1NINXNOeHU4WkpUa3ZDN1BYd245eXNiZjI0UXJvb2hBNGUrNWExVjNQb1RxL3Niem1QQm4xME1NUnBoNnpoNzVyT2Y2eVBCVXhIWTUzMjZwZ2ExdWNmSTFWajhzTnJSY3dxU3NENkNPY0x6WmxXM1d1aEd1MzZOaW9RRHd2U0h1Z09zU0RlbVJnRkVkT2hVMXBTU21UN3RraWp3V3FQUCtSVS9OMm0xTkIrQ01uUmFqb0tWL0dmMEs5SlZUMHBBd05DT00vR3FpcG96ZE1ZMm4xM2NtY2dadz09&trace_id=58f5c0af5528c6d11441a4490774d0b3/3513438922992833148",
+        "type": "application/x-mpegURL",
+        "cros": true
+      }
+    ]
   },
   "fajri-bogor": {
     "title": "Radio Fajri (Bogor)",
     "type": "audio/mpeg",
     "signal": "99.3 FM",
     "url": "https://fajrifm.com/",
-    "cros": true,
-    "stream": "http://coloid.fajrifm.com:9930/;",
+    "cros": false,
+    "stream": "https://ars.mitradio.com:8000/radio.mp3",
     "features": "/img/asia/indonesia/fajri-bogor.png",
-    "schedule": "https://api.webrad.io/data/playlist/57/fajri-bogor?time="
+    "schedule": "https://api.webrad.io/data/playlist/57/fajri-bogor?time=",
+    "streams": [
+      {
+        "url": "https://ars.mitradio.com:8000/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://coloid.fajrifm.com:9930/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "dahlia": {
     "title": "Dahlia",
@@ -171,38 +236,91 @@
     "signal": "101.5 FM",
     "url": "https://www.radiodahliafm.com/",
     "cros": false,
-    "stream": "https://svara-stream.radioddns.net:8443/bandung_dahliafm",
-    "features": "/img/asia/indonesia/dahlia.png"
+    "stream": "https://svara-stream.radioddns.net/bandung_dahliafm",
+    "features": "/img/asia/indonesia/dahlia.png",
+    "streams": [
+      {
+        "url": "https://svara-stream.radioddns.net/bandung_dahliafm",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://svara-stream.radioddns.net:8443/bandung_dahliafm",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "oz": {
     "title": "OZ (Bandung)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "103.1 FM",
     "url": "http://bandung.ozradio.id/",
-    "cros": true,
-    "stream": "http://s3.vinhostmedia.com:1031/;",
+    "cros": false,
+    "stream": "https://streaming.ozradio.id:8443/ozbandung",
     "features": "/img/asia/indonesia/oz.png",
-    "schedule": "https://api.webrad.io/data/playlist/57/oz?time="
+    "schedule": "https://api.webrad.io/data/playlist/57/oz?time=",
+    "streams": [
+      {
+        "url": "https://streaming.ozradio.id:8443/ozbandung",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://streaming.ozradio.id:8000/ozbandung",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://s3.vinhostmedia.com:1031/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "gajahmada": {
     "title": "Gajahmada",
     "type": "audio/mpeg",
     "signal": "102.4 FM",
     "url": "https://gajahmadafm.co.id/",
-    "cros": true,
-    "stream": "http://gajahmada.i.streaming.id:8000/live",
+    "cros": false,
+    "stream": "https://server.radioimeldafm.co.id/listen/gajahmadafm/gajahmadafm",
     "features": "/img/asia/indonesia/gajahmada.png",
-    "schedule": "https://api.webrad.io/data/playlist/57/gajahmada?time="
+    "schedule": "https://api.webrad.io/data/playlist/57/gajahmada?time=",
+    "streams": [
+      {
+        "url": "https://server.radioimeldafm.co.id/listen/gajahmadafm/gajahmadafm",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://gajahmada.i.streaming.id:8000/live",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "rhema": {
     "title": "88.6 Rhema FM",
     "type": "audio/mpeg",
     "signal": "88.6 FM",
     "url": "https://rhemaradio.com/",
-    "cros": true,
-    "stream": "http://gajahmada.i.streaming.id:8000/live",
+    "cros": false,
+    "stream": "https://stream.rhemaradio.com/stream/1/",
     "features": "/img/asia/indonesia/rhema.png",
-    "schedule": "https://api.webrad.io/data/playlist/57/rhema?time="
+    "schedule": "https://api.webrad.io/data/playlist/57/rhema?time=",
+    "streams": [
+      {
+        "url": "https://stream.rhemaradio.com/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://gajahmada.i.streaming.id:8000/live",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "suara-muslim": {
     "title": "Suara Muslim",
@@ -220,18 +338,42 @@
     "signal": "95.9 FM",
     "url": "http://www.radiosmartfm.com/",
     "cros": false,
-    "stream": "https://streamingv2.shoutcast.com/smart-jakarta",
-    "features": "/img/asia/indonesia/smart-jakart.png"
+    "stream": "https://mediacp-sg1.arenastreaming.com:8006/stream",
+    "features": "/img/asia/indonesia/smart-jakart.png",
+    "streams": [
+      {
+        "url": "https://mediacp-sg1.arenastreaming.com:8006/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://streamingv2.shoutcast.com/smart-jakarta",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "pelita-kasih": {
     "title": "Radio Pelita Kasih",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "96.3 FM",
     "url": "https://www.radiopelitakasih.com/",
     "cros": false,
-    "stream": "https://live.indostreamserver.com/8030/stream/1/",
+    "stream": "https://streaming.classynetradio.com:8040/rpkfm",
     "features": "/img/asia/indonesia/pelita-kasih.png",
-    "schedule": "https://api.webrad.io/data/playlist/57/pelita-kasih?time="
+    "schedule": "https://api.webrad.io/data/playlist/57/pelita-kasih?time=",
+    "streams": [
+      {
+        "url": "https://streaming.classynetradio.com:8040/rpkfm",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://live.indostreamserver.com/8030/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "cosmo-bandung": {
     "title": "Radio Cosmo (Bandung)",
@@ -267,10 +409,22 @@
     "type": "audio/mpeg",
     "signal": "98.0 FM",
     "url": "http://www.sonora.co.id/",
-    "cros": false,
-    "stream": "https://streamingv2.shoutcast.com/sonora-surabaya",
+    "cros": true,
+    "stream": "http://cast3.asurahosting.com:8061/stream",
     "features": "/img/asia/indonesia/sonora-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/57/sonora-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/57/sonora-fm?time=",
+    "streams": [
+      {
+        "url": "http://cast3.asurahosting.com:8061/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://streamingv2.shoutcast.com/sonora-surabaya",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "geronimo-jogja": {
     "title": "Geronimo (Jogja)",
@@ -284,13 +438,25 @@
   },
   "pro1-makassar": {
     "title": "PRO 1 RRI (Makassar)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "94.4 FM",
     "url": "https://rri.co.id/home.html",
-    "cros": true,
-    "stream": "https://cdnmakassarpro1.rri.co.id/web-rrimakasarpro1.mp3",
+    "cros": false,
+    "stream": "https://stream-node0.rri.co.id/streaming/22/9022/rrimakasarpro1.mp3",
     "features": "/img/asia/indonesia/pro1-makassar.png",
-    "schedule": "https://api.webrad.io/data/playlist/57/pro1-makassar?time="
+    "schedule": "https://api.webrad.io/data/playlist/57/pro1-makassar?time=",
+    "streams": [
+      {
+        "url": "https://stream-node0.rri.co.id/streaming/22/9022/rrimakasarpro1.mp3",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://cdnmakassarpro1.rri.co.id/web-rrimakasarpro1.mp3",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "motion": {
     "title": "Motion Radio (Jakarta)",
@@ -298,8 +464,20 @@
     "signal": "97.5 FM",
     "url": "http://www.motionradiofm.com/",
     "cros": false,
-    "stream": "https://streamingv2.shoutcast.com/motion-jakarta",
-    "features": "/img/asia/indonesia/motion.png"
+    "stream": "https://mediacp-sg1.arenastreaming.com/stream/kalimaya",
+    "features": "/img/asia/indonesia/motion.png",
+    "streams": [
+      {
+        "url": "https://mediacp-sg1.arenastreaming.com/stream/kalimaya",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://streamingv2.shoutcast.com/motion-jakarta",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "raka": {
     "title": "Raka",
@@ -321,12 +499,29 @@
   },
   "k-lite-bandung": {
     "title": "K Lite (Bandung)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "107.1 FM",
     "url": "https://serambifm.com/",
     "cros": false,
-    "stream": "https://svara-stream.radioddns.net:8443/bandung_klitefm_acc",
-    "features": "/img/asia/indonesia/k-lite-bandung.png"
+    "stream": "https://svara-stream.radioddns.net/bandung_klitefm_acc",
+    "features": "/img/asia/indonesia/k-lite-bandung.png",
+    "streams": [
+      {
+        "url": "https://svara-stream.radioddns.net/bandung_klitefm_acc",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://svara-stream.radioddns.net:8900/bandung_klitefm_acc",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://svara-stream.radioddns.net:8443/bandung_klitefm_acc",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "ras-jakarta": {
     "title": "RAS (Jakarta)",
@@ -342,9 +537,21 @@
     "type": "audio/mpeg",
     "signal": "94.3 FM",
     "url": "https://www.radiokitafm.com/",
-    "cros": true,
-    "stream": "http://live.radiosunnah.net/;",
-    "features": "/img/asia/indonesia/kita-cirebon.png"
+    "cros": false,
+    "stream": "https://broadcast.yufid.com/listen/radio_sunnah_cirebon/kitafm",
+    "features": "/img/asia/indonesia/kita-cirebon.png",
+    "streams": [
+      {
+        "url": "https://broadcast.yufid.com/listen/radio_sunnah_cirebon/kitafm",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://live.radiosunnah.net/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
   },
   "most": {
     "title": "Most",
@@ -399,16 +606,117 @@
     "signal": "93.2 FM",
     "url": "https://bassfm.id/",
     "cros": false,
-    "stream": "https://bassfm.radio.yufid.com/;",
-    "features": "/img/asia/indonesia/bass-salatiga.png"
+    "stream": "https://broadcast.yufid.com/listen/bassfm/radio.mp3",
+    "features": "/img/asia/indonesia/bass-salatiga.png",
+    "streams": [
+      {
+        "url": "https://broadcast.yufid.com/listen/bassfm/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://bassfm.radio.yufid.com/;",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ]
   },
   "klcbs": {
     "title": "KLCBS",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "signal": "100.4 FM",
     "url": "https://www.klcbs.net/",
-    "cros": true,
-    "stream": "http://s3.vinhostmedia.com:1055/;",
-    "features": "/img/asia/indonesia/klcbs.png"
+    "cros": false,
+    "stream": "https://streaming.klcbs.id/listen/klcbs/klcbsfm-hd",
+    "features": "/img/asia/indonesia/klcbs.png",
+    "streams": [
+      {
+        "url": "https://streaming.klcbs.id/listen/klcbs/klcbsfm-hd",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://streaming.klcbsofficial.com/listen/klcbs/klcbs",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://s3.vinhostmedia.com:1055/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ]
+  },
+  "classy": {
+    "title": "Classy",
+    "type": "audio/mpeg",
+    "signal": "103.4 FM",
+    "url": "https://classyfm.co.id/",
+    "cros": false,
+    "stream": "https://c4.siar.us:10340/stream/1/",
+    "streams": [
+      {
+        "url": "https://c4.siar.us:10340/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://c4.siar.us:1034/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/indonesia/classy.png",
+    "source": "instant-audio"
+  },
+  "female-jakarta": {
+    "title": "Female (Jakarta)",
+    "type": "audio/aac",
+    "signal": "97.9 FM",
+    "url": "https://femalecircle.id/",
+    "cros": false,
+    "stream": "https://stream.rcs.revma.com/9thenqqd2ncwv",
+    "features": "/img/asia/indonesia/female-jakarta.png",
+    "source": "instant-audio"
+  },
+  "rama": {
+    "title": "Rama",
+    "type": "audio/mpeg",
+    "signal": "104.7 FM",
+    "url": "https://ramafm.com/",
+    "cros": false,
+    "stream": "https://i.klikhost.com/8330/;",
+    "features": "/img/asia/indonesia/rama.png",
+    "source": "instant-audio"
+  },
+  "rri-1-banda-aceh": {
+    "title": "RRI Pro 1 (Banda Aceh)",
+    "type": "audio/aac",
+    "signal": "97.1 FM",
+    "url": "https://www.rri.co.id/",
+    "cros": false,
+    "stream": "https://stream-node2.rri.co.id/streaming/14/9214/rribandaacehpro1.mp3",
+    "features": "/img/asia/indonesia/rri-1-banda-aceh.png",
+    "source": "instant-audio"
+  },
+  "the-rockin-life": {
+    "title": "The Rockin' Life",
+    "type": "audio/aac",
+    "signal": "87.6 FM",
+    "url": "https://therockinlife.com/",
+    "cros": false,
+    "stream": "https://stream.radiojar.com/7csmg90fuqruv",
+    "features": "/img/asia/indonesia/the-rockin-life.png",
+    "source": "instant-audio"
+  },
+  "warna-padang": {
+    "title": "Warna",
+    "type": "audio/aac",
+    "signal": "91.6 FM",
+    "url": "https://warnafm.com/",
+    "cros": false,
+    "stream": "https://a5.siar.us/listen/warna91.6fmpadang/stream",
+    "features": "/img/asia/indonesia/warna-padang.png",
+    "source": "instant-audio"
   }
 }

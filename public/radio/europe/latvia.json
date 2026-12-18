@@ -1,4 +1,14 @@
 {
+  "1": {
+    "title": "Radio 1",
+    "type": "audio/aac",
+    "signal": "107.0 FM",
+    "url": "https://www.radio1.lv/",
+    "cros": false,
+    "stream": "https://www.radio1.lv:8000/stream.aac",
+    "features": "/img/europe/latvia/1.png",
+    "source": "instant-audio"
+  },
   "european-hit-radio-dance": {
     "title": "European Hit Radio - Dance",
     "description": "dance, ehr, electronic",
@@ -23,12 +33,25 @@
   "latvijas-radio-2": {
     "title": "Latvijas Radio 2",
     "description": "latvijas radio, pop, public radio",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "http://lr2.lsm.lv/lv/lr2/",
-    "cros": true,
-    "stream": "http://lr2mp1.latvijasradio.lv:8002/;",
+    "cros": false,
+    "stream": "https://muste.latvijasradio.lv/shoutcast/mp4:lr2a.stream/playlist.m3u8",
     "features": "http://lr2.lsm.lv/favicon/lr2-favicon-180x180.png",
-    "source": "radio-browser:962cd570-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:962cd570-0601-11e8-ae97-52543be04c81",
+    "streams": [
+      {
+        "url": "https://muste.latvijasradio.lv/shoutcast/mp4:lr2a.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://lr2mp1.latvijasradio.lv:8002/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "91.5 FM"
   },
   "european-hit-radio-superhits": {
     "title": "European Hit Radio - SuperHits",
@@ -43,12 +66,25 @@
   "latvijas-radio-1": {
     "title": "Latvijas Radio 1",
     "description": "latvijas radio, news, public radio, talk",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "http://lr1.lsm.lv/lv/lr1/",
-    "cros": true,
-    "stream": "http://lr1mp1.latvijasradio.lv:8012/;",
+    "cros": false,
+    "stream": "https://wlrz.latvijasradio.lv/liveALR1/mp4:lr1.stream/playlist.m3u8",
     "features": "http://lr1.lsm.lv/favicon/lr1-favicon-180x180.png",
-    "source": "radio-browser:962cd16b-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:962cd16b-0601-11e8-ae97-52543be04c81",
+    "streams": [
+      {
+        "url": "https://wlrz.latvijasradio.lv/liveALR1/mp4:lr1.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://lr1mp1.latvijasradio.lv:8012/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "90.7 FM"
   },
   "radio-energy-lv-russian": {
     "title": "Radio ENERGY.LV - Russian",
@@ -309,12 +345,25 @@
   "radio-naba": {
     "title": "Radio NABA",
     "description": "alternative, alternative rock, avant-garde, classic rock, electronic",
-    "type": "audio/aac",
+    "type": "application/x-mpegURL",
     "url": "http://www.naba.lv/",
-    "cros": true,
-    "stream": "http://nabamp0.latvijasradio.lv:8016/;",
+    "cros": false,
+    "stream": "https://muste.latvijasradio.lv/shoutcast/mp4:naba.stream/playlist.m3u8",
     "features": "https://s3.eplus.dev/i/station-on-air.png",
-    "source": "radio-browser:9609d503-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:9609d503-0601-11e8-ae97-52543be04c81",
+    "streams": [
+      {
+        "url": "https://muste.latvijasradio.lv/shoutcast/mp4:naba.stream/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://nabamp0.latvijasradio.lv:8016/;",
+        "type": "audio/aac",
+        "cros": true
+      }
+    ],
+    "signal": "93.1 FM"
   },
   "european-hit-radio-eurochart": {
     "title": "European Hit Radio - Eurochart",
@@ -340,10 +389,23 @@
     "title": "Radio 7",
     "type": "audio/mpeg",
     "url": "http://radio7.lv/",
-    "cros": true,
-    "stream": "http://stream.radio7.lv:8024/Radio7",
+    "cros": false,
+    "stream": "https://listen.radio7.lv:2053/Radio7",
     "features": "https://radio7.lv/wp-content/uploads/2021/03/cropped-radio7-symbol-180x180.png",
-    "source": "radio-browser:962cf025-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:962cf025-0601-11e8-ae97-52543be04c81",
+    "streams": [
+      {
+        "url": "https://listen.radio7.lv:2053/Radio7",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://stream.radio7.lv:8024/Radio7",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "89.9 FM"
   },
   "relax": {
     "title": "Relax",
@@ -375,12 +437,25 @@
   },
   "latvijas-radio-5": {
     "title": "Latvijas Radio 5",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://pieci.lv//lv/lr5/",
-    "cros": true,
-    "stream": "http://lr5mp1.latvijasradio.lv:8012/;",
+    "cros": false,
+    "stream": "https://muste.latvijasradio.lv/pieci/smil:k2.smil/playlist.m3u8",
     "features": "https://s3.eplus.dev/i/station-on-air.png",
-    "source": "radio-browser:2d916da8-1d21-44a8-b1cb-2457216714ad"
+    "source": "radio-browser:2d916da8-1d21-44a8-b1cb-2457216714ad",
+    "streams": [
+      {
+        "url": "https://muste.latvijasradio.lv/pieci/smil:k2.smil/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "http://lr5mp1.latvijasradio.lv:8012/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "lv-radio-2": {
     "title": "LV Radio 2",
@@ -423,10 +498,28 @@
     "title": "Kurzemes Radio",
     "type": "audio/mpeg",
     "url": "http://kurzemesradio.lv/",
-    "cros": true,
-    "stream": "http://31.170.16.6:8000/",
+    "cros": false,
+    "stream": "https://kurzemesradio.lv:8443/stream/1/",
     "features": "https://s3.eplus.dev/i/station-on-air.png",
-    "source": "radio-browser:5f563e34-3e8e-4395-8359-712b476f076d"
+    "source": "radio-browser:5f563e34-3e8e-4395-8359-712b476f076d",
+    "streams": [
+      {
+        "url": "https://kurzemesradio.lv:8443/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://kurzemesradio.lv:8000/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://31.170.16.6:8000/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "106.4 FM"
   },
   "retro-fm-latvija": {
     "title": "Retro FM Latvija",
@@ -755,5 +848,121 @@
     "stream": "http://stream.ehrhiti.lv:8000/Stream_23.mp3",
     "features": "https://s3.eplus.dev/i/station-on-air.png",
     "source": "radio-browser:eb8f210a-5afb-4218-b76f-6de963148842"
+  },
+  "alisa-plus-lv": {
+    "title": "Alise Plus LV",
+    "type": "audio/mpeg",
+    "signal": "101.6 FM",
+    "url": "https://www.aliseplus.lv/",
+    "cros": false,
+    "stream": "https://fm2inet.aliseplus.lv/64/",
+    "streams": [
+      {
+        "url": "https://fm2inet.aliseplus.lv/64/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://fm2inet.aliseplus.lv:8000/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/europe/latvia/alisa-plus-lv.png",
+    "source": "instant-audio"
+  },
+  "l": {
+    "title": "L Radio",
+    "type": "audio/aac",
+    "signal": "Stream",
+    "url": "https://www.lradiostation.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/md25955xnuhvv",
+    "features": "/img/europe/latvia/l.png",
+    "source": "instant-audio"
+  },
+  "latvijas-3": {
+    "title": "Latvijas Radio 3 Klasika",
+    "type": "application/x-mpegURL",
+    "signal": "103.7 FM",
+    "url": "https://klasika.lsm.lv/lv/lr3/",
+    "cros": false,
+    "stream": "https://muste.latvijasradio.lv/shoutcast/mp4:lr3a.stream/playlist.m3u8",
+    "features": "/img/europe/latvia/latvijas-3.png",
+    "source": "instant-audio"
+  },
+  "njoy-radio-latvia": {
+    "title": "Njoy Radio Latvia",
+    "type": "audio/aac",
+    "signal": "Stream",
+    "url": "https://www.njoyradio.lv/",
+    "cros": false,
+    "stream": "https://live.njoyradio.lv/01",
+    "streams": [
+      {
+        "url": "https://live.njoyradio.lv/01",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://live.njoyradio.lv:8000/01",
+        "type": "audio/aac",
+        "cros": true
+      }
+    ],
+    "features": "/img/europe/latvia/njoy-radio-latvia.png",
+    "source": "instant-audio"
+  },
+  "power-fm": {
+    "title": "Power FM",
+    "type": "audio/aac",
+    "signal": "Stream",
+    "url": "https://powerfm.lv/",
+    "cros": false,
+    "stream": "https://radio.powerfm.lv:8075/stream",
+    "features": "/img/europe/latvia/power-fm.png",
+    "source": "instant-audio"
+  },
+  "schlager-time": {
+    "title": "Schlager Time Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://www.schlagers.org/",
+    "cros": true,
+    "stream": "http://schlagers.org:8760/stream/1/",
+    "features": "/img/europe/latvia/schlager-time.png",
+    "source": "instant-audio"
+  },
+  "spin-fm": {
+    "title": "Spin FM",
+    "type": "audio/mpeg",
+    "signal": "90.0 FM",
+    "url": "https://play.radioswh.lv/?page=spin_radio",
+    "cros": false,
+    "stream": "https://live.radioswh.lv:8443/spinmp3",
+    "streams": [
+      {
+        "url": "https://live.radioswh.lv:8443/spinmp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://live.radioswh.lv:8000/spinmp3",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/europe/latvia/spin-fm.png",
+    "source": "instant-audio"
+  },
+  "tlig": {
+    "title": "TLIG Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://tligradio.org/lv/",
+    "cros": false,
+    "stream": "https://stream.tligradio.org/listen/latvian/radio.mp3",
+    "features": "/img/europe/latvia/tlig.png",
+    "source": "instant-audio"
   }
 }

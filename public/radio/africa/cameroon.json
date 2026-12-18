@@ -1,80 +1,159 @@
 {
-    "africa-no-1": {
-        "title": "Africa No.1",
+  "africa-no-1": {
+    "title": "Africa No.1",
+    "type": "audio/mpeg",
+    "url": "https://www.africaradio.com/",
+    "cros": false,
+    "stream": "https://african1paris.ice.infomaniak.ch/african1paris-128.mp3",
+    "features": "/img/africa/cameroon/africa-no-1.png",
+    "favorite": true
+  },
+  "bongo": {
+    "title": "Bongo Radio",
+    "type": "audio/mpeg",
+    "url": "",
+    "cros": true,
+    "stream": "http://bongoradio.com:8000/stream/1/",
+    "features": "/img/africa/cameroon/bongo.png",
+    "favorite": false,
+    "schedule": "https://api.webrad.io/data/playlist/110/bongo?time="
+  },
+  "pan-allstars": {
+    "title": "Pan African Allstars",
+    "type": "audio/mpeg",
+    "url": "https://panafricanallstarsradio.com/",
+    "cros": true,
+    "stream": "http://lin2.ash.fast-serv.com:8580/;",
+    "features": "/img/africa/cameroon/pan-allstars.png",
+    "favorite": false
+  },
+  "african-heritage": {
+    "title": "Ahenfie Radio",
+    "type": "audio/mpeg",
+    "url": "https://www.ahenfieonlineradio.com/",
+    "cros": false,
+    "stream": "https://s43.myradiostream.com/20122/stream/1/",
+    "features": "/img/africa/cameroon/african-heritage.png",
+    "favorite": false,
+    "schedule": "https://api.webrad.io/data/playlist/110/african-heritage?time="
+  },
+  "bongo-east-african": {
+    "title": "Bongo Radio (East African Music Channel)",
+    "type": "audio/mpeg",
+    "url": "",
+    "cros": true,
+    "stream": "http://bongoradio.com:8000/stream/2/",
+    "features": "/img/africa/cameroon/bongo-east-african.png",
+    "favorite": false,
+    "schedule": "https://api.webrad.io/data/playlist/110/bongo-east-african?time="
+  },
+  "bongo-zilipendwa": {
+    "title": "Bongo Radio (Zilipendwa Channel)",
+    "type": "audio/mpeg",
+    "url": "",
+    "cros": true,
+    "stream": "http://bongoradio.com:8000/stream/3/",
+    "features": "/img/africa/cameroon/bongo-zilipendwa.png",
+    "favorite": false,
+    "schedule": "https://api.webrad.io/data/playlist/110/bongo-zilipendwa?time="
+  },
+  "bongo-african-grooves": {
+    "title": "Bongo Radio (African Grooves Channel)",
+    "type": "audio/mpeg",
+    "url": "https://www.bongoradio.com/",
+    "cros": true,
+    "stream": "http://bongoradio.com:8000/stream/4/",
+    "features": "/img/africa/cameroon/bongo-african-grooves.png",
+    "favorite": false,
+    "schedule": "https://api.webrad.io/data/playlist/110/bongo-african-grooves?time="
+  },
+  "bongo-taarab-and-mduara": {
+    "title": "Bongo Radio (Taarab and Mduara Channel)",
+    "type": "audio/mpeg",
+    "url": "",
+    "cros": true,
+    "stream": "http://bongoradio.com:8000/stream/5/",
+    "features": "/img/africa/cameroon/bongo-taarab-and-mduara.png",
+    "favorite": false,
+    "schedule": "https://api.webrad.io/data/playlist/110/bongo-taarab-and-mduara?time="
+  },
+  "brightstar-studios": {
+    "title": "Brightstar Studios",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://s17.ssl-stream.com/proxy/brightstar?mp=/stream",
+    "streams": [
+      {
+        "url": "https://s17.ssl-stream.com/proxy/brightstar?mp=/stream",
         "type": "audio/mpeg",
-        "url": "https://www.africaradio.com/",
-        "cros": false,
-        "stream": "https://african1paris.ice.infomaniak.ch/african1paris-128.mp3",
-        "features": "/img/africa/cameroon/africa-no-1.png",
-        "favorite": true
-    },
-    "bongo": {
-        "title": "Bongo Radio",
+        "cros": false
+      },
+      {
+        "url": "http://s17.ssl-stream.com:8098/stream/1/",
         "type": "audio/mpeg",
-        "url": "",
-        "cros": true,
-        "stream": "http://bongoradio.com:8000/stream/1/",
-        "features": "/img/africa/cameroon/bongo.png",
-        "favorite": false,
-        "schedule": "https://api.webrad.io/data/playlist/110/bongo?time="
-    },
-    "pan-allstars": {
-        "title": "Pan African Allstars",
+        "cros": true
+      },
+      {
+        "url": "http://s17.ssl-stream.com:8098/stream",
         "type": "audio/mpeg",
-        "url": "https://panafricanallstarsradio.com/",
-        "cros": true,
-        "stream": "http://lin2.ash.fast-serv.com:8580/;",
-        "features": "/img/africa/cameroon/pan-allstars.png",
-        "favorite": false
-    },
-    "african-heritage": {
-        "title": "Ahenfie Radio",
+        "cros": true
+      }
+    ],
+    "features": "/img/africa/cameroon/brightstar-studios.png",
+    "source": "instant-audio"
+  },
+  "easy-radio-kribi": {
+    "title": "Easy Radio Kribi",
+    "type": "audio/mpeg",
+    "signal": "94.7 FM",
+    "url": "https://easyradiokribi.com/",
+    "cros": false,
+    "stream": "https://ecmanager2.pro-fhi.net:1580/stream/1/",
+    "streams": [
+      {
+        "url": "https://ecmanager2.pro-fhi.net:1580/stream/1/",
         "type": "audio/mpeg",
-        "url": "https://www.ahenfieonlineradio.com/",
-        "cros": false,
-        "stream": "https://s43.myradiostream.com/20122/stream/1/",
-        "features": "/img/africa/cameroon/african-heritage.png",
-        "favorite": false,
-        "schedule": "https://api.webrad.io/data/playlist/110/african-heritage?time="
-    },
-    "bongo-east-african": {
-        "title": "Bongo Radio (East African Music Channel)",
+        "cros": false
+      },
+      {
+        "url": "http://ecmanager2.pro-fhi.net:1580/;",
         "type": "audio/mpeg",
-        "url": "",
-        "cros": true,
-        "stream": "http://bongoradio.com:8000/stream/2/",
-        "features": "/img/africa/cameroon/bongo-east-african.png",
-        "favorite": false,
-        "schedule": "https://api.webrad.io/data/playlist/110/bongo-east-african?time="
-    },
-    "bongo-zilipendwa": {
-        "title": "Bongo Radio (Zilipendwa Channel)",
-        "type": "audio/mpeg",
-        "url": "",
-        "cros": true,
-        "stream": "http://bongoradio.com:8000/stream/3/",
-        "features": "/img/africa/cameroon/bongo-zilipendwa.png",
-        "favorite": false,
-        "schedule": "https://api.webrad.io/data/playlist/110/bongo-zilipendwa?time="
-    },
-    "bongo-african-grooves": {
-        "title": "Bongo Radio (African Grooves Channel)",
-        "type": "audio/mpeg",
-        "url": "https://www.bongoradio.com/",
-        "cros": true,
-        "stream": "http://bongoradio.com:8000/stream/4/",
-        "features": "/img/africa/cameroon/bongo-african-grooves.png",
-        "favorite": false,
-        "schedule": "https://api.webrad.io/data/playlist/110/bongo-african-grooves?time="
-    },
-    "bongo-taarab-and-mduara": {
-        "title": "Bongo Radio (Taarab and Mduara Channel)",
-        "type": "audio/mpeg",
-        "url": "",
-        "cros": true,
-        "stream": "http://bongoradio.com:8000/stream/5/",
-        "features": "/img/africa/cameroon/bongo-taarab-and-mduara.png",
-        "favorite": false,
-        "schedule": "https://api.webrad.io/data/playlist/110/bongo-taarab-and-mduara?time="
-    }
+        "cros": true
+      }
+    ],
+    "features": "/img/africa/cameroon/easy-radio-kribi.png",
+    "source": "instant-audio"
+  },
+  "radio-balafon": {
+    "title": "Radio Balafon",
+    "type": "audio/mpeg",
+    "signal": "99.3 FM",
+    "url": "https://balafon.media/radio",
+    "cros": false,
+    "stream": "https://broadcasting-channels.com:9043/stream/1/",
+    "features": "/img/africa/cameroon/radio-balafon.png",
+    "source": "instant-audio"
+  },
+  "roots-cameroun": {
+    "title": "Roots Radio Cameroun",
+    "type": "audio/mpeg",
+    "signal": "105.9 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://ecmanager2.pro-fhi.net:1515/stream",
+    "features": "/img/africa/cameroon/roots-cameroun.png",
+    "source": "instant-audio"
+  },
+  "ryf": {
+    "title": "Rytme & Folie Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://play.radioking.io/ryf-radio2",
+    "features": "/img/africa/cameroon/ryf.png",
+    "source": "instant-audio"
+  }
 }
