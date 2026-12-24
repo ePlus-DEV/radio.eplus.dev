@@ -83,6 +83,7 @@ import { usePlaybackStore } from '~/stores/playback';
 import { createPlaybackStation } from '~/utils/playback-station.mjs';
 import { buildLibraryPlaybackQueue, parseLibraryStationPath } from '~/utils/library-card-playback.mjs';
 import type { RadioCatalogEntry } from '~/types/radio';
+import type { GlobalRadioProvider, GlobalRadioStation } from '~/types/global-radio';
 
 type LibraryStation = { url: string; title: string; image: string; countryKey?: string };
 
@@ -102,6 +103,9 @@ const confirmClearRecent = () => {
 const pendingStationUrl = ref<string | null>(null);
 const failedStationUrl = ref<string | null>(null);
 const catalogs = new Map<string, Promise<Record<string, RadioCatalogEntry>>>();
+let globalProviderCache: Promise<GlobalRadioProvider> | null = null;
+let globalStationsCache: GlobalRadioStation[] = [];
+const applePlayback = useAuthorizedGlobalRadioPlayback(() => globalStationsCache);
 let selectionGeneration = 0;
 
 const groups = computed(() => props.collectionItems ? [{ key: 'collection', icon: 'i-lucide-list-music', items: props.collectionItems }] : [
@@ -130,6 +134,21 @@ const loadCatalog = (area: string, country: string) => {
   return request;
 };
 
+const loadAppleProvider = () => {
+  if (globalProviderCache) return globalProviderCache;
+  const request = $fetch<GlobalRadioProvider>(siteAssetUrl('/catalog/providers/apple-music.json'), { timeout: 10_000 })
+    .then(provider => {
+      globalStationsCache = Array.isArray(provider?.stations) ? provider.stations : [];
+      return provider;
+    })
+    .catch(error => {
+      globalProviderCache = null;
+      throw error;
+    });
+  globalProviderCache = request;
+  return request;
+};
+
 const togglePlayback = async (station: LibraryStation, items: LibraryStation[]) => {
   if (pendingStationUrl.value === station.url) return;
   const generation = ++selectionGeneration;
@@ -144,6 +163,36 @@ const togglePlayback = async (station: LibraryStation, items: LibraryStation[]) 
   if (isActive(station.url) && playback.station?.sources.length) {
     if (props.collectionItems) playback.activate(playback.station, buildLibraryPlaybackQueue(items), { autoplay: true, collectionQueue: true });
     else playback.requestStation(station.url);
+    return;
+  }
+
+  if (station.url.startsWith('/global-radio/apple-music/')) {
+    if (!applePlayback.enabled.value) {
+      failedStationUrl.value = station.url;
+      return;
+    }
+    pendingStationUrl.value = station.url;
+    const previousStation = playback.station;
+    const previousPlayRequest = playback.playRequest;
+    const previousPauseRequest = playback.pauseRequest;
+    const previousRequestedUrl = playback.requestedStationUrl;
+    const previousRoute = route.fullPath;
+    try {
+      const provider = await loadAppleProvider();
+      if (generation !== selectionGeneration || route.fullPath !== previousRoute
+        || playback.station !== previousStation || playback.playRequest !== previousPlayRequest
+        || playback.pauseRequest !== previousPauseRequest || playback.requestedStationUrl !== previousRequestedUrl) return;
+      const chosen = provider.stations?.find(item => '/global-radio/apple-music/' + item.id === station.url);
+      if (!chosen) throw new Error('Global radio station unavailable');
+      await applePlayback.play(chosen);
+      if (generation === selectionGeneration && applePlayback.error.value) {
+        failedStationUrl.value = station.url;
+      }
+    } catch {
+      if (generation === selectionGeneration) failedStationUrl.value = station.url;
+    } finally {
+      if (generation === selectionGeneration) pendingStationUrl.value = null;
+    }
     return;
   }
 

@@ -1,9 +1,17 @@
+export interface RadioSourceVariant {
+  bitrateKbps: number;
+  codec?: string;
+}
+
 export interface RadioSource {
   src: string;
   type?: string;
   source?: string;
   label?: string;
   proxied?: boolean;
+  bitrateKbps?: number;
+  codec?: string;
+  variants?: RadioSourceVariant[];
 }
 
 export interface RadioStationOption {

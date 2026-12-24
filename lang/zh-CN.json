@@ -286,7 +286,13 @@
     "category": "分类",
     "language": "语言",
     "homepage": "网站",
-    "homepage_catalog": "目录所列链接（未经独立核实）"
+    "homepage_catalog": "目录所列链接（未经独立核实）",
+    "verified_badge": "已验证直播流",
+    "verified_hls": "已从播放列表清单核实",
+    "verified_icy": "已从音频流服务器响应头核实",
+    "verified_http": "已从实时音频响应核实",
+    "verified_disclaimer": "以上实测参数仅反映核查时间戳当时的服务器响应，直播流实际可用性仍可能变化。",
+    "last_checked": "最后核查"
   },
   "collections": {
     "title": "收藏集",
@@ -772,7 +778,16 @@
     "confirm_stats": "删除收听统计？",
     "confirm_stats_hint": "收听时长和图表将删除，收藏不受影响。",
     "cancel": "取消",
-    "confirm": "删除"
+    "confirm": "删除",
+    "stream_quality": "音质与省流",
+    "stream_quality_hint": "在提供多个已验证码率选项的电台中，优先选择更省流量或更高音质的音频流。",
+    "quality_auto": "自动（默认）",
+    "quality_data_saver": "省流模式（优先较低码率）",
+    "quality_highest": "最高可用音质",
+    "quality_short_auto": "自动",
+    "quality_short_saver": "省流",
+    "quality_short_highest": "最高",
+    "quality_measured_note": "仅当电台具备多个已验证的不同码率选项时生效，实际节省流量因广播源而异。"
   },
   "online_stats": {
     "station_all_description": "查看此设备上保存的所有电台收听时长。",

@@ -49,9 +49,22 @@
     "type": "audio/mpeg",
     "url": "https://www.nostalgie.fr/",
     "cros": false,
-    "stream": "https://scdn.nrjaudio.fm/adwz2/fr/30601/mp3_128.mp3?origine=ecouterradioenligne",
+    "stream": "https://streaming.nrjaudio.fm/oug7girb92oc?origine=ecouterradioenligne",
     "features": "/img/europe/france/nostalgie.png",
-    "schedule": "https://api.webrad.io/data/playlist/37/nostalgie?time="
+    "schedule": "https://api.webrad.io/data/playlist/37/nostalgie?time=",
+    "streams": [
+      {
+        "url": "https://streaming.nrjaudio.fm/oug7girb92oc?origine=ecouterradioenligne",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://scdn.nrjaudio.fm/adwz2/fr/30601/mp3_128.mp3?origine=ecouterradioenligne",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "90.4 FM"
   },
   "europe-2": {
     "title": "Europe 2",
@@ -67,8 +80,21 @@
     "type": "audio/mpeg",
     "url": "https://www.rireetchansons.fr/",
     "cros": false,
-    "stream": "https://scdn.nrjaudio.fm/adwz2/fr/30401/mp3_128.mp3?origine=ecouterradioenligne",
-    "features": "/img/europe/france/rire-et-chanson.png"
+    "stream": "https://streaming.nrjaudio.fm/ou8o8xgk7oiu?origine=ecouterradioenligne",
+    "features": "/img/europe/france/rire-et-chanson.png",
+    "streams": [
+      {
+        "url": "https://streaming.nrjaudio.fm/ou8o8xgk7oiu?origine=ecouterradioenligne",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://scdn.nrjaudio.fm/adwz2/fr/30401/mp3_128.mp3?origine=ecouterradioenligne",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "97.4 FM"
   },
   "rtl": {
     "title": "RTL",
@@ -84,9 +110,22 @@
     "type": "audio/mpeg",
     "url": "https://www.cheriefm.fr/",
     "cros": false,
-    "stream": "https://scdn.nrjaudio.fm/adwz2/fr/30201/mp3_128.mp3?origine=ecouterradioenligne",
+    "stream": "https://streaming.nrjaudio.fm/ouuku85n3nje?origine=ecouterradioenligne",
     "features": "/img/europe/france/cherie.png",
-    "schedule": "https://api.webrad.io/data/playlist/37/cherie?time="
+    "schedule": "https://api.webrad.io/data/playlist/37/cherie?time=",
+    "streams": [
+      {
+        "url": "https://streaming.nrjaudio.fm/ouuku85n3nje?origine=ecouterradioenligne",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://scdn.nrjaudio.fm/adwz2/fr/30201/mp3_128.mp3?origine=ecouterradioenligne",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "91.7 FM"
   },
   "france-info": {
     "title": "France Info France",
@@ -374,5 +413,15 @@
     "stream": "https://radiosalam.ice.infomaniak.ch/radiosalam-128.mp3",
     "features": "/img/europe/france/salam-lyon.png",
     "schedule": "https://api.webrad.io/data/playlist/37/salam-lyon?time="
+  },
+  "soleil-nancy": {
+    "title": "Radio Soleil (Nancy)",
+    "type": "audio/aac",
+    "signal": "97.9 FM",
+    "url": "https://radiosoleil.bilsimaging.com/",
+    "cros": false,
+    "stream": "https://radiosoleil.ice.infomaniak.ch/radiosoleil-128.mp3",
+    "features": "/img/europe/france/soleil-nancy.png",
+    "source": "instant-audio"
   }
 }

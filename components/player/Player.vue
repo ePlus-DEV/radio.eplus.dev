@@ -77,6 +77,9 @@
             <UButton color="neutral" variant="soft" size="xs" icon="i-lucide-radio-tower" :aria-label="$t('player.source')" class="hidden max-w-36 cursor-pointer truncate rounded-full lg:inline-flex">{{ activeSourceName }}</UButton>
           </UDropdownMenu>
           <UButton v-else color="neutral" variant="soft" size="xs" icon="i-lucide-radio-tower" :aria-label="$t('player.source')" class="hidden max-w-36 truncate rounded-full lg:inline-flex">{{ activeSourceName }}</UButton>
+          <UDropdownMenu v-if="hasQualityControl" :items="qualityMenuItems" :content="{ align: 'end', side: 'top' }" :modal="false" :ui="{ content: 'w-64' }">
+            <UButton color="neutral" :variant="preferences.streamQuality === 'data-saver' ? 'soft' : 'ghost'" size="xs" icon="i-lucide-gauge" :aria-label="$t('listener_settings.stream_quality')" class="hidden max-w-32 cursor-pointer truncate rounded-full lg:inline-flex">{{ qualityShortLabel }}</UButton>
+          </UDropdownMenu>
           <UButton color="neutral" variant="ghost" size="sm" class="cursor-pointer rounded-full" :icon="muted || volume === 0 ? 'i-lucide-volume-x' : 'i-lucide-volume-2'" :aria-label="muted || volume === 0 ? $t('player.unmute') : $t('player.mute')" @click="toggleMute" />
           <input type="range" min="0" max="1" step="0.01" :value="muted ? 0 : volume" @input="onVolumeInput" :aria-label="$t('player.volume')" class="radio-volume hidden h-1 w-20 cursor-pointer appearance-none rounded-full bg-[var(--radio-track)] md:block xl:w-24" />
           <UButton v-if="lyricsAvailable" color="neutral" variant="ghost" size="sm" icon="i-lucide-mic-vocal" class="cursor-pointer rounded-full" :aria-label="$t('panel.lyric')" @click="$emit('open-lyrics')" />
@@ -174,7 +177,7 @@
   </USlideover>
   <UModal v-model:open="nowPlayingOpen" fullscreen :title="$t('redesign.now_playing')" :ui="{ content: 'bg-[var(--radio-page-bg)]' }" @after:leave="finishPlayerAction">
     <template #content>
-      <PlayerNowPlaying :health="health" :online="online" :report-url="reportUrl" :report-email-url="reportEmailUrl" :station-path="customStation ? '' : stationUrl" :title="nowPlayingTitle" :artist="nowPlayingArtist" :artwork="nowPlayingArtwork" :station-name="streamName" :status="playerStatus" :playing="playing" :waiting="waiting" :playable="canStartPlayback" :favorite="favoriteActive" :favorite-enabled="!customStation" :error="streamError" :can-navigate="canNavigateStations" :previous-label="previousStationLabel" :next-label="nextStationLabel" :sleep-remaining="sleepRemaining" :sleep-items="sleepMenuItems" :source-items="sourceMenuItems" :diagnostics="recoveryDiagnostics" :lyrics-available="lyricsAvailable" :next-title="song?.nextMedia?.title" :next-artist="song?.nextMedia?.artists" :next-station-title="nextStation?.title" @close="nowPlayingOpen = false" @favorite="toggleFavorite" @previous="navigateStation(-1)" @next="navigateStation(1)" @toggle="playing || waiting ? onPause() : onPlay()" @retry="retryCurrentSource" @queue="deferPlayerAction('queue')" @lyrics="deferPlayerAction('lyrics')" />
+      <PlayerNowPlaying :health="health" :online="online" :report-url="reportUrl" :report-email-url="reportEmailUrl" :station-path="customStation ? '' : stationUrl" :title="nowPlayingTitle" :artist="nowPlayingArtist" :artwork="nowPlayingArtwork" :station-name="streamName" :status="playerStatus" :playing="playing" :waiting="waiting" :playable="canStartPlayback" :favorite="favoriteActive" :favorite-enabled="!customStation" :error="streamError" :can-navigate="canNavigateStations" :previous-label="previousStationLabel" :next-label="nextStationLabel" :sleep-remaining="sleepRemaining" :sleep-items="sleepMenuItems" :source-items="sourceMenuItems" :quality-items="hasQualityControl ? qualityMenuItems : []" :quality-label="qualityShortLabel" :diagnostics="recoveryDiagnostics" :lyrics-available="lyricsAvailable" :next-title="song?.nextMedia?.title" :next-artist="song?.nextMedia?.artists" :next-station-title="nextStation?.title" @close="nowPlayingOpen = false" @favorite="toggleFavorite" @previous="navigateStation(-1)" @next="navigateStation(1)" @toggle="playing || waiting ? onPause() : onPlay()" @retry="retryCurrentSource" @queue="deferPlayerAction('queue')" @lyrics="deferPlayerAction('lyrics')" />
     </template>
   </UModal>
 </template>
@@ -188,6 +191,7 @@ import { createListeningDurationClock, shouldResumeListeningAfterRestore } from 
 import { usePlaybackStore } from "~/stores/playback";
 import { useListenerPreferencesStore } from "~/stores/listenerPreferences";
 import { shouldReconnectToLive, safeLiveSyncPosition } from "~/utils/listener-preferences.mjs";
+import { hasVerifiedQualityOptions, rankPlaybackSourcesByQuality, selectHlsAdaptivePlan } from "~/utils/station-quality.mjs";
 import { usesSystemVolumeControls } from "~/utils/mobile-volume.mjs";
 import type { RadioSource, RadioStationOption } from "~/types/radio";
 import {
@@ -207,6 +211,15 @@ import { resolvePlaylistSource } from "~/utils/radio-playlist.mjs";
 import { resolveLiveTrack } from "~/utils/live-track.mjs";
 import { readPlayerStorage, writePlayerStorage } from "~/utils/player-storage.mjs";
 import { createTimedHlsTrackBuffer, extractNativeHlsId3Track } from "~/utils/hls-song-metadata.mjs";
+import {
+  buildRecoveryDiagnostics,
+  formatSourceFormat,
+  formatSourceHost,
+  formatSourceName,
+  isHlsSource as detectHlsSource,
+} from "~/utils/player-source-metadata.mjs";
+import { createConnectClock } from "~/utils/player-timers.mjs";
+import { bindPlayerGlobalListeners } from "~/utils/player-global-listeners.mjs";
 
 interface CurrentMedia {
   title: string;
@@ -365,30 +378,19 @@ const userPaused = ref(true);
 const attemptCount = ref(0);
 const connectStartedAt = ref<number | null>(null);
 const slowConnecting = ref(false);
-let connectSlowTimer: ReturnType<typeof setTimeout> | null = null;
 let extensionsUsed = 0;
-const clearConnectClock = (): void => {
-  connectStartedAt.value = null;
-  slowConnecting.value = false;
-  if (connectSlowTimer) {
-    clearTimeout(connectSlowTimer);
-    connectSlowTimer = null;
-  }
-};
-const startConnectClock = (): void => {
-  if (connectStartedAt.value !== null) return;
-  connectStartedAt.value = Date.now();
-  if (connectSlowTimer) {
-    clearTimeout(connectSlowTimer);
-    connectSlowTimer = null;
-  }
-  connectSlowTimer = setTimeout(() => {
-    connectSlowTimer = null;
-    if (connectStartedAt.value !== null && waiting.value) {
-      slowConnecting.value = true;
-    }
-  }, CONNECTING_SLOW_AFTER_MS);
-};
+const connectClock = createConnectClock({
+  slowAfterMs: CONNECTING_SLOW_AFTER_MS,
+  onStart: (startedAt) => { connectStartedAt.value = startedAt; },
+  onSlow: () => { slowConnecting.value = true; },
+  onClear: () => {
+    connectStartedAt.value = null;
+    slowConnecting.value = false;
+  },
+  isWaiting: () => waiting.value,
+});
+const clearConnectClock = (): void => { connectClock.clear(); };
+const startConnectClock = (): void => { connectClock.start(); };
 const AUDIO_PREFERENCES_KEY = "radio:audio-preferences:v1";
 const volume = ref(1);
 const muted = ref(false);
@@ -429,17 +431,23 @@ const RECONNECT_BASE_DELAY = 1200;
 let hlsNetworkRecoveryCount = 0;
 let hlsMediaRecoveryCount = 0;
 
+const hlsLevelBitrates = ref<Array<{ bitrate?: number }>>([]);
 const sourceList = computed<RadioSource[]>(() => {
   const candidates =
     Array.isArray(props.streamUrls) && props.streamUrls.length
       ? props.streamUrls
       : [props.streamUrl];
 
-  return buildPlaybackSources(
+  const ordered = rankPlaybackSourcesByQuality(
     candidates.filter(
       (source): source is RadioSource =>
         Boolean(source && String(source.src || "").trim()),
     ),
+    preferences.streamQuality,
+  ) as RadioSource[];
+
+  return buildPlaybackSources(
+    ordered,
     runtimeConfig.public.corsServer,
   ) as RadioSource[];
 });
@@ -457,67 +465,63 @@ const canResolveCountryStation = computed(() => !hasPlayableSource.value
   && playback.station?.url === props.stationUrl);
 const canStartPlayback = computed(() => hasPlayableSource.value || canResolveCountryStation.value || (canRequestGlobalStream.value && !resolvingGlobalSelection.value));
 
-const sourceName = (source: RadioSource, index: number): string => {
-  if (source.label?.trim()) return source.label.trim();
+const sourceName = (source: RadioSource, index: number): string =>
+  formatSourceName(source, index, t);
 
-  const sourceKey = String(source.source || "").trim().toLowerCase();
-  if (sourceKey === "primary" || index === 0) return t('player.primary_source');
-  if (sourceKey.includes("alternative")) return t('player.alternative_source');
-  if (sourceKey) {
-    return sourceKey
-      .split(/[-_]/g)
-      .filter(Boolean)
-      .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
-      .join(" ");
-  }
+const sourceFormat = (source: RadioSource): string =>
+  formatSourceFormat(source, t);
 
-  return t('player.source_number', { number: index + 1 });
-};
+const sourceHost = (source: RadioSource): string =>
+  formatSourceHost(source, t);
 
-const sourceFormat = (source: RadioSource): string => {
-  const type = String(source.type || "").toLowerCase();
-  const src = source.src.toLowerCase();
-
-  if (type.includes("mpegurl") || /\.m3u8(?:$|[?#])/i.test(src)) return "HLS";
-  if (type.includes("aac") || /\.aac(?:$|[?#])/i.test(src)) return "AAC";
-  if (type.includes("ogg") || /\.ogg(?:$|[?#])/i.test(src)) return "OGG";
-  if (type.includes("opus") || /\.opus(?:$|[?#])/i.test(src)) return "OPUS";
-  if (type.includes("mpeg") || /\.mp3(?:$|[?#])/i.test(src)) return "MP3";
-  if (/\.pls(?:$|[?#])/i.test(src)) return "PLS";
-  if (/\.m3u(?:$|[?#])/i.test(src)) return "M3U";
-
-  return t('player.stream_format');
-};
-
-const sourceHost = (source: RadioSource): string => {
-  try {
-    return new URL(source.src).hostname.replace(/^www\./, "");
-  } catch {
-    return source.proxied ? t('player.proxy') : t('player.direct');
-  }
-};
-
-const recoveryDiagnostics = computed(() => ({
-  sourceIndex: sourceList.value.length ? activeSourceIndex.value + 1 : 0,
-  sourceCount: sourceList.value.length,
-  sourceLabel: sourceList.value[activeSourceIndex.value]
-    ? sourceName(sourceList.value[activeSourceIndex.value], activeSourceIndex.value)
-    : '',
-  retryAttempt: Math.min(attemptCount.value, MAX_STREAM_ATTEMPTS),
+const recoveryDiagnostics = computed(() => buildRecoveryDiagnostics({
+  sourceList: sourceList.value,
+  activeSourceIndex: activeSourceIndex.value,
+  attemptCount: Math.min(attemptCount.value, MAX_STREAM_ATTEMPTS),
   maxAttempts: MAX_STREAM_ATTEMPTS,
   failureReason: sourceFailureReason.value,
-  lastPlayedAt: lastSourcePlaybackAt.value
-    ? new Intl.DateTimeFormat(locale.value, { hour: '2-digit', minute: '2-digit' }).format(lastSourcePlaybackAt.value)
-    : '',
+  lastPlayedAt: lastSourcePlaybackAt.value,
+  locale: locale.value,
+  t,
 }));
 
-const sourceMenuItems = computed(() => sourceList.value.map((source, index) => ({
-  label: `${index + 1}. ${sourceName(source, index)} · ${sourceFormat(source)}`,
-  description: source.proxied ? t('player.proxy') : sourceHost(source),
-  type: 'checkbox' as const,
-  checked: index === activeSourceIndex.value,
-  onSelect: () => selectSource(index),
-})));
+const sourceMenuItems = computed(() => sourceList.value.map((source, index) => {
+  const host = source.proxied ? t('player.proxy') : sourceHost(source);
+  return {
+    label: `${index + 1}. ${sourceName(source, index)} · ${sourceFormat(source)}`,
+    description: source.bitrateKbps ? `${host} · ${t('station_technical.kbps', { count: source.bitrateKbps })}` : host,
+    type: 'checkbox' as const,
+    checked: index === activeSourceIndex.value,
+    onSelect: () => selectSource(index),
+  };
+}));
+
+const hasQualityControl = computed(() => hasVerifiedQualityOptions(sourceList.value, hlsLevelBitrates.value));
+const qualityShortLabel = computed(() => {
+  if (preferences.streamQuality === 'data-saver') return t('listener_settings.quality_short_saver');
+  if (preferences.streamQuality === 'highest') return t('listener_settings.quality_short_highest');
+  return t('listener_settings.quality_short_auto');
+});
+const qualityMenuItems = computed(() => [
+  {
+    label: t('listener_settings.quality_auto'),
+    type: 'checkbox' as const,
+    checked: preferences.streamQuality === 'auto',
+    onSelect: () => preferences.setStreamQuality('auto'),
+  },
+  {
+    label: t('listener_settings.quality_data_saver'),
+    type: 'checkbox' as const,
+    checked: preferences.streamQuality === 'data-saver',
+    onSelect: () => preferences.setStreamQuality('data-saver'),
+  },
+  {
+    label: t('listener_settings.quality_highest'),
+    type: 'checkbox' as const,
+    checked: preferences.streamQuality === 'highest',
+    onSelect: () => preferences.setStreamQuality('highest'),
+  },
+]);
 
 const activeSourceName = computed(() =>
   sourceName(
@@ -588,14 +592,7 @@ const nowPlayingArtwork = computed(() => {
     props.thumb;
 });
 
-const isHlsSource = (source: RadioSource): boolean => {
-  const type = String(source.type || "").toLowerCase();
-  return (
-    /\.m3u8(?:$|[?#])/i.test(source.src) ||
-    type.includes("mpegurl") ||
-    type.includes("m3u8")
-  );
-};
+const isHlsSource = (source: RadioSource): boolean => detectHlsSource(source);
 
 // hls.js stays lazy. Clear only rejected imports; the source watchdog
 // remains responsible for the bounded playback retry budget.
@@ -603,6 +600,7 @@ const ensureHls = createRetryableHlsLoader(() => import("hls.js"));
 
 const destroyHls = (): void => {
   hlsSongBuffer.clear();
+  hlsLevelBitrates.value = [];
   detachNativeHlsMetadata?.();
   detachNativeHlsMetadata = null;
   if (!hlsInstance) return;
@@ -654,6 +652,10 @@ const tryPlay = async (): Promise<void> => {
     clearFallbackProbeTimer();
     return;
   }
+  if (!online.value) {
+    waiting.value = false;
+    return;
+  }
   const version = sourceVersion;
   const request = ++playVersion;
 
@@ -703,7 +705,7 @@ const tryPlay = async (): Promise<void> => {
     ) {
       if (!preferences.autoReconnect) { stopPlaybackFailure(); return; }
       pendingAutoPlay.value = true;
-      waiting.value = true;
+      waiting.value = online.value;
       startFallbackProbe();
       return;
     }
@@ -715,6 +717,10 @@ const tryPlay = async (): Promise<void> => {
 };
 
 const startFallbackProbe = (): void => {
+  if (!online.value) {
+    waiting.value = false;
+    return;
+  }
   // Repeated waiting/canplay events must not extend a silent attempt forever.
   if (fallbackProbeTimer || userPaused.value || !online.value || !sourceList.value.length) return;
 
@@ -866,8 +872,25 @@ const configureHlsSource = async (
     hlsInstance.loadSource(source.src);
   });
 
+  const applyHlsQualityCap = (): void => {
+    if (!hlsInstance) return;
+    const plan = selectHlsAdaptivePlan(hlsInstance.levels, preferences.streamQuality);
+    if (!plan.multiLevel) return;
+    hlsInstance.autoLevelCapping = plan.autoLevelCapping;
+    if (plan.nextLevel >= 0 && hlsInstance.nextLevel !== plan.nextLevel) {
+      hlsInstance.nextLevel = plan.nextLevel;
+    } else if (preferences.streamQuality === 'auto' && hlsInstance.nextLevel !== -1) {
+      hlsInstance.nextLevel = -1;
+    }
+  };
+
   hlsInstance.on(Hls.Events.MANIFEST_PARSED, () => {
     if (version !== sourceVersion) return;
+
+    hlsLevelBitrates.value = Array.isArray(hlsInstance?.levels)
+      ? hlsInstance.levels.map((level: any) => ({ bitrate: Number(level?.bitrate) || 0 }))
+      : [];
+    applyHlsQualityCap();
 
     clearReconnectTimer();
     streamError.value = false;
@@ -886,6 +909,11 @@ const configureHlsSource = async (
 
     waiting.value = false;
     playing.value = false;
+
+    if (!online.value) {
+      clearFallbackProbeTimer();
+      return;
+    }
 
     if (
       data.type === Hls.ErrorTypes.NETWORK_ERROR &&
@@ -980,15 +1008,16 @@ const applySource = async (
   streamError.value = false;
   playing.value = false;
   pendingAutoPlay.value = autoplay && !userPaused.value;
-  waiting.value = autoplay && !userPaused.value;
+  waiting.value = autoplay && !userPaused.value && online.value;
 
   extensionsUsed = 0;
   clearReconnectTimer();
   clearFallbackProbeTimer();
   clearStablePlaybackTimer();
+  destroyHls();
   // Start before playlist fetch / HLS manifest parsing so every candidate
   // (including a single or last source) has an upper bound on silence.
-  if (pendingAutoPlay.value) startConnectClock();
+  if (pendingAutoPlay.value && online.value) startConnectClock();
   if (pendingAutoPlay.value) startFallbackProbe();
 
   try {
@@ -1037,7 +1066,12 @@ const advanceFallbackSource = (): boolean => {
 };
 
 const scheduleReconnect = (): void => {
-  if (!online.value || userPaused.value || reconnectTimer) return;
+  if (!online.value) {
+    waiting.value = false;
+    clearFallbackProbeTimer();
+    return;
+  }
+  if (userPaused.value || reconnectTimer) return;
   if (!preferences.autoReconnect) { stopPlaybackFailure(); return; }
 
   clearFallbackProbeTimer();
@@ -1076,6 +1110,13 @@ const onPlay = async (): Promise<void> => {
   userPaused.value = false;
   streamError.value = false;
   pendingAutoPlay.value = true;
+
+  if (!online.value) {
+    waiting.value = false;
+    clearConnectClock();
+    clearFallbackProbeTimer();
+    return;
+  }
 
   if (activeResolvedSrc && mediaElement.value) {
     if (shouldReconnectToLive({
@@ -1247,6 +1288,7 @@ const onVolumeInput = (event: Event): void => {
 
   const target = event.target as HTMLInputElement;
   const nextVolume = Math.max(0, Math.min(1, Number(target.value)));
+  if (!Number.isFinite(nextVolume)) return;
   media.volume = nextVolume;
 
   if (nextVolume > 0 && media.muted) {
@@ -1506,16 +1548,26 @@ const restoreListeningAfterPageShow = (event: PageTransitionEvent): void => {
   syncDurationClock();
 };
 
+let detachGlobalListeners: (() => void) | null = null;
+const unbindGlobalListeners = (): void => {
+  detachGlobalListeners?.();
+  detachGlobalListeners = null;
+};
+
 onMounted(() => {
   preferences.hydrate();
   listeningDuration.hydrate();
   // The listening-duration clock starts only after real media playback.
   // It continues checkpointing actual background audio without a page-visibility gate.
-  window.addEventListener('pagehide', stopListeningDuration);
-  window.addEventListener('pageshow', restoreListeningAfterPageShow);
-  window.addEventListener('radio:listening-duration-reset', resetListeningTracking);
-  document.addEventListener("visibilitychange", checkSleepDeadline);
-  window.addEventListener("pageshow", checkSleepDeadline);
+  unbindGlobalListeners();
+  detachGlobalListeners = bindPlayerGlobalListeners(window, document, {
+    stopListeningDuration,
+    restoreListeningAfterPageShow,
+    resetListeningTracking,
+    checkSleepDeadline,
+    updateViewport,
+    updateOnlineStatus,
+  });
   playerCompact.value = readPlayerStorage('radio:player-compact') === '1';
   playerMini.value = readPlayerStorage('radio:player-mini') === '1';
   playback.queueOpen = readPlayerStorage(PLAYER_QUEUE_OPEN_KEY) === '1' && !playerMini.value;
@@ -1526,7 +1578,6 @@ onMounted(() => {
   }
 
   updateViewport();
-  window.addEventListener("resize", updateViewport);
   online.value = navigator.onLine;
 
   // Restore before binding volumechange so partial restoration cannot overwrite preferences.
@@ -1560,19 +1611,12 @@ onMounted(() => {
   if (autoPlayEnabled && hasPlayableSource.value) {
     void applySource(0, true);
   }
-
-  window.addEventListener("online", updateOnlineStatus);
-  window.addEventListener("offline", updateOnlineStatus);
 });
 
 onUnmounted(() => {
   stopListeningDuration();
-  window.removeEventListener('pagehide', stopListeningDuration);
-  window.removeEventListener('pageshow', restoreListeningAfterPageShow);
-  window.removeEventListener('radio:listening-duration-reset', resetListeningTracking);
   sleepTimer.cancel();
-  document.removeEventListener("visibilitychange", checkSleepDeadline);
-  window.removeEventListener("pageshow", checkSleepDeadline);
+  unbindGlobalListeners();
   radioMediaSession.dispose();
   sourceVersion += 1;
   clearConnectClock();
@@ -1581,11 +1625,6 @@ onUnmounted(() => {
   clearStablePlaybackTimer();
   unbindMediaEvents();
   destroyHls();
-
-
-  window.removeEventListener("resize", updateViewport);
-  window.removeEventListener("online", updateOnlineStatus);
-  window.removeEventListener("offline", updateOnlineStatus);
 });
 const siteAssetUrl = useSiteAssetUrl();
 </script>

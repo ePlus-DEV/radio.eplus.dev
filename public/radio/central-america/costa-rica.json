@@ -32,8 +32,21 @@
     "type": "application/x-mpegURL",
     "url": "https://www.exacr.com",
     "cros": false,
-    "stream": "https://d3karhducaqetz.cloudfront.net/exa.m3u8",
-    "features": "/img/central-america/costa-rica/exa-fm-online.png"
+    "stream": "https://ddycmnicl95kp.cloudfront.net/live/sti4m7a9gb3m/master.m3u8",
+    "features": "/img/central-america/costa-rica/exa-fm-online.png",
+    "streams": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/sti4m7a9gb3m/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://d3karhducaqetz.cloudfront.net/exa.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "102.7 FM"
   },
   "radio-columbia": {
     "title": "Radio Columbia (San José)",
@@ -49,8 +62,21 @@
     "type": "application/x-mpegURL",
     "url": "https://www.monumental.co.cr",
     "cros": false,
-    "stream": "https://dq36dvgzsdppg.cloudfront.net/monumental.m3u8",
-    "features": "/img/central-america/costa-rica/radio-monumental.png"
+    "stream": "https://ddycmnicl95kp.cloudfront.net/live/zbzsy31mnb4q/master.m3u8",
+    "features": "/img/central-america/costa-rica/radio-monumental.png",
+    "streams": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/zbzsy31mnb4q/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://dq36dvgzsdppg.cloudfront.net/monumental.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "93.5 FM"
   },
   "fides-san-jose": {
     "title": "Radio Fides (San José)",
@@ -75,26 +101,70 @@
     "type": "application/x-mpegURL",
     "url": "https://www.lamejor.co.cr/",
     "cros": false,
-    "stream": "https://d1omaux5g7ow4v.cloudfront.net/lamejor.m3u8",
+    "stream": "https://ddycmnicl95kp.cloudfront.net/live/7tkjz1kikav2/master.m3u8",
     "features": "/img/central-america/costa-rica/la-mejor-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/27/la-mejor-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/27/la-mejor-fm?time=",
+    "streams": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/7tkjz1kikav2/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://d1omaux5g7ow4v.cloudfront.net/lamejor.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "99.1 FM"
   },
   "radio-omega-estereo": {
     "title": "Radio Omega",
-    "type": "audio/x-mpegurl",
+    "type": "audio/aac",
     "url": "http://www.radioomega.fm/",
-    "cros": true,
-    "stream": "https://d1omaux5g7ow4v.cloudfront.net/lamejor.m3u8",
+    "cros": false,
+    "stream": "https://centova.hostingtico.com:7008/stream/1/",
     "features": "/img/central-america/costa-rica/radio-omega-estereo.png",
-    "schedule": "https://api.webrad.io/data/playlist/27/radio-omega-estereo?time="
+    "schedule": "https://api.webrad.io/data/playlist/27/radio-omega-estereo?time=",
+    "streams": [
+      {
+        "url": "https://centova.hostingtico.com:7008/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://centova.hostingtico.com:9932/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://d1omaux5g7ow4v.cloudfront.net/lamejor.m3u8",
+        "type": "audio/x-mpegurl",
+        "cros": true
+      }
+    ],
+    "signal": "105.1 FM"
   },
   "zeta-fm": {
     "title": "Zeta FM (San José)",
     "type": "application/x-mpegURL",
     "url": "https://www.zetafmcr.com/",
     "cros": false,
-    "stream": "https://d2xc4ph8b44oek.cloudfront.net/zfm.m3u8",
-    "features": "/img/central-america/costa-rica/zeta-fm.png"
+    "stream": "https://ddycmnicl95kp.cloudfront.net/live/g8hyucsfmkh9/master.m3u8",
+    "features": "/img/central-america/costa-rica/zeta-fm.png",
+    "streams": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/g8hyucsfmkh9/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://d2xc4ph8b44oek.cloudfront.net/zfm.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "95.1 FM"
   },
   "vox-fm-105-5": {
     "title": "VOX FM",
@@ -118,10 +188,23 @@
     "title": "Radio Hit (San José)",
     "type": "audio/mpeg",
     "url": "https://1047hit.com/",
-    "cros": true,
-    "stream": "http://streams.y2kwebs.com:9310/stream/1/",
+    "cros": false,
+    "stream": "https://live.turadio.stream:7004/stream/1/",
     "features": "/img/central-america/costa-rica/hit.png",
-    "schedule": "https://api.webrad.io/data/playlist/27/hit?time="
+    "schedule": "https://api.webrad.io/data/playlist/27/hit?time=",
+    "streams": [
+      {
+        "url": "https://live.turadio.stream:7004/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://streams.y2kwebs.com:9310/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "104.7 FM"
   },
   "uncion-san-jose": {
     "title": "Radio Unción (San José)",
@@ -137,25 +220,69 @@
     "type": "application/x-mpegURL",
     "url": "https://www.bestfm.co.cr/",
     "cros": false,
-    "stream": "https://d2bvq5yazcohix.cloudfront.net/bestfm.m3u8",
-    "features": "/img/central-america/costa-rica/best-fm.png"
+    "stream": "https://ddycmnicl95kp.cloudfront.net/live/rxexk8vkksd5/master.m3u8",
+    "features": "/img/central-america/costa-rica/best-fm.png",
+    "streams": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/rxexk8vkksd5/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://d2bvq5yazcohix.cloudfront.net/bestfm.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "103.5 FM"
   },
   "caribe": {
     "title": "Faro del Caribe",
     "type": "audio/mpeg",
     "url": "https://www.farodelcaribe.org",
-    "cros": true,
-    "stream": "http://unoredradio.com:9768/;stream.mp3_",
+    "cros": false,
+    "stream": "https://sp.unoredcdn.net:8032/stream/1/",
     "features": "/img/central-america/costa-rica/caribe.png",
-    "schedule": "https://api.webrad.io/data/playlist/27/caribe?time="
+    "schedule": "https://api.webrad.io/data/playlist/27/caribe?time=",
+    "streams": [
+      {
+        "url": "https://sp.unoredcdn.net:8032/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://sp.unoredcdn.net/8032/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://unoredradio.com:9768/;stream.mp3_",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "97.1 FM"
   },
   "radio-reloj": {
     "title": "Momentos Reloj (San José)",
     "type": "application/x-mpegURL",
     "url": "https://www.momentosreloj.co.cr/",
     "cros": false,
-    "stream": "https://d1v9ov91qzrvmy.cloudfront.net/momentosreloj.m3u8",
-    "features": "/img/central-america/costa-rica/radio-reloj.png"
+    "stream": "https://ddycmnicl95kp.cloudfront.net/live/bvc7sfhf1o5g/master.m3u8",
+    "features": "/img/central-america/costa-rica/radio-reloj.png",
+    "streams": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/bvc7sfhf1o5g/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://d1v9ov91qzrvmy.cloudfront.net/momentosreloj.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "94.3 FM"
   },
   "los-40-costa-rica": {
     "title": "Los 40",
@@ -188,10 +315,23 @@
     "title": "Sinfonola",
     "type": "audio/mpeg",
     "url": "https://radiosinfonola.com/",
-    "cros": true,
-    "stream": "http://streams.y2kwebs.com:9972/stream/1/",
+    "cros": false,
+    "stream": "https://live.turadio.stream:7006/stream/1/",
     "features": "/img/central-america/costa-rica/sinfonola.png",
-    "schedule": "https://api.webrad.io/data/playlist/27/sinfonola?time="
+    "schedule": "https://api.webrad.io/data/playlist/27/sinfonola?time=",
+    "streams": [
+      {
+        "url": "https://live.turadio.stream:7006/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://streams.y2kwebs.com:9972/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "90.3 FM"
   },
   "maria-am-san-jose": {
     "title": "Radio María (San José)",
@@ -231,11 +371,24 @@
   },
   "nuevecinconueve": {
     "title": "Radio 959",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "url": "http://nuevecinconueve.com/959/",
     "cros": false,
-    "stream": "https://streannlivepuravida.cachefly.net/puravida4/puravida4/playlist.m3u8",
-    "features": "/img/central-america/costa-rica/nuevecinconueve.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_959AAC_SC",
+    "features": "/img/central-america/costa-rica/nuevecinconueve.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_959AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://streannlivepuravida.cachefly.net/puravida4/puravida4/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "95.9 FM"
   },
   "life-san-jose": {
     "title": "Life (San José)",
@@ -316,21 +469,52 @@
   },
   "radio-disney-costa-rica": {
     "title": "Radio Disney (San José)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://radiodisney.disneylatino.com/costa-rica",
-    "cros": true,
-    "stream": "https://ic.streann.com/disneycostarica",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_CRI_SJ_ADP_SC",
     "features": "/img/central-america/costa-rica/radio-disney-costa-rica.png",
-    "schedule": "https://api.webrad.io/data/playlist/27/radio-disney-costa-rica?time="
+    "schedule": "https://api.webrad.io/data/playlist/27/radio-disney-costa-rica?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_CRI_SJ_ADP_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://ic.streann.com/disneycostarica",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "101.1 FM"
   },
   "onda": {
     "title": "Onda Brava (Liberia)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "http://ondabravaradio.com/",
-    "cros": true,
-    "stream": "http://ca.radioboss.fm:8221/stream/1/",
+    "cros": false,
+    "stream": "https://cast4.my-control-panel.com/proxy/ondabra3/stream",
     "features": "/img/central-america/costa-rica/onda.png",
-    "schedule": "https://api.webrad.io/data/playlist/27/onda?time="
+    "schedule": "https://api.webrad.io/data/playlist/27/onda?time=",
+    "streams": [
+      {
+        "url": "https://cast4.my-control-panel.com/proxy/ondabra3/stream",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://65.109.81.84:7248/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://ca.radioboss.fm:8221/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "104.1 FM"
   },
   "lira-alajuela": {
     "title": "Radio Lira (Alajuela)",
@@ -343,10 +527,95 @@
   },
   "crc": {
     "title": "CRC Radio",
-    "type": "application/x-mpegURL",
+    "type": "audio/aac",
     "url": "https://crc891.com/",
     "cros": false,
-    "stream": "https://streannlivepuravida.cachefly.net/puravida3/puravida3/playlist.m3u8",
-    "features": "/img/central-america/costa-rica/crc.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_89_1AAC_SC",
+    "features": "/img/central-america/costa-rica/crc.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_89_1AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://streannlivepuravida.cachefly.net/puravida3/puravida3/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "89.1 FM"
+  },
+  "cientotres": {
+    "title": "103 FM",
+    "type": "audio/aac",
+    "signal": "103.1 FM",
+    "url": "https://www.crc.cr/crc103-1/",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_103_1AAC_SC",
+    "features": "/img/central-america/costa-rica/cientotres.png",
+    "source": "instant-audio"
+  },
+  "radio-azul-99-9-fm": {
+    "title": "Azul (San José)",
+    "type": "audio/aac",
+    "signal": "99.9 FM",
+    "url": "https://www.crc.cr/crc999/",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_999AAC_SC",
+    "features": "/img/central-america/costa-rica/radio-azul-99-9-fm.png",
+    "source": "instant-audio"
+  },
+  "esperanza-radio-costa-rica": {
+    "title": "Esperanza Radio Costa Rica",
+    "type": "audio/mpeg",
+    "signal": "88.7 FM",
+    "url": "https://esperanzaradio.cr/",
+    "cros": false,
+    "stream": "https://stream.esperanzacostarica.org/radio/esperanza_radio",
+    "streams": [
+      {
+        "url": "https://stream.esperanzacostarica.org/radio/esperanza_radio",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://stream.esperanzacostarica.org:8000/esperanza_radio",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/central-america/costa-rica/esperanza-radio-costa-rica.png",
+    "source": "instant-audio"
+  },
+  "extra-radio": {
+    "title": "Extra Radio",
+    "type": "application/x-mpegURL",
+    "signal": "92.3 FM",
+    "url": "https://www.diarioextra.com/extra-radio/",
+    "cros": false,
+    "stream": "https://ddycmnicl95kp.cloudfront.net/live/zq85y3hlh0zq/master.m3u8",
+    "features": "/img/central-america/costa-rica/extra-radio.png",
+    "source": "instant-audio"
+  },
+  "radio-94-7-fm": {
+    "title": "Radio 94.7 FM (San José)",
+    "type": "audio/aac",
+    "signal": "94.7 FM",
+    "url": "https://www.crc.cr/crc947/",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_947AAC_SC",
+    "features": "/img/central-america/costa-rica/radio-94-7-fm.png",
+    "source": "instant-audio"
+  },
+  "control-music": {
+    "title": "Radio Control Music",
+    "type": "audio/aac",
+    "signal": "88.2 FM",
+    "url": "https://controlmusictv506.wixsite.com/controlmusicpuerto",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/47m7nuzbrfeuv",
+    "features": "/img/central-america/costa-rica/control-music.png",
+    "source": "instant-audio"
   }
 }

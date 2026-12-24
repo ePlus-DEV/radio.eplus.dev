@@ -21,13 +21,13 @@
 
         <div class="flex items-center gap-2">
           <span class="inline-flex items-center rounded-full h-9 border-0 bg-[var(--radio-surface-soft)] px-4 text-sm font-semibold tabular-nums text-[var(--radio-text-muted)]">
-            {{ countryCount }} countries
+            {{ countryCount }} {{ t('site_pages.statistics.metrics.countries').toLocaleLowerCase() }}
           </span>
         </div>
       </div>
     </section>
 
-    <PanelRadio :chooseTheArea="area.replace('-', '_')" />
+    <PanelRadio :chooseTheArea="areaKey" />
   </div>
 </template>
 

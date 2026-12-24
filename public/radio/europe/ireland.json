@@ -92,17 +92,63 @@
     "type": "audio/mpeg",
     "url": "https://www.radiokerry.ie/",
     "cros": false,
-    "stream": "https://stream.audioxi.com/KERRY",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KERRY_SC",
     "features": "/img/europe/ireland/radio-kerry.png",
-    "schedule": "https://api.webrad.io/data/playlist/97/radio-kerry?time="
+    "schedule": "https://api.webrad.io/data/playlist/97/radio-kerry?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KERRY_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://25633.live.streamtheworld.com/RADIO_KERRY_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.audioxi.com/KERRY",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "98.0 FM"
   },
   "sunshine": {
     "title": "Sunshine",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.sunshineradio.ie/",
     "cros": false,
-    "stream": "https://stream.audioxi.com/SUN",
-    "features": "/img/europe/ireland/sunshine.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUNSHINE_106_8AAC_SC",
+    "features": "/img/europe/ireland/sunshine.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUNSHINE_106_8AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUNSHINE_106_8_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://25453.live.streamtheworld.com/SUNSHINE_106_8AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://25653.live.streamtheworld.com/SUNSHINE_106_8_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.audioxi.com/SUN",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "106.8 FM"
   },
   "spin-south-west": {
     "title": "SPIN South West",
@@ -114,12 +160,25 @@
   },
   "bay-fm": {
     "title": "Galway Bay FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://galwaybayfm.ie/",
     "cros": false,
-    "stream": "https://wg.cdn.tibus.net/galwaybay.mp3",
+    "stream": "https://gbfm.tibus.stream/stream1-aac",
     "features": "/img/europe/ireland/bay-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/97/bay-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/97/bay-fm?time=",
+    "streams": [
+      {
+        "url": "https://gbfm.tibus.stream/stream1-aac",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://wg.cdn.tibus.net/galwaybay.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "95.8 FM"
   },
   "christmas-fm": {
     "title": "Christmas FM (Dublin)",
@@ -132,28 +191,82 @@
   },
   "iradio-northwest": {
     "title": "iRadio (West & Northwest)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.iradio.ie/",
     "cros": false,
-    "stream": "https://stream.audioxi.com/IRADNW",
-    "features": "/img/europe/ireland/iradio-northwest.png"
+    "stream": "https://live-bauerie.sharp-stream.com/IRADNW",
+    "features": "/img/europe/ireland/iradio-northwest.png",
+    "streams": [
+      {
+        "url": "https://live-bauerie.sharp-stream.com/IRADNW",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stream.audioxi.com/IRADNW",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "102.1 FM"
   },
   "iradio-northeast-midlands": {
     "title": "iRadio (Northeast & Midlands)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.iradio.ie/",
     "cros": false,
-    "stream": "https://stream.audioxi.com/IRADNW",
-    "features": "/img/europe/ireland/iradio-northeast-midlands.png"
+    "stream": "https://live-bauerie.sharp-stream.com/IRADNW",
+    "features": "/img/europe/ireland/iradio-northeast-midlands.png",
+    "streams": [
+      {
+        "url": "https://live-bauerie.sharp-stream.com/IRADNW",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stream.audioxi.com/IRADNW",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "104.7 FM"
   },
   "radio-nova": {
     "title": "Radio Nova",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.nova.ie/",
     "cros": false,
-    "stream": "https://stream.audioxi.com/NOVA",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVAAAC_SC",
     "features": "/img/europe/ireland/radio-nova.png",
-    "schedule": "https://api.webrad.io/data/playlist/97/radio-nova?time="
+    "schedule": "https://api.webrad.io/data/playlist/97/radio-nova?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVAAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIONOVA_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://20133.live.streamtheworld.com/RADIONOVAAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://22733.live.streamtheworld.com/RADIONOVA_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.audioxi.com/NOVA",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "100.3 FM"
   },
   "red-fm": {
     "title": "Red FM",
@@ -168,9 +281,27 @@
     "type": "audio/mpeg",
     "url": "https://www.shannonside.ie/",
     "cros": false,
-    "stream": "https://stream.audioxi.com/SHANNONSIDE",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/SHANNONSIDE_FM_SC",
     "features": "/img/europe/ireland/radio-shannonside.png",
-    "schedule": "https://api.webrad.io/data/playlist/97/radio-shannonside?time="
+    "schedule": "https://api.webrad.io/data/playlist/97/radio-shannonside?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SHANNONSIDE_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://23543.live.streamtheworld.com/SHANNONSIDE_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.audioxi.com/SHANNONSIDE",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "104.1 FM"
   },
   "midwest-radio-fm": {
     "title": "Midwest Radio FM",
@@ -186,8 +317,26 @@
     "type": "audio/mpeg",
     "url": "https://highlandradio.com/",
     "cros": false,
-    "stream": "https://stream.audioxi.com/HIGHLAND",
-    "features": "/img/europe/ireland/highland-radio.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/HIGHLAND_RADIO_SC",
+    "features": "/img/europe/ireland/highland-radio.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/HIGHLAND_RADIO_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://25583.live.streamtheworld.com/HIGHLAND_RADIO_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.audioxi.com/HIGHLAND",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "103.3 FM"
   },
   "kfm-radio": {
     "title": "Kfm Radio",
@@ -203,16 +352,62 @@
     "type": "audio/mpeg",
     "url": "https://www.eastcoast.fm/",
     "cros": false,
-    "stream": "https://stream.audioxi.com/EASTCOAST",
-    "features": "/img/europe/ireland/east-coast-fm.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/EAST_COAST_FM_SC",
+    "features": "/img/europe/ireland/east-coast-fm.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/EAST_COAST_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://20133.live.streamtheworld.com/EAST_COAST_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.audioxi.com/EASTCOAST",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "103.0 FM"
   },
   "wlr-fm": {
     "title": "WLR FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.wlrfm.com/",
     "cros": false,
-    "stream": "https://live-bauerie.sharp-stream.com/WLRAAC",
-    "features": "/img/europe/ireland/wlr-fm.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/WLR_FMAACLC_SC",
+    "features": "/img/europe/ireland/wlr-fm.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WLR_FMAACLC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WLR_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://25683.live.streamtheworld.com/WLR_FMAACLC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://25443.live.streamtheworld.com/WLR_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://live-bauerie.sharp-stream.com/WLRAAC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "97.5 FM"
   },
   "rte-raidio-na-gaeltachta": {
     "title": "RTÉ Raidió na Gaeltachta",
@@ -233,12 +428,40 @@
   },
   "clare-fm": {
     "title": "Clare FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.clare.fm/",
     "cros": false,
-    "stream": "https://stream.audioxi.com/CLAREFMAAC",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CLARE_FMAAC_SC",
     "features": "/img/europe/ireland/clare-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/97/clare-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/97/clare-fm?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CLARE_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CLARE_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://25603.live.streamtheworld.com/CLARE_FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://25683.live.streamtheworld.com/CLARE_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.audioxi.com/CLAREFMAAC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "96.4 FM"
   },
   "live-95-fm": {
     "title": "Live 95 FM",
@@ -275,11 +498,39 @@
   },
   "south-east-radio": {
     "title": "South East Radio",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.southeastradio.ie/",
     "cros": false,
-    "stream": "https://stream.audioxi.com/SOUTHEAST",
-    "features": "/img/europe/ireland/south-east-radio.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/SOUTH_EAST_RADIOAAC_SC",
+    "features": "/img/europe/ireland/south-east-radio.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SOUTH_EAST_RADIOAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SOUTH_EAST_RADIO_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://20133.live.streamtheworld.com/SOUTH_EAST_RADIOAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://29103.live.streamtheworld.com/SOUTH_EAST_RADIO_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.audioxi.com/SOUTHEAST",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "95.6 FM"
   },
   "103-2-dublin-city-fm": {
     "title": "103.2 Dublin City FM",
@@ -304,17 +555,48 @@
     "type": "audio/mpeg",
     "url": "https://www.midlands103.com",
     "cros": false,
-    "stream": "https://n16a-eu.rcs.revma.com/tq45ca1vftzuv",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIDLANDS_103_SC",
     "features": "/img/europe/ireland/midlands.png",
-    "schedule": "https://api.webrad.io/data/playlist/97/midlands?time="
+    "schedule": "https://api.webrad.io/data/playlist/97/midlands?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIDLANDS_103_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://25653.live.streamtheworld.com/MIDLANDS_103_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://n16a-eu.rcs.revma.com/tq45ca1vftzuv",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "103.5 FM"
   },
   "deep-house-104-9": {
     "title": "DHR Cork City - Deep House Radio",
     "type": "audio/mpeg",
     "url": "https://www.deephouse-radio.com/",
     "cros": false,
-    "stream": "https://streaming.shoutcast.com/dhr",
-    "features": "/img/europe/ireland/deep-house-104-9.png"
+    "stream": "https://stream.surfernetwork.com/4adw7mhn1bzvv",
+    "features": "/img/europe/ireland/deep-house-104-9.png",
+    "streams": [
+      {
+        "url": "https://stream.surfernetwork.com/4adw7mhn1bzvv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://streaming.shoutcast.com/dhr",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "104.9 FM"
   },
   "liveireland-dublin": {
     "title": "LiveIreland (Dublin)",
@@ -327,20 +609,71 @@
   },
   "ocean-fm": {
     "title": "Ocean FM (Carrowduff)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.oceanfm.ie/",
     "cros": false,
-    "stream": "https://stream.audioxi.com/OCEANSAAC",
-    "features": "/img/europe/ireland/ocean-fm.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/OCEAN_FM_SLIGOAAC_SC",
+    "features": "/img/europe/ireland/ocean-fm.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OCEAN_FM_SLIGOAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/OCEAN_FM_SLIGO_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://25643.live.streamtheworld.com/OCEAN_FM_SLIGOAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://25443.live.streamtheworld.com/OCEAN_FM_SLIGO_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.audioxi.com/OCEANSAAC",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "102.5 FM"
   },
   "all-80s": {
     "title": "All 80s DAB",
     "type": "audio/mpeg",
     "url": "",
-    "cros": true,
-    "stream": "http://centauri.shoutca.st:8035/stream/1/",
+    "cros": false,
+    "stream": "https://all80s.radioca.st/stream/1/",
     "features": "/img/europe/ireland/all-80s.png",
-    "schedule": "https://api.webrad.io/data/playlist/97/all-80s?time="
+    "schedule": "https://api.webrad.io/data/playlist/97/all-80s?time=",
+    "streams": [
+      {
+        "url": "https://all80s.radioca.st/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://all80s.radioca.st/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://all80s.radioca.st:8016/;",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://centauri.shoutca.st:8035/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "newstalk-instant-audio": {
     "title": "Newstalk",

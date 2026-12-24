@@ -286,7 +286,13 @@
     "category": "Catégorie",
     "language": "Langue",
     "homepage": "Site web",
-    "homepage_catalog": "Lien indiqué dans le catalogue (non vérifié)"
+    "homepage_catalog": "Lien indiqué dans le catalogue (non vérifié)",
+    "verified_badge": "Flux vérifié",
+    "verified_hls": "Vérifié depuis le manifeste de lecture",
+    "verified_icy": "Vérifié depuis les en-têtes du serveur",
+    "verified_http": "Vérifié depuis la réponse audio en direct",
+    "verified_disclaimer": "Les détails mesurés reflètent la réponse du serveur à l’horodatage ci-dessus ; la disponibilité en direct peut varier.",
+    "last_checked": "Dernière vérification"
   },
   "collections": {
     "title": "Collections",
@@ -772,7 +778,16 @@
     "confirm_stats": "Effacer les statistiques ?",
     "confirm_stats_hint": "Les durées et graphiques seront supprimés. Vos favoris sont conservés.",
     "cancel": "Annuler",
-    "confirm": "Supprimer"
+    "confirm": "Supprimer",
+    "stream_quality": "Qualité du flux",
+    "stream_quality_hint": "Privilégier un flux plus léger ou de meilleure qualité sur les stations disposant de plusieurs débits vérifiés.",
+    "quality_auto": "Automatique (par défaut)",
+    "quality_data_saver": "Économie de données (débit réduit)",
+    "quality_highest": "Qualité maximale disponible",
+    "quality_short_auto": "Auto",
+    "quality_short_saver": "Éco données",
+    "quality_short_highest": "Maximale",
+    "quality_measured_note": "Disponible uniquement lorsqu’une station propose plusieurs options vérifiées ; l’économie réelle dépend du diffuseur."
   },
   "online_stats": {
     "station_all_description": "Consultez les durées d’écoute enregistrées sur cet appareil.",

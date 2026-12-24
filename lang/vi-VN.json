@@ -286,7 +286,13 @@
     "category": "Thể loại",
     "language": "Ngôn ngữ",
     "homepage": "Website",
-    "homepage_catalog": "Liên kết từ danh mục (chưa xác minh độc lập)"
+    "homepage_catalog": "Liên kết từ danh mục (chưa xác minh độc lập)",
+    "verified_badge": "Đã kiểm tra luồng",
+    "verified_hls": "Xác minh từ manifest luồng phát",
+    "verified_icy": "Xác minh từ tiêu đề máy chủ phát",
+    "verified_http": "Xác minh từ phản hồi âm thanh trực tiếp",
+    "verified_disclaimer": "Thông số đã đo phản ánh phản hồi của đài tại thời điểm kiểm tra ở trên; trạng thái phát trực tiếp có thể thay đổi.",
+    "last_checked": "Kiểm tra lần cuối"
   },
   "collections": {
     "title": "Bộ sưu tập",
@@ -772,7 +778,16 @@
     "confirm_stats": "Xóa thống kê nghe?",
     "confirm_stats_hint": "Tổng thời gian và biểu đồ nghe sẽ bị xóa. Danh sách yêu thích không thay đổi.",
     "cancel": "Hủy",
-    "confirm": "Xóa"
+    "confirm": "Xóa",
+    "stream_quality": "Chất lượng phát",
+    "stream_quality_hint": "Chọn luồng nhẹ hơn để tiết kiệm dữ liệu hoặc chất lượng cao hơn trên các đài có nhiều mức đã kiểm chứng.",
+    "quality_auto": "Tự động (mặc định)",
+    "quality_data_saver": "Tiết kiệm dữ liệu (mức thấp hơn)",
+    "quality_highest": "Chất lượng cao nhất",
+    "quality_short_auto": "Tự động",
+    "quality_short_saver": "Tiết kiệm",
+    "quality_short_highest": "Cao nhất",
+    "quality_measured_note": "Chỉ áp dụng khi đài có nhiều mức phát khác nhau đã được kiểm chứng; mức tiết kiệm thực tế tùy theo đài phát."
   },
   "online_stats": {
     "station_all_description": "Xem thời gian nghe của tất cả đài đã lưu trên thiết bị này.",

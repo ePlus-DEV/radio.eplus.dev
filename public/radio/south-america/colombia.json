@@ -191,9 +191,22 @@
     "type": "audio/mpeg",
     "url": "https://ipuc.org.co/",
     "cros": false,
-    "stream": "https://play14.tikast.com:22038/stream/1/",
+    "stream": "https://radiohd4.streaminghd.co:8190/stream",
     "features": "/img/south-america/colombia/ipuc.png",
-    "schedule": "https://api.webrad.io/data/playlist/11/ipuc?time="
+    "schedule": "https://api.webrad.io/data/playlist/11/ipuc?time=",
+    "streams": [
+      {
+        "url": "https://radiohd4.streaminghd.co:8190/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://play14.tikast.com:22038/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "paisa-estereo": {
     "title": "Paisa Estéreo",
@@ -373,5 +386,57 @@
     "stream": "https://radiolatina.info/7087/;",
     "features": "/img/south-america/colombia/vallenato.png",
     "schedule": "https://api.webrad.io/data/playlist/11/vallenato?time="
+  },
+  "deportes-rcn": {
+    "title": "Deportes RCN",
+    "type": "application/x-mpegURL",
+    "signal": "650 AM",
+    "url": "https://www.deportesrcn.com/",
+    "cros": false,
+    "stream": "https://mdstrm.com/audio/69a9e92dcc2b7cec9dcad2c3/live.m3u8",
+    "features": "/img/south-america/colombia/deportes-rcn.png",
+    "source": "instant-audio"
+  },
+  "sol-barranquilla": {
+    "title": "El Sol Barranquilla 99.1 FM",
+    "type": "application/x-mpegURL",
+    "signal": "99.1 FM",
+    "url": "https://www.elsol.com.co/",
+    "cros": false,
+    "stream": "https://mdstrm.com/audio/632cbdb5202d6801a31785b0/live.m3u8",
+    "features": "/img/south-america/colombia/sol-barranquilla.png",
+    "source": "instant-audio"
+  },
+  "la-fm-plus": {
+    "title": "La FM Plus",
+    "type": "application/x-mpegURL",
+    "signal": "96.9 FM",
+    "url": "https://lafmplus.com/?ciudad=medellin",
+    "cros": false,
+    "stream": "https://mdstrm.com/audio/632cb5dd08346a0889655d9d/live.m3u8",
+    "features": "/img/south-america/colombia/la-fm-plus.png",
+    "source": "instant-audio"
+  },
+  "voz-bogota": {
+    "title": "La Voz de Bogotá",
+    "type": "audio/mpeg",
+    "signal": "890 AM",
+    "url": "https://todelar.com/",
+    "cros": false,
+    "stream": "https://tupanel.info:2000/stream/lavozdebogota/stream/1/",
+    "streams": [
+      {
+        "url": "https://tupanel.info:2000/stream/lavozdebogota/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://tupanel.info:7002/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/south-america/colombia/voz-bogota.png",
+    "source": "instant-audio"
   }
 }

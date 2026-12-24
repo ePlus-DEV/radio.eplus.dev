@@ -5,98 +5,98 @@
       "flag": "/img/africa/flags/algeria.png",
       "data": "/assets/radio/africa/algeria.json",
       "timezone": "Africa/Algiers",
-      "station": 0
+      "station": 51
     },
     "nigeria": {
       "name": "world.africa.nigeria",
       "flag": "/img/africa/flags/nigeria.png",
       "data": "/assets/radio/africa/nigeria.json",
       "timezone": "Africa/Lagos",
-      "station": 0
+      "station": 49
     },
     "cameroon": {
       "name": "world.africa.cameroon",
       "flag": "/img/africa/flags/cameroon.png",
       "data": "/assets/radio/africa/cameroon.json",
       "timezone": "Africa/Douala",
-      "station": 0
+      "station": 13
     },
     "congo": {
       "name": "world.africa.congo",
       "flag": "/img/africa/flags/congo.png",
       "data": "/assets/radio/africa/congo.json",
       "timezone": "Africa/Brazzaville",
-      "station": 0
+      "station": 23
     },
     "cote-d-ivoire": {
       "name": "world.africa.cote_d_ivoire",
       "flag": "/img/africa/flags/cote-d-ivoire.png",
       "data": "/assets/radio/africa/cote-d-ivoire.json",
       "timezone": "Africa/Abidjan",
-      "station": 0
+      "station": 31
     },
     "egypt": {
       "name": "world.africa.egypt",
       "flag": "/img/africa/flags/egypt.png",
       "data": "/assets/radio/africa/egypt.json",
       "timezone": "Africa/Cairo",
-      "station": 0
+      "station": 35
     },
     "ghana": {
       "name": "world.africa.ghana",
       "flag": "/img/africa/flags/ghana.png",
       "data": "/assets/radio/africa/ghana.json",
       "timezone": "Africa/Accra",
-      "station": 0
+      "station": 33
     },
     "kenya": {
       "name": "world.africa.kenya",
       "flag": "/img/africa/flags/kenya.png",
       "data": "/assets/radio/africa/kenya.json",
       "timezone": "Africa/Nairobi",
-      "station": 0
+      "station": 47
     },
     "madagascar": {
       "name": "world.africa.madagascar",
       "flag": "/img/africa/flags/madagascar.png",
       "data": "/assets/radio/africa/madagascar.json",
       "timezone": "Indian/Antananarivo",
-      "station": 0
+      "station": 34
     },
     "morocco": {
       "name": "world.africa.morocco",
       "flag": "/img/africa/flags/morocco.png",
       "data": "/assets/radio/africa/morocco.json",
       "timezone": "Africa/Casablanca",
-      "station": 0
+      "station": 46
     },
     "senegal": {
       "name": "world.africa.senegal",
       "flag": "/img/africa/flags/senegal.png",
       "data": "/assets/radio/africa/senegal.json",
       "timezone": "Africa/Dakar",
-      "station": 0
+      "station": 46
     },
     "south-africa": {
       "name": "world.africa.south_africa",
       "flag": "/img/africa/flags/south-africa.png",
       "data": "/assets/radio/africa/south-africa.json",
       "timezone": "Africa/Johannesburg",
-      "station": 0
+      "station": 42
     },
     "tunisia": {
       "name": "world.africa.tunisia",
       "flag": "/img/africa/flags/tunisia.png",
       "data": "/assets/radio/africa/tunisia.json",
       "timezone": "Africa/Tunis",
-      "station": 0
+      "station": 41
     },
     "uganda": {
       "name": "world.africa.uganda",
       "flag": "/img/africa/flags/uganda.png",
       "data": "/assets/radio/africa/uganda.json",
       "timezone": "Africa/Kampala",
-      "station": 0
+      "station": 46
     }
   },
   "asia": {
@@ -105,35 +105,35 @@
       "flag": "/img/asia/flags/viet-nam.png",
       "data": "/assets/radio/asia/viet-nam.json",
       "timezone": "Asia/Ho_Chi_Minh",
-      "station": 0
+      "station": 80
     },
     "singapore": {
       "name": "world.asia.singapore",
       "flag": "/img/asia/flags/singapore.png",
       "data": "/assets/radio/asia/singapore.json",
       "timezone": "Asia/Singapore",
-      "station": 0
+      "station": 38
     },
     "korea": {
       "name": "world.asia.korea",
       "flag": "/img/asia/flags/korea.png",
       "data": "/assets/radio/asia/korea.json",
       "timezone": "Asia/Seoul",
-      "station": 0
+      "station": 48
     },
     "china": {
       "name": "world.asia.china",
       "flag": "/img/asia/flags/china.png",
       "data": "/assets/radio/asia/china.json",
       "timezone": "Asia/Shanghai",
-      "station": 0
+      "station": 46
     },
     "hong-kong": {
       "name": "world.asia.hong_kong",
       "flag": "/img/asia/flags/hong-kong.png",
       "data": "/assets/radio/asia/hong-kong.json",
       "timezone": "Asia/Hong_Kong",
-      "station": 0
+      "station": 29
     },
     "japan": {
       "name": "world.asia.japan",
@@ -147,77 +147,77 @@
       "flag": "/img/asia/flags/malaysia.png",
       "data": "/assets/radio/asia/malaysia.json",
       "timezone": "Asia/Kuala_Lumpur",
-      "station": 0
+      "station": 49
     },
     "philippines": {
       "name": "world.asia.philippines",
       "flag": "/img/asia/flags/philippines.png",
       "data": "/assets/radio/asia/philippines.json",
       "timezone": "Asia/Manila",
-      "station": 0
+      "station": 57
     },
     "indonesia": {
       "name": "world.asia.indonesia",
       "flag": "/img/asia/flags/indonesia.png",
       "data": "/assets/radio/asia/indonesia.json",
       "timezone": "Asia/Jakarta",
-      "station": 0
+      "station": 49
     },
     "thailand": {
       "name": "world.asia.thailand",
       "flag": "/img/asia/flags/thailand.png",
       "data": "/assets/radio/asia/thailand.json",
       "timezone": "Asia/Bangkok",
-      "station": 0
+      "station": 51
     },
     "bangladesh": {
       "name": "world.asia.bangladesh",
       "flag": "/img/asia/flags/bangladesh.png",
       "data": "/assets/radio/asia/bangladesh.json",
       "timezone": "Asia/Dhaka",
-      "station": 0
+      "station": 56
     },
     "pakistan": {
       "name": "world.asia.pakistan",
       "flag": "/img/asia/flags/pakistan.png",
       "data": "/assets/radio/asia/pakistan.json",
       "timezone": "Asia/Karachi",
-      "station": 0
+      "station": 49
     },
     "india": {
       "name": "world.asia.india",
       "flag": "/img/asia/flags/india.png",
       "data": "/assets/radio/asia/india.json",
       "timezone": "Asia/Kolkata",
-      "station": 0
+      "station": 53
     },
     "taiwan": {
       "name": "world.asia.taiwan",
       "flag": "/img/asia/flags/taiwan.png",
       "data": "/assets/radio/asia/taiwan.json",
       "timezone": "Asia/Taipei",
-      "station": 0
+      "station": 35
     },
     "israel": {
       "name": "world.asia.israel",
       "flag": "/img/asia/flags/israel.png",
       "data": "/assets/radio/asia/israel.json",
       "timezone": "Asia/Jerusalem",
-      "station": 0
+      "station": 45
     },
     "sri-lanka": {
       "name": "world.asia.sri_lanka",
       "flag": "/img/asia/flags/sri-lanka.png",
       "data": "/assets/radio/asia/sri-lanka.json",
       "timezone": "Asia/Colombo",
-      "station": 0
+      "station": 49
     },
     "nepal": {
       "name": "world.asia.nepal",
       "flag": "/img/asia/flags/nepal.png",
       "data": "/assets/radio/asia/nepal.json",
       "timezone": "Asia/Kathmandu",
-      "station": 0
+      "station": 52
     }
   },
   "south_america": {
@@ -356,7 +356,7 @@
       "flag": "/img/europe/flags/ukraine.png",
       "data": "/assets/radio/europe/ukraine.json",
       "timezone": "Europe/Kiev",
-      "station": 0
+      "station": 45
     },
     "russia": {
       "name": "world.europe.russia",
@@ -370,7 +370,7 @@
       "flag": "/img/europe/flags/france.png",
       "data": "/assets/radio/europe/france.json",
       "timezone": "Europe/Paris",
-      "station": 0
+      "station": 44
     },
     "greece": {
       "name": "world.europe.greece",
@@ -398,161 +398,161 @@
       "flag": "/img/europe/flags/italy.png",
       "data": "/assets/radio/europe/italy.json",
       "timezone": "Europe/Rome",
-      "station": 0
+      "station": 44
     },
     "luxembourg": {
       "name": "world.europe.luxembourg",
       "flag": "/img/europe/flags/luxembourg.png",
       "data": "/assets/radio/europe/luxembourg.json",
       "timezone": "Europe/Luxembourg",
-      "station": 53
+      "station": 55
     },
     "hungary": {
       "name": "world.europe.hungary",
       "flag": "/img/europe/flags/hungary.png",
       "data": "/assets/radio/europe/hungary.json",
       "timezone": "Europe/Budapest",
-      "station": 132
+      "station": 133
     },
     "netherlands": {
       "name": "world.europe.netherlands",
       "flag": "/img/europe/flags/netherlands.png",
       "data": "/assets/radio/europe/netherlands.json",
       "timezone": "Europe/Amsterdam",
-      "station": 0
+      "station": 44
     },
     "norway": {
       "name": "world.europe.norway",
       "flag": "/img/europe/flags/norway.png",
       "data": "/assets/radio/europe/norway.json",
       "timezone": "Europe/Oslo",
-      "station": 0
+      "station": 45
     },
     "austria": {
       "name": "world.europe.austria",
       "flag": "/img/europe/flags/austria.png",
       "data": "/assets/radio/europe/austria.json",
       "timezone": "Europe/Vienna",
-      "station": 0
+      "station": 44
     },
     "poland": {
       "name": "world.europe.poland",
       "flag": "/img/europe/flags/poland.png",
       "data": "/assets/radio/europe/poland.json",
       "timezone": "Europe/Warsaw",
-      "station": 0
+      "station": 45
     },
     "portugal": {
       "name": "world.europe.portugal",
       "flag": "/img/europe/flags/portugal.png",
       "data": "/assets/radio/europe/portugal.json",
       "timezone": "Europe/Lisbon",
-      "station": 0
+      "station": 46
     },
     "romania": {
       "name": "world.europe.romania",
       "flag": "/img/europe/flags/romania.png",
       "data": "/assets/radio/europe/romania.json",
       "timezone": "Europe/Bucharest",
-      "station": 0
+      "station": 45
     },
     "switzerland": {
       "name": "world.europe.switzerland",
       "flag": "/img/europe/flags/switzerland.png",
       "data": "/assets/radio/europe/switzerland.json",
       "timezone": "Europe/Zurich",
-      "station": 0
+      "station": 43
     },
     "slovenia": {
       "name": "world.europe.slovenia",
       "flag": "/img/europe/flags/slovenia.png",
       "data": "/assets/radio/europe/slovenia.json",
       "timezone": "Europe/Ljubljana",
-      "station": 0
+      "station": 44
     },
     "serbia": {
       "name": "world.europe.serbia",
       "flag": "/img/europe/flags/serbia.png",
       "data": "/assets/radio/europe/serbia.json",
       "timezone": "Europe/Belgrade",
-      "station": 0
+      "station": 45
     },
     "finland": {
       "name": "world.europe.finland",
       "flag": "/img/europe/flags/finland.png",
       "data": "/assets/radio/europe/finland.json",
       "timezone": "Europe/Helsinki",
-      "station": 0
+      "station": 42
     },
     "sweden": {
       "name": "world.europe.sweden",
       "flag": "/img/europe/flags/sweden.png",
       "data": "/assets/radio/europe/sweden.json",
       "timezone": "Europe/Stockholm",
-      "station": 131
+      "station": 132
     },
     "bulgaria": {
       "name": "world.europe.bulgaria",
       "flag": "/img/europe/flags/bulgaria.png",
       "data": "/assets/radio/europe/bulgaria.json",
       "timezone": "Europe/Sofia",
-      "station": 118
+      "station": 120
     },
     "belgium": {
       "name": "world.europe.belgium",
       "flag": "/img/europe/flags/belgium.png",
       "data": "/assets/radio/europe/belgium.json",
       "timezone": "Europe/Brussels",
-      "station": 0
+      "station": 45
     },
     "czechia": {
       "name": "world.europe.czechia",
       "flag": "/img/europe/flags/czechia.png",
       "data": "/assets/radio/europe/czechia.json",
       "timezone": "Europe/Prague",
-      "station": 0
+      "station": 32
     },
     "denmark": {
       "name": "world.europe.denmark",
       "flag": "/img/europe/flags/denmark.png",
       "data": "/assets/radio/europe/denmark.json",
       "timezone": "Europe/Copenhagen",
-      "station": 0
+      "station": 45
     },
     "estonia": {
       "name": "world.europe.estonia",
       "flag": "/img/europe/flags/estonia.png",
       "data": "/assets/radio/europe/estonia.json",
       "timezone": "Europe/Tallinn",
-      "station": 0
+      "station": 47
     },
     "germany": {
       "name": "world.europe.germany",
       "flag": "/img/europe/flags/germany.png",
       "data": "/assets/radio/europe/germany.json",
       "timezone": "Europe/Berlin",
-      "station": 0
+      "station": 44
     },
     "spain": {
       "name": "world.europe.spain",
       "flag": "/img/europe/flags/spain.png",
       "data": "/assets/radio/europe/spain.json",
       "timezone": "Europe/Madrid",
-      "station": 0
+      "station": 43
     },
     "latvia": {
       "name": "world.europe.latvia",
       "flag": "/img/europe/flags/latvia.png",
       "data": "/assets/radio/europe/latvia.json",
       "timezone": "Europe/Riga",
-      "station": 78
+      "station": 87
     },
     "lithuania": {
       "name": "world.europe.lithuania",
       "flag": "/img/europe/flags/lithuania.png",
       "data": "/assets/radio/europe/lithuania.json",
       "timezone": "Europe/Vilnius",
-      "station": 82
+      "station": 92
     }
   },
   "north_america": {
@@ -612,14 +612,14 @@
       "flag": "/img/oceania/flags/australia.png",
       "data": "/assets/radio/oceania/australia.json",
       "timezone": "Australia/Sydney",
-      "station": 0
+      "station": 44
     },
     "new-zealand": {
       "name": "world.oceania.new_zealand",
       "flag": "/img/oceania/flags/new-zealand.png",
       "data": "/assets/radio/oceania/new-zealand.json",
       "timezone": "Pacific/Auckland",
-      "station": 0
+      "station": 43
     }
   }
 }

@@ -74,10 +74,23 @@
     "title": "Győr Plusz",
     "type": "audio/mpeg",
     "url": "https://www.gyorplusz.hu/",
-    "cros": false,
-    "stream": "https://stream.42netmedia.com:8443/sc_gyor1",
+    "cros": true,
+    "stream": "http://stream.42netmedia.com:8000/sc_gyor1.m3u",
     "features": "/img/europe/hungary/gyor-plus.png",
-    "schedule": "https://api.webrad.io/data/playlist/139/gyor-plus?time="
+    "schedule": "https://api.webrad.io/data/playlist/139/gyor-plus?time=",
+    "streams": [
+      {
+        "url": "http://stream.42netmedia.com:8000/sc_gyor1.m3u",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://stream.42netmedia.com:8443/sc_gyor1",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "100.1 FM"
   },
   "balaton": {
     "title": "Balaton Rádió",
@@ -345,10 +358,28 @@
     "title": "Luxfunk Rádió",
     "type": "audio/mpeg",
     "url": "https://www.luxfunkradio.com/",
-    "cros": true,
-    "stream": "http://188.165.11.30:5000/luxfunkradio.mp3",
+    "cros": false,
+    "stream": "https://luxfunkbroadcast.com/proxy/luxfunkradio/stream",
     "features": "/img/europe/hungary/luxfunk.png",
-    "schedule": "https://api.webrad.io/data/playlist/139/luxfunk?time="
+    "schedule": "https://api.webrad.io/data/playlist/139/luxfunk?time=",
+    "streams": [
+      {
+        "url": "https://luxfunkbroadcast.com/proxy/luxfunkradio/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://luxfunkbroadcast.com:8004/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://188.165.11.30:5000/luxfunkradio.mp3",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "sunshine-fm": {
     "title": "Sunshine FM",
@@ -458,8 +489,8 @@
     "description": "news, talk",
     "type": "audio/mpeg",
     "url": "https://infostart.hu/",
-    "cros": true,
-    "stream": "http://stream.infostart.hu/lejatszo/index.html?sid=1",
+    "cros": false,
+    "stream": "https://stream.infostart.hu/;",
     "features": "/img/europe/hungary/inforadio.png",
     "source": "radio-browser:122f7792-6b84-11ea-b1cf-52543be04c81"
   },
@@ -1251,5 +1282,15 @@
     "stream": "https://admin.biasradio.com/listen/bias_radio/live",
     "features": "https://s3.eplus.dev/i/station-on-air.png",
     "source": "radio-browser:de6dab52-485e-4794-a7de-32e8d3e792bd"
+  },
+  "radio-1-gong": {
+    "title": "Rádió 1 Gong",
+    "type": "audio/mpeg",
+    "signal": "96.5 FM",
+    "url": "https://radio1gong.hu/",
+    "cros": false,
+    "stream": "https://icast.connectmedia.hu/5241/live.mp3",
+    "features": "/img/europe/hungary/radio-1-gong.png",
+    "source": "instant-audio"
   }
 }

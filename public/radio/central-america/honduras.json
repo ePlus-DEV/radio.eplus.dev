@@ -46,12 +46,25 @@
   },
   "radio-globo": {
     "title": "Radio Globo (Tegucigalpa)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.radioglobohonduras.com/",
     "cros": false,
-    "stream": "https://stream.radiosmundiales.com/6009/stream",
+    "stream": "https://api.condoristream.com/stream/radioglobo",
     "features": "/img/central-america/honduras/radio-globo.png",
-    "schedule": "https://api.webrad.io/data/playlist/10/radio-globo?time="
+    "schedule": "https://api.webrad.io/data/playlist/10/radio-globo?time=",
+    "streams": [
+      {
+        "url": "https://api.condoristream.com/stream/radioglobo",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stream.radiosmundiales.com/6009/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "88.5 FM"
   },
   "progreso": {
     "title": "Radio Progreso (Yoro)",
@@ -141,9 +154,27 @@
     "type": "audio/mpeg",
     "url": "https://suyapamedios.hn/",
     "cros": false,
-    "stream": "https://media.cdebs.com/8010/stream",
+    "stream": "https://streamingcwsradio30.com/8074/stream/1/",
     "features": "/img/central-america/honduras/suyapa-tegucigalpa.png",
-    "schedule": "https://api.webrad.io/data/playlist/10/suyapa-tegucigalpa?time="
+    "schedule": "https://api.webrad.io/data/playlist/10/suyapa-tegucigalpa?time=",
+    "streams": [
+      {
+        "url": "https://streamingcwsradio30.com/8074/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://streamingcwsradio30.com:8074/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://media.cdebs.com/8010/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "910 AM"
   },
   "fiel": {
     "title": "Stereo Fiel",
@@ -166,9 +197,22 @@
     "type": "audio/mpeg",
     "url": "https://radioecodigital.com/",
     "cros": false,
-    "stream": "https://creativoagencia.stream:7055/stream/1/",
+    "stream": "https://vps.radioecodigital.com/stream",
     "features": "/img/central-america/honduras/eco.png",
-    "schedule": "https://api.webrad.io/data/playlist/10/eco?time="
+    "schedule": "https://api.webrad.io/data/playlist/10/eco?time=",
+    "streams": [
+      {
+        "url": "https://vps.radioecodigital.com/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://creativoagencia.stream:7055/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "94-su-fm": {
     "title": "Su FM",
@@ -237,9 +281,22 @@
     "type": "audio/mpeg",
     "url": "https://www.lamegahn.com/",
     "cros": false,
-    "stream": "https://amixfm.com/8094/stream/1/",
+    "stream": "https://stream.zeno.fm/jvzrqahonfbtv",
     "features": "/img/central-america/honduras/la-mega-honduras.png",
-    "schedule": "https://api.webrad.io/data/playlist/10/la-mega-honduras?time="
+    "schedule": "https://api.webrad.io/data/playlist/10/la-mega-honduras?time=",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/jvzrqahonfbtv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://amixfm.com/8094/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "92.7 FM"
   },
   "estereo-centro": {
     "title": "Estéreo Centro",
@@ -269,11 +326,34 @@
   },
   "palma-tocoa": {
     "title": "Radio Stereo Palma (Tocoa)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "",
-    "cros": true,
-    "stream": "http://pad20.com:8205/vivo",
-    "features": "/img/central-america/honduras/palma-tocoa.png"
+    "cros": false,
+    "stream": "https://empresarialgt.com:8006/stream1/",
+    "features": "/img/central-america/honduras/palma-tocoa.png",
+    "streams": [
+      {
+        "url": "https://empresarialgt.com:8006/stream1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://empresarialgt.com:8006/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://empresarialgt.com:8006/stream",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "http://pad20.com:8205/vivo",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "100.1 FM"
   },
   "centro-am": {
     "title": "Radio Centro",
@@ -289,8 +369,21 @@
     "type": "audio/mpeg",
     "url": "https://stereofe.hn/",
     "cros": false,
-    "stream": "https://media.cdebs.com/8008/stream",
-    "features": "/img/central-america/honduras/fe-tegucigalpa.png"
+    "stream": "https://cdn2.castx.live:2020/stream/stereofe",
+    "features": "/img/central-america/honduras/fe-tegucigalpa.png",
+    "streams": [
+      {
+        "url": "https://cdn2.castx.live:2020/stream/stereofe",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://media.cdebs.com/8008/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "98.9 FM"
   },
   "hrn-tegucigalpa": {
     "title": "Radio HRN (Tegucigalpa)",
@@ -330,17 +423,43 @@
     "type": "audio/mpeg",
     "url": "",
     "cros": true,
-    "stream": "http://solo.alonhosting.com:8041/patio",
-    "features": "/img/central-america/honduras/patio-la-ceiba.png"
+    "stream": "http://51.89.173.53:8045/elpatio",
+    "features": "/img/central-america/honduras/patio-la-ceiba.png",
+    "streams": [
+      {
+        "url": "http://51.89.173.53:8045/elpatio",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://solo.alonhosting.com:8041/patio",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "91.5 FM"
   },
   "metro-choluteca": {
     "title": "Metro FM (Choluteca)",
     "type": "audio/mpeg",
     "url": "http://www.lametrohn.com/",
     "cros": false,
-    "stream": "https://emisoras.hn:2000/stream/metro/stream/1/",
+    "stream": "https://s.emisoras.tv:2020/stream/metro/stream/1/",
     "features": "/img/central-america/honduras/metro-choluteca.png",
-    "schedule": "https://api.webrad.io/data/playlist/10/metro-choluteca?time="
+    "schedule": "https://api.webrad.io/data/playlist/10/metro-choluteca?time=",
+    "streams": [
+      {
+        "url": "https://s.emisoras.tv:2020/stream/metro/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://emisoras.hn:2000/stream/metro/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "99.5 FM"
   },
   "estereo-clasica": {
     "title": "Estéreo Clásica",
@@ -355,10 +474,33 @@
     "title": "ABC Radio",
     "type": "audio/mpeg",
     "url": "https://www.abcradiohn.com/",
-    "cros": true,
-    "stream": "http://radio.grupoabchn.com:8000/stream/1/",
+    "cros": false,
+    "stream": "https://abcradiohn.com/listen/abc_radio/stream/1/",
     "features": "/img/central-america/honduras/abc.png",
-    "schedule": "https://api.webrad.io/data/playlist/10/abc?time="
+    "schedule": "https://api.webrad.io/data/playlist/10/abc?time=",
+    "streams": [
+      {
+        "url": "https://abcradiohn.com/listen/abc_radio/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://137.184.101.169:8000/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://137.184.101.169:8000/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://radio.grupoabchn.com:8000/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "550 AM"
   },
   "otoro": {
     "title": "Otoro Radio (Intibucá)",
@@ -367,5 +509,27 @@
     "cros": false,
     "stream": "https://stream.playerlive.info:8089/live.aac",
     "features": "/img/central-america/honduras/otoro.png"
+  },
+  "suave-fm": {
+    "title": "Suave FM",
+    "type": "audio/mpeg",
+    "signal": "102.5 FM",
+    "url": "https://emisorasunidas.hn/",
+    "cros": false,
+    "stream": "https://ice42.securenetsystems.net/SUAVE",
+    "streams": [
+      {
+        "url": "https://ice42.securenetsystems.net/SUAVE",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://ice42.securenetsystems.net:80/SUAVE",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "features": "/img/central-america/honduras/suave-fm.png",
+    "source": "instant-audio"
   }
 }

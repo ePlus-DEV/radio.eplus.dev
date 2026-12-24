@@ -61,13 +61,26 @@
   },
   "sveriges-p4": {
     "title": "Sveriges Radio P4",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://sverigesradio.se/stockholm",
     "cros": false,
-    "stream": "https://http-live.sr.se/p4stockholm-mp3-192",
+    "stream": "https://ljud1-cdn.sr.se/lc/p4sth.m3u8",
     "features": "/img/europe/sweden/sveriges-p4.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/72/sveriges-p4?time="
+    "schedule": "https://api.webrad.io/data/playlist/72/sveriges-p4?time=",
+    "streams": [
+      {
+        "url": "https://ljud1-cdn.sr.se/lc/p4sth.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://http-live.sr.se/p4stockholm-mp3-192",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "103.3 FM"
   },
   "guldkanalen": {
     "title": "Guldkanalen",
@@ -111,21 +124,47 @@
   },
   "sveriges-p3": {
     "title": "Sveriges Radio P3",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://sverigesradio.se/p3",
     "cros": false,
-    "stream": "https://http-live.sr.se/p3-mp3-192",
+    "stream": "https://ljud1-cdn.sr.se/lc/p3.m3u8",
     "features": "/img/europe/sweden/sveriges-p3.png",
-    "favorite": false
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://ljud1-cdn.sr.se/lc/p3.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://http-live.sr.se/p3-mp3-192",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "99.3 FM"
   },
   "sveriges-p1": {
     "title": "Sveriges Radio P1 FM (Stockholm)",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://sverigesradio.se/p1",
     "cros": false,
-    "stream": "https://http-live.sr.se/p1-mp3-192",
+    "stream": "https://ljud1-cdn.sr.se/lc/p1.m3u8",
     "features": "/img/europe/sweden/sveriges-p1.png",
-    "favorite": false
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://ljud1-cdn.sr.se/lc/p1.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://http-live.sr.se/p1-mp3-192",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "92.4 FM"
   },
   "gnf-103-1-goteborg": {
     "title": "GNF NU (Göteborg)",
@@ -142,10 +181,33 @@
     "type": "audio/mpeg",
     "url": "https://vinylgodis.se/",
     "cros": false,
-    "stream": "https://443-1.autopo.st/182/stream",
+    "stream": "https://s6.autopo.st/proxy/helgqkdg?mp=/stream/1/",
     "features": "/img/europe/sweden/vinyl-godis.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/72/vinyl-godis?time="
+    "schedule": "https://api.webrad.io/data/playlist/72/vinyl-godis?time=",
+    "streams": [
+      {
+        "url": "https://s6.autopo.st/proxy/helgqkdg?mp=/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://s6.autopo.st:8694/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://s6.autopo.st:8694/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://443-1.autopo.st/182/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "96.7 FM"
   },
   "guldkanalen-60-tal": {
     "title": "Guldkanalen 60-tal",
@@ -159,12 +221,25 @@
   },
   "gata-malmo": {
     "title": "P3 Din Gata (Malmo)",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://sverigesradio.se/dingata",
     "cros": false,
-    "stream": "https://http-live.sr.se/dingata-mp3-192",
+    "stream": "https://ljud1-cdn.sr.se/lc/dingata.m3u8",
     "features": "/img/europe/sweden/gata-malmo.png",
-    "favorite": false
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://ljud1-cdn.sr.se/lc/dingata.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://http-live.sr.se/dingata-mp3-192",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "100.6 FM"
   },
   "guldkanalen-80-tal": {
     "title": "Guldkanalen 80-tal",
@@ -198,12 +273,25 @@
   },
   "sveriges-p2": {
     "title": "Sveriges Radio P2 (Stockholm)",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://sverigesradio.se/p2",
     "cros": false,
-    "stream": "https://http-live.sr.se/p2-mp3-192",
+    "stream": "https://ljud1-cdn.sr.se/lc/p2.m3u8",
     "features": "/img/europe/sweden/sveriges-p2.png",
-    "favorite": false
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://ljud1-cdn.sr.se/lc/p2.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://http-live.sr.se/p2-mp3-192",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "96.2 FM"
   },
   "viking": {
     "title": "Radio Viking (Stockholm)",
@@ -286,12 +374,25 @@
   },
   "radioapans-knattekanal": {
     "title": "Radioapans knattekanal",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://sverigesradio.se/radioapansknattekanal",
     "cros": false,
-    "stream": "https://http-live.sr.se/knattekanalen-aac-192",
+    "stream": "https://ljud1-cdn.sr.se/lc/knattekanalen.m3u8",
     "features": "/img/europe/sweden/radioapans-knattekanal.png",
-    "favorite": false
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://ljud1-cdn.sr.se/lc/knattekanalen.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://http-live.sr.se/knattekanalen-aac-192",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "pop-rock": {
     "title": "Radio Pop and Rock",
@@ -354,12 +455,25 @@
   },
   "sr-international": {
     "title": "Sveriges Radio P6",
-    "type": "audio/mpeg",
+    "type": "application/x-mpegURL",
     "url": "https://sverigesradio.se/p6",
     "cros": false,
-    "stream": "https://http-live.sr.se/srinternational-mp3-192",
+    "stream": "https://ljud1-cdn.sr.se/lc/p6.m3u8",
     "features": "/img/europe/sweden/sr-international.png",
-    "favorite": false
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://ljud1-cdn.sr.se/lc/p6.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://http-live.sr.se/srinternational-mp3-192",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "89.6 FM"
   },
   "hambastegi": {
     "title": "Radio Hambastegi",
@@ -411,12 +525,30 @@
   },
   "lite-fm": {
     "title": "Lite FM (Trollhättan)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.litefm.se/",
     "cros": false,
-    "stream": "https://stream.943.se/lite.mp3",
+    "stream": "https://streaming.943.se/litefm",
     "features": "/img/europe/sweden/lite-fm.png",
-    "favorite": false
+    "favorite": false,
+    "streams": [
+      {
+        "url": "https://streaming.943.se/litefm",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://streaming.943.se:80/litefm",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stream.943.se/lite.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "101.2 FM"
   },
   "sveriges-radio-p1": {
     "title": "Sveriges Radio - P1",
@@ -1274,5 +1406,15 @@
     "stream": "http://stream.magicradio.se/magic",
     "features": "/img/europe/sweden/magic-radio.png",
     "source": "radio-browser:bf408897-716b-4e9f-88aa-7cb481a0a0b7"
+  },
+  "rocket": {
+    "title": "Rocket (Stockholm)",
+    "type": "audio/mpeg",
+    "signal": "95.3 FM",
+    "url": "https://www.rocket.fm/",
+    "cros": true,
+    "stream": "http://stream.thsradio.se:8000/stream/1/",
+    "features": "/img/europe/sweden/rocket.png",
+    "source": "instant-audio"
   }
 }

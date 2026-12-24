@@ -1,12 +1,30 @@
 {
   "103": {
     "title": "Radio 103 FM (Saint James)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://103fm.tt/",
     "cros": false,
-    "stream": "https://s4.myradiostream.com/14348/stream/1/",
+    "stream": "https://a6.asurahosting.com:9480/stream/1/",
     "features": "/img/north-america/trinidad-and-tobago/103.png",
-    "favorite": true
+    "favorite": true,
+    "streams": [
+      {
+        "url": "https://a6.asurahosting.com:9480/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://a6.asurahosting.com:9480/radio.mp3",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://s4.myradiostream.com/14348/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "103.1 FM"
   },
   "107": {
     "title": "107.7 FM Music For Life (Port of Spain)",
@@ -204,12 +222,25 @@
   },
   "i95-5-fm": {
     "title": "i95.5 FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "http://i955fm.com/",
-    "cros": true,
-    "stream": "http://104.238.99.1:8000/i955fm.mp3",
+    "cros": false,
+    "stream": "https://ice31.securenetsystems.net/I95",
     "features": "/img/north-america/trinidad-and-tobago/i95-5-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/58/i95-5-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/58/i95-5-fm?time=",
+    "streams": [
+      {
+        "url": "https://ice31.securenetsystems.net/I95",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://104.238.99.1:8000/i955fm.mp3",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "95.5 FM"
   },
   "90fm": {
     "title": "Radio 90.5 FM (Saint Clair)",
@@ -285,12 +316,25 @@
   },
   "soca": {
     "title": "Soca Switch Radio",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://socaswitchradio.com/",
-    "cros": true,
-    "stream": "https://stream.zenolive.com/r65746h1wxquv.aac",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/4f738mzizi1uv",
     "features": "/img/north-america/trinidad-and-tobago/soca.png",
-    "schedule": "https://api.webrad.io/data/playlist/58/soca?time="
+    "schedule": "https://api.webrad.io/data/playlist/58/soca?time=",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/4f738mzizi1uv",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stream.zenolive.com/r65746h1wxquv.aac",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "phun": {
     "title": "Phun Radio",
@@ -349,10 +393,28 @@
     "title": "Woods Hit Radio (Port of Spain)",
     "type": "audio/mpeg",
     "url": "https://woodsnetworkac.webs.com/",
-    "cros": true,
-    "stream": "http://node-16.zeno.fm:80/2f33725t4mzuv",
+    "cros": false,
+    "stream": "https://cast4.asurahosting.com/proxy/nigel/stream",
     "features": "/img/north-america/trinidad-and-tobago/woods.png",
-    "schedule": "https://api.webrad.io/data/playlist/58/woods?time="
+    "schedule": "https://api.webrad.io/data/playlist/58/woods?time=",
+    "streams": [
+      {
+        "url": "https://cast4.asurahosting.com/proxy/nigel/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://65.109.81.84:7048/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://node-16.zeno.fm:80/2f33725t4mzuv",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "pure-97-7": {
     "title": "Pure",
@@ -367,9 +429,22 @@
     "type": "audio/mpeg",
     "url": "https://globalfmreggaeradio.blogspot.com/",
     "cros": false,
-    "stream": "https://edge.mixlr.com/channel/jwnej",
+    "stream": "https://servidor39-5.brlogic.com:7190/live",
     "features": "/img/north-america/trinidad-and-tobago/global-reggae.png",
-    "schedule": "https://api.webrad.io/data/playlist/58/global-reggae?time="
+    "schedule": "https://api.webrad.io/data/playlist/58/global-reggae?time=",
+    "streams": [
+      {
+        "url": "https://servidor39-5.brlogic.com:7190/live",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://edge.mixlr.com/channel/jwnej",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "u97-5fm": {
     "title": "U97.5FM",
@@ -378,5 +453,89 @@
     "cros": true,
     "stream": "https://c17.radioboss.fm:18165/stream",
     "features": "/img/north-america/trinidad-and-tobago/u97-5fm.png"
+  },
+  "jo-radio": {
+    "title": "JO Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://jomedia.bio.link/",
+    "cros": false,
+    "stream": "https://medncxfardtsdpzezzsb.supabase.co/functions/v1/stream",
+    "features": "/img/north-america/trinidad-and-tobago/jo-radio.png",
+    "source": "instant-audio"
+  },
+  "lit": {
+    "title": "Lit FM",
+    "type": "audio/mpeg",
+    "signal": "102.3 FM",
+    "url": "https://lit102fm.com/",
+    "cros": false,
+    "stream": "https://s8.yesstreaming.net:17106/stream",
+    "streams": [
+      {
+        "url": "https://s8.yesstreaming.net:17106/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://s8.yesstreaming.net:7106/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "features": "/img/north-america/trinidad-and-tobago/lit.png",
+    "source": "instant-audio"
+  },
+  "ondirect-unplugged": {
+    "title": "Ondirect/Unplugged Online",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://ondirectunpluggedonline.blogspot.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/5kaefatyumzuv",
+    "features": "/img/north-america/trinidad-and-tobago/ondirect-unplugged.png",
+    "source": "instant-audio"
+  },
+  "street-919fm-tobago": {
+    "title": "Street 919FM Tobago",
+    "type": "audio/mpeg",
+    "signal": "91.9 FM",
+    "url": "https://thestreet919fm.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/jypfx7gy026vv",
+    "features": "/img/north-america/trinidad-and-tobago/street-919fm-tobago.png",
+    "source": "instant-audio"
+  },
+  "tdg": {
+    "title": "TDG Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/p24bfbnspwzuv",
+    "features": "/img/north-america/trinidad-and-tobago/tdg.png",
+    "source": "instant-audio"
+  },
+  "trinispicefm": {
+    "title": "TriniSpiceFM",
+    "type": "audio/aac",
+    "signal": "Stream",
+    "url": "https://www.trinispicefm.com/",
+    "cros": false,
+    "stream": "https://streamer.radio.co/s2299b6e2a/listen",
+    "streams": [
+      {
+        "url": "https://streamer.radio.co/s2299b6e2a/listen",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://streamer.radio.co:80/s2299b6e2a/listen",
+        "type": "audio/aac",
+        "cros": false
+      }
+    ],
+    "features": "/img/north-america/trinidad-and-tobago/trinispicefm.png",
+    "source": "instant-audio"
   }
 }

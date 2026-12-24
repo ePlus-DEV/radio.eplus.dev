@@ -1,11 +1,13 @@
 <template>
   <div
+    ref="boxRoot"
     class="radio-search-box flex flex-col"
     :class="inline
       ? 'relative overflow-visible'
       : 'max-h-[calc(100dvh-2rem)] overflow-hidden radio-themed-surface rounded-3xl border border-[var(--radio-border)]'"
     @focusin="openResults"
     @focusout="onFocusout"
+    @pointerdown="onPointerDownInside"
   >
     <div :class="inline ? 'p-0' : 'border-b border-[var(--radio-border)] p-4 sm:p-5'">
       <div class="flex items-center gap-3">
@@ -232,10 +234,45 @@ const selectSuggestion = (value: string): void => {
   focus();
 };
 
+const boxRoot = ref<HTMLElement | null>(null);
+let pointerDownInside = false;
+let pointerResetTimeout: ReturnType<typeof setTimeout> | null = null;
+
+const onPointerDownInside = (): void => {
+  if (!props.inline) return;
+  pointerDownInside = true;
+  if (pointerResetTimeout) {
+    clearTimeout(pointerResetTimeout);
+    pointerResetTimeout = null;
+  }
+};
+
+const resetPointerInside = (): void => {
+  if (!pointerDownInside) return;
+  if (pointerResetTimeout) clearTimeout(pointerResetTimeout);
+  // Let click handlers complete in WebKit/Safari before focusout closes the inline popover.
+  pointerResetTimeout = setTimeout(() => {
+    pointerResetTimeout = null;
+    pointerDownInside = false;
+  }, 0);
+};
+
+const onDocumentPointerDown = (event: PointerEvent): void => {
+  if (!props.inline || !resultsOpen.value) return;
+  const target = event.target as Node | null;
+  if (target && boxRoot.value?.contains(target)) {
+    onPointerDownInside();
+    return;
+  }
+  pointerDownInside = false;
+  resultsOpen.value = false;
+};
+
 const onFocusout = (event: FocusEvent): void => {
   if (!props.inline) return;
+  if (pointerDownInside) return;
   const nextTarget = event.relatedTarget as Node | null;
-  if (nextTarget && event.currentTarget instanceof Node && event.currentTarget.contains(nextTarget)) return;
+  if (nextTarget && boxRoot.value?.contains(nextTarget)) return;
   resultsOpen.value = false;
 };
 
@@ -276,6 +313,9 @@ const clearHistory = (): void => {
 };
 
 onMounted(() => {
+  document.addEventListener("pointerdown", onDocumentPointerDown);
+  window.addEventListener("pointerup", resetPointerInside);
+  window.addEventListener("pointercancel", resetPointerInside);
   try {
     const saved = JSON.parse(localStorage.getItem(HISTORY_KEY) || "[]");
     if (Array.isArray(saved)) searchHistory.value = saved.filter(item => typeof item === "string" && item.trim()).slice(0, 6);
@@ -287,6 +327,10 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   generation += 1;
+  document.removeEventListener("pointerdown", onDocumentPointerDown);
+  window.removeEventListener("pointerup", resetPointerInside);
+  window.removeEventListener("pointercancel", resetPointerInside);
+  if (pointerResetTimeout) clearTimeout(pointerResetTimeout);
   if (typingTimeout) clearTimeout(typingTimeout);
   if (focusTimeout) clearTimeout(focusTimeout);
 });

@@ -241,8 +241,21 @@
     "type": "audio/mpeg",
     "url": "https://www.topsradiofm.com/",
     "cros": false,
-    "stream": "https://edge.mixlr.com/channel/ttmfu",
-    "features": "/img/north-america/jamaica/tops-radio.png"
+    "stream": "https://stream.zeno.fm/u9fd6xcasz9vv",
+    "features": "/img/north-america/jamaica/tops-radio.png",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/u9fd6xcasz9vv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://edge.mixlr.com/channel/ttmfu",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "praise": {
     "title": "Praise Hymn Radio",
@@ -283,10 +296,28 @@
     "title": "Five Star FM",
     "type": "audio/mpeg",
     "url": "https://www.fivestarfmradio.com/",
-    "cros": true,
-    "stream": "http://s7.citrus3.com:8128/stream",
+    "cros": false,
+    "stream": "https://cast1.asurahosting.com/proxy/frank127/stream/1/",
     "features": "/img/north-america/jamaica/five-star.png",
-    "schedule": "https://api.webrad.io/data/playlist/59/five-star?time="
+    "schedule": "https://api.webrad.io/data/playlist/59/five-star?time=",
+    "streams": [
+      {
+        "url": "https://cast1.asurahosting.com/proxy/frank127/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://cast1.asurahosting.com:7814/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://s7.citrus3.com:8128/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "zanj": {
     "title": "Zanj Radio",
@@ -310,8 +341,21 @@
     "type": "audio/mpeg",
     "url": "https://vybzyaad.com/",
     "cros": false,
-    "stream": "https://sonic.mediacp.eu/8070/stream",
-    "features": "/img/north-america/jamaica/vybzyaad.png"
+    "stream": "https://radio.vybzyaad.com/listen/vybzyaad/radio.mp3",
+    "features": "/img/north-america/jamaica/vybzyaad.png",
+    "streams": [
+      {
+        "url": "https://radio.vybzyaad.com/listen/vybzyaad/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://sonic.mediacp.eu/8070/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "bess": {
     "title": "Bes' 100 FM",
@@ -355,5 +399,199 @@
     "stream": "https://usa1.fastcast4u.com/proxy/reggaeem?mp=/stream/1/",
     "features": "/img/north-america/jamaica/reggae-empire.png",
     "schedule": "https://api.webrad.io/data/playlist/59/reggae-empire?time="
+  },
+  "called-out-gospel": {
+    "title": "Called Out Gospel Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://usa3.fastcast4u.com/proxy/ennsvarb?mp=/stream/1/",
+    "features": "/img/north-america/jamaica/called-out-gospel.png",
+    "source": "instant-audio"
+  },
+  "edge-105": {
+    "title": "Edge 105FM",
+    "type": "audio/mpeg",
+    "signal": "105.3 FM",
+    "url": "https://edge105.com/",
+    "cros": false,
+    "stream": "https://listen.radioking.com/radio/331171/stream/387835",
+    "features": "/img/north-america/jamaica/edge-105.png",
+    "source": "instant-audio"
+  },
+  "global1": {
+    "title": "Global1 FM Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://global1fmradio.com/",
+    "cros": false,
+    "stream": "https://hq2.stationhq.io/global1fmradio/stream",
+    "features": "/img/north-america/jamaica/global1.png",
+    "source": "instant-audio"
+  },
+  "i-am-jamaica-gospel-station": {
+    "title": "I Am Jamaica Gospel Station",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/bkgph8d1q98uv",
+    "features": "/img/north-america/jamaica/i-am-jamaica-gospel-station.png",
+    "source": "instant-audio"
+  },
+  "island-buzz": {
+    "title": "Island Buzz Radio",
+    "type": "audio/mpeg",
+    "signal": "99.5 FM",
+    "url": "https://islandbuzzradio.figma.site/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/f6v9m47nxpltv",
+    "features": "/img/north-america/jamaica/island-buzz.png",
+    "source": "instant-audio"
+  },
+  "jahkno": {
+    "title": "Jahkno Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://jahknoradio.com/",
+    "cros": false,
+    "stream": "https://streaming.radio.co/s00d41a200/listen",
+    "features": "/img/north-america/jamaica/jahkno.png",
+    "source": "instant-audio"
+  },
+  "jamminsradio-com": {
+    "title": "JamminSradio.com",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://jamminsradio.com/",
+    "cros": false,
+    "stream": "https://usa14.fastcast4u.com/proxy/oneilreid?mp=/stream/1/",
+    "streams": [
+      {
+        "url": "https://usa14.fastcast4u.com/proxy/oneilreid?mp=/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://usa14.fastcast4u.com:6146/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/north-america/jamaica/jamminsradio-com.png",
+    "source": "instant-audio"
+  },
+  "klb-streaming": {
+    "title": "KLB Streaming",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/jhikk3trszduv",
+    "features": "/img/north-america/jamaica/klb-streaming.png",
+    "source": "instant-audio"
+  },
+  "kool": {
+    "title": "Kool 97 FM (Kingston)",
+    "type": "audio/mpeg",
+    "signal": "97.1 FM",
+    "url": "https://kool97fm.com/",
+    "cros": false,
+    "stream": "https://edge.mixlr.com/channel/yhlyj",
+    "features": "/img/north-america/jamaica/kool.png",
+    "source": "instant-audio"
+  },
+  "presenz": {
+    "title": "Presenz Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://usa20.fastcast4u.com/presenz",
+    "features": "/img/north-america/jamaica/presenz.png",
+    "source": "instant-audio"
+  },
+  "princedataradio": {
+    "title": "Princedataradio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://www.princedataradio.com/",
+    "cros": false,
+    "stream": "https://s4.radio.co/s5e92d4c81/listen",
+    "features": "/img/north-america/jamaica/princedataradio.png",
+    "source": "instant-audio"
+  },
+  "rvr": {
+    "title": "RVR 24/7",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://rvr247.com/",
+    "cros": false,
+    "stream": "https://usa8.fastcast4u.com/proxy/rvr247music?mp=/stream/1/",
+    "streams": [
+      {
+        "url": "https://usa8.fastcast4u.com/proxy/rvr247music?mp=/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://198.27.127.246:7794/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/north-america/jamaica/rvr.png",
+    "source": "instant-audio"
+  },
+  "shemmusicfm": {
+    "title": "ShemMusicFm",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://www.singingmelodymusic.com/radio",
+    "cros": false,
+    "stream": "https://usa19.fastcast4u.com:5370/stream/1/",
+    "features": "/img/north-america/jamaica/shemmusicfm.png",
+    "source": "instant-audio"
+  },
+  "sleek-radio-93fm": {
+    "title": "SLEEK Radio 93FM",
+    "type": "audio/mpeg",
+    "signal": "93.0 FM",
+    "url": "https://sleekradio.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/p9kyywfqcbcuv",
+    "features": "/img/north-america/jamaica/sleek-radio-93fm.png",
+    "source": "instant-audio"
+  },
+  "soulvoice-ministries-limited": {
+    "title": "Soulvoice Ministries Limited",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/rekvvb70cf9uv",
+    "features": "/img/north-america/jamaica/soulvoice-ministries-limited.png",
+    "source": "instant-audio"
+  },
+  "worl-vybz-radio": {
+    "title": "Worl Vybz Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://worlvybzradio.weebly.com/",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/qudywhd1mrruv",
+    "features": "/img/north-america/jamaica/worl-vybz-radio.png",
+    "source": "instant-audio"
+  },
+  "worship365": {
+    "title": "Worship365 FM",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://worship365fm.com/",
+    "cros": false,
+    "stream": "https://servidor32.brlogic.com:7438/live",
+    "features": "/img/north-america/jamaica/worship365.png",
+    "source": "instant-audio"
   }
 }

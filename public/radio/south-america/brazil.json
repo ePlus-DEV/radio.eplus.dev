@@ -146,12 +146,30 @@
   },
   "tropical": {
     "title": "Rádio Tropical FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.radiotropicalfm.com/",
     "cros": false,
-    "stream": "https://stream2.svrdedicado.org/8500/stream/1/",
+    "stream": "https://stream2.svrdedicado.org/8096/stream/1/",
     "features": "/img/south-america/brazil/tropical.png",
-    "schedule": "https://api.webrad.io/data/playlist/8/tropical?time="
+    "schedule": "https://api.webrad.io/data/playlist/8/tropical?time=",
+    "streams": [
+      {
+        "url": "https://stream2.svrdedicado.org/8096/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://stream2.svrdedicado.org:8096/stream",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://stream2.svrdedicado.org/8500/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "107.9 FM"
   },
   "93-fm": {
     "title": "Rádio 93 FM (Rio de Janeiro)",
@@ -199,12 +217,30 @@
   },
   "dumont-sp": {
     "title": "Dumont FM (Sao Paulo)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.dumontfm.com.br/",
     "cros": false,
-    "stream": "https://rrdns-dumont.webnow.com.br/dumont.aac",
+    "stream": "https://8402.brasilstream.com.br/stream?origem=radioaovivo",
     "features": "/img/south-america/brazil/dumont-sp.png",
-    "schedule": "https://api.webrad.io/data/playlist/8/dumont-sp?time="
+    "schedule": "https://api.webrad.io/data/playlist/8/dumont-sp?time=",
+    "streams": [
+      {
+        "url": "https://8402.brasilstream.com.br/stream?origem=radioaovivo",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://srv94.brasilstream.com.br:8402/stream?origem=radioaovivo",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://rrdns-dumont.webnow.com.br/dumont.aac",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "104.3 FM"
   },
   "melodia-rj": {
     "title": "Melodia (Rio de Janeiro)",
@@ -229,9 +265,22 @@
     "type": "audio/mpeg",
     "url": "https://gazetafm.com.br/",
     "cros": false,
-    "stream": "https://shout25.crossradio.com.br:18002/stream/1/",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/GAZETA_FM_SC",
     "features": "/img/south-america/brazil/gazeta.png",
-    "schedule": "https://api.webrad.io/data/playlist/8/gazeta?time="
+    "schedule": "https://api.webrad.io/data/playlist/8/gazeta?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/GAZETA_FM_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://shout25.crossradio.com.br:18002/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "88.1 FM"
   },
   "novabrasil": {
     "title": "NovaBrasil FM",
@@ -289,12 +338,25 @@
   },
   "capital": {
     "title": "Radio Capital",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://capitalcomvoce.com.br/",
-    "cros": false,
-    "stream": "https://ice.fabricahost.com.br/capitalfmsp",
+    "cros": true,
+    "stream": "http://streaming2.sol.inweb.com.br/capital",
     "features": "/img/south-america/brazil/capital.png",
-    "schedule": "https://api.webrad.io/data/playlist/8/capital?time="
+    "schedule": "https://api.webrad.io/data/playlist/8/capital?time=",
+    "streams": [
+      {
+        "url": "http://streaming2.sol.inweb.com.br/capital",
+        "type": "audio/aac",
+        "cros": true
+      },
+      {
+        "url": "https://ice.fabricahost.com.br/capitalfmsp",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "1040 AM"
   },
   "bahia-salvador": {
     "title": "Rádio Bahia (Salvador)",
@@ -342,11 +404,29 @@
   },
   "guaiba": {
     "title": "Rádio Guaiba",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://guaiba.com.br/",
-    "cros": true,
-    "stream": "http://c1.audiostream.com.br:8007/site",
-    "features": "/img/south-america/brazil/guaiba.png"
+    "cros": false,
+    "stream": "https://radio.saopaulo01.com.br:10827/stream",
+    "features": "/img/south-america/brazil/guaiba.png",
+    "streams": [
+      {
+        "url": "https://radio.saopaulo01.com.br:10827/stream",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://radio.saopaulo01.com.br:8870/stream",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://c1.audiostream.com.br:8007/site",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "101.3 FM"
   },
   "clube-brasilia": {
     "title": "Rádio Clube FM (Brasília)",
@@ -374,5 +454,59 @@
     "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFMAAC_SC",
     "features": "/img/south-america/brazil/alphafm-brasilia.png",
     "schedule": "https://api.webrad.io/data/playlist/8/alphafm-brasilia?time="
+  },
+  "news-sp": {
+    "title": "BandNews FM (São Paulo)",
+    "type": "audio/aac",
+    "signal": "96.9 FM",
+    "url": "https://www.band.com.br/bandnews-fm",
+    "cros": false,
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC_SC",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://26593.live.streamtheworld.com/BANDNEWSFM_SPAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      }
+    ],
+    "features": "/img/south-america/brazil/news-sp.png",
+    "source": "instant-audio"
+  },
+  "jovem-pan-florianopolis": {
+    "title": "Jovem Pan Florianópolis",
+    "type": "audio/aac",
+    "signal": "101.7 FM",
+    "url": "https://jovempan.com.br/afiliada/floripa-fm/",
+    "cros": false,
+    "stream": "https://live.paineldj.com.br/proxy/jfloripa?mp=/stream/1/",
+    "streams": [
+      {
+        "url": "https://live.paineldj.com.br/proxy/jfloripa?mp=/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://40.160.24.87:12585/stream",
+        "type": "audio/aac",
+        "cros": true
+      }
+    ],
+    "features": "/img/south-america/brazil/jovem-pan-florianopolis.png",
+    "source": "instant-audio"
+  },
+  "radio-novo-tempo-rio-de-janeiro": {
+    "title": "Rádio Novo Tempo (Rio de Janeiro)",
+    "type": "application/x-mpegURL",
+    "signal": "95.7 FM",
+    "url": "https://www.novotempo.com/",
+    "cros": false,
+    "stream": "https://streamradio.novotempo.com/CDN-RADIO-PT/smil:rntRioRJ.smil/playlist.m3u8",
+    "features": "/img/south-america/brazil/radio-novo-tempo-rio-de-janeiro.png",
+    "source": "instant-audio"
   }
 }

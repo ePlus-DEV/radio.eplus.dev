@@ -144,10 +144,23 @@
     "type": "audio/mpeg",
     "url": "https://darikradio.bg/",
     "cros": false,
-    "stream": "https://darikradio.by.host.bg:8000/S2-128",
+    "stream": "https://a12.asurahosting.com/listen/darik_radio/radio.mp3",
     "features": "/img/europe/bulgaria/darik.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/76/darik?time="
+    "schedule": "https://api.webrad.io/data/playlist/76/darik?time=",
+    "streams": [
+      {
+        "url": "https://a12.asurahosting.com/listen/darik_radio/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://darikradio.by.host.bg:8000/S2-128",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "91.5 FM"
   },
   "magic-fm": {
     "title": "Magic FM (София)",
@@ -203,11 +216,24 @@
     "title": "Радио Наздраве (София)",
     "type": "audio/mpeg",
     "url": "http://www.folkradionazdrave.com/",
-    "cros": true,
-    "stream": "http://powerdj.sf.ddns.bulsat.com:8020/;",
+    "cros": false,
+    "stream": "https://folkradio-stream-proxy.ismail-ismailov.workers.dev/api/stream/nazdrave",
     "features": "/img/europe/bulgaria/nazdrave.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/76/nazdrave?time="
+    "schedule": "https://api.webrad.io/data/playlist/76/nazdrave?time=",
+    "streams": [
+      {
+        "url": "https://folkradio-stream-proxy.ismail-ismailov.workers.dev/api/stream/nazdrave",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://powerdj.sf.ddns.bulsat.com:8020/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "maa": {
     "title": "Радио Мая",
@@ -311,11 +337,24 @@
     "title": "Радио Фолк БГ",
     "type": "audio/mpeg",
     "url": "https://folkbg.net/",
-    "cros": true,
-    "stream": "http://listen.folkbg.net:8001/folkbg",
+    "cros": false,
+    "stream": "https://listen.folkbg.net:8443/folkbg",
     "features": "/img/europe/bulgaria/folk-bg.png",
     "favorite": false,
-    "schedule": "https://api.webrad.io/data/playlist/76/folk-bg?time="
+    "schedule": "https://api.webrad.io/data/playlist/76/folk-bg?time=",
+    "streams": [
+      {
+        "url": "https://listen.folkbg.net:8443/folkbg",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://listen.folkbg.net:8001/folkbg",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "sofia": {
     "title": "Радио София",
@@ -1152,5 +1191,37 @@
     "stream": "https://play-radio0.jump.bg:7028/live",
     "features": "/img/europe/bulgaria/bad-rock-radio-1.webp",
     "source": "radio-browser:9ff0313b-5adf-4b1a-85f8-0eda7926f8d3"
+  },
+  "k2": {
+    "title": "Radio K2 (София)",
+    "type": "audio/ogg",
+    "signal": "93.9 FM",
+    "url": "http://www.radiok2.bg/",
+    "cros": true,
+    "stream": "http://stream.radiok2.bg:8000/rk2",
+    "features": "/img/europe/bulgaria/k2.png",
+    "source": "instant-audio"
+  },
+  "vega": {
+    "title": "Радио Vega+ (Благоевград)",
+    "type": "audio/mpeg",
+    "signal": "95.5 FM",
+    "url": "https://radiovega.bg/",
+    "cros": true,
+    "stream": "http://88.80.96.25:8040/stream/1/",
+    "streams": [
+      {
+        "url": "http://88.80.96.25:8040/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://88.80.96.25:8040/;",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/europe/bulgaria/vega.png",
+    "source": "instant-audio"
   }
 }

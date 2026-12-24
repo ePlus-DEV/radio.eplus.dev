@@ -286,7 +286,13 @@
     "category": "ジャンル",
     "language": "言語",
     "homepage": "ウェブサイト",
-    "homepage_catalog": "カタログ掲載のリンク（未検証）"
+    "homepage_catalog": "カタログ掲載のリンク（未検証）",
+    "verified_badge": "検証済みストリーム",
+    "verified_hls": "配信マニフェストから確認済み",
+    "verified_icy": "配信サーバーヘッダーから確認済み",
+    "verified_http": "ライブ音声レスポンスから確認済み",
+    "verified_disclaimer": "測定値は上記確認時刻時点のサーバー応答に基づきます。実際の配信状況は変動する場合があります。",
+    "last_checked": "最終確認"
   },
   "collections": {
     "title": "コレクション",
@@ -772,7 +778,16 @@
     "confirm_stats": "再生統計を削除しますか？",
     "confirm_stats_hint": "合計時間とグラフを削除します。お気に入りは保持されます。",
     "cancel": "キャンセル",
-    "confirm": "削除"
+    "confirm": "削除",
+    "stream_quality": "音質とデータ節約",
+    "stream_quality_hint": "確認済みの複数ビットレートがある放送局で、軽量または高音質の配信を優先します。",
+    "quality_auto": "自動（デフォルト）",
+    "quality_data_saver": "データ節約（低ビットレート優先）",
+    "quality_highest": "最高音質を優先",
+    "quality_short_auto": "自動",
+    "quality_short_saver": "節約",
+    "quality_short_highest": "最高",
+    "quality_measured_note": "確認済みの複数音質がある局でのみ有効です。実際の通信量削減は配信元により異なります。"
   },
   "online_stats": {
     "station_all_description": "この端末に保存された全放送局の聴取時間を表示します。",

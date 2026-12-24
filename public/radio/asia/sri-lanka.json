@@ -10,11 +10,24 @@
   },
   "abc-shaa-fm": {
     "title": "ABC Shaa FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/mpeg",
     "url": "https://www.shaafm.lk/",
     "cros": false,
-    "stream": "https://eu10b.serverse.com:1936/shaafm/shaafm/playlist.m3u8",
-    "features": "/img/asia/sri-lanka/abc-shaa-fm.png"
+    "stream": "https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden/stream/1/",
+    "features": "/img/asia/sri-lanka/abc-shaa-fm.png",
+    "streams": [
+      {
+        "url": "https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://eu10b.serverse.com:1936/shaafm/shaafm/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "91.1 FM"
   },
   "red-fm-sri-lanka": {
     "title": "Red FM",
@@ -91,26 +104,65 @@
   "rhythm-fm": {
     "title": "Rhythm FM",
     "type": "audio/mpeg",
-    "url": "",
-    "cros": true,
-    "stream": "http://live.tnlrn.com:8030/live.mp3",
-    "features": "/img/asia/sri-lanka/rhythm-fm.png"
+    "url": "https://rhythmfm.lk/",
+    "cros": false,
+    "stream": "https://srv01.onlineradio.voaplus.com/rhythmfm",
+    "features": "/img/asia/sri-lanka/rhythm-fm.png",
+    "streams": [
+      {
+        "url": "https://srv01.onlineradio.voaplus.com/rhythmfm",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://live.tnlrn.com:8030/live.mp3",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "95.6 FM"
   },
   "siyatha-fm": {
     "title": "Siyatha FM",
     "type": "audio/mpeg",
     "url": "https://siyathafm.lk/",
-    "cros": true,
-    "stream": "https://s9.voscast.com:9393/live",
-    "features": "/img/asia/sri-lanka/siyatha-fm.png"
+    "cros": false,
+    "stream": "https://dc02.onlineradio.voaplus.com/siyathafm",
+    "features": "/img/asia/sri-lanka/siyatha-fm.png",
+    "streams": [
+      {
+        "url": "https://dc02.onlineradio.voaplus.com/siyathafm",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://s9.voscast.com:9393/live",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "98.2 FM"
   },
   "abc-gold-fm": {
     "title": "ABC Gold FM",
-    "type": "application/x-mpegURL",
+    "type": "audio/mpeg",
     "url": "https://www.goldfm.lk/",
     "cros": false,
-    "stream": "https://eu10b.serverse.com:1936/goldfm/goldfm/playlist.m3u8",
-    "features": "/img/asia/sri-lanka/abc-gold-fm.png"
+    "stream": "https://radio.lotustechnologieslk.net:8000/stream/1/",
+    "features": "/img/asia/sri-lanka/abc-gold-fm.png",
+    "streams": [
+      {
+        "url": "https://radio.lotustechnologieslk.net:8000/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://eu10b.serverse.com:1936/goldfm/goldfm/playlist.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "93.0 FM"
   },
   "yes-fm": {
     "title": "Yes FM ශ්‍රී ලංකාව",
@@ -124,17 +176,43 @@
     "title": "Kiss FM",
     "type": "audio/mpeg",
     "url": "http://kissfm.lk",
-    "cros": true,
-    "stream": "http://s3.voscast.com:8404/stream/1/",
-    "features": "/img/asia/sri-lanka/kiss-fm.png"
+    "cros": false,
+    "stream": "https://srv01.onlineradio.voaplus.com/kissfm",
+    "features": "/img/asia/sri-lanka/kiss-fm.png",
+    "streams": [
+      {
+        "url": "https://srv01.onlineradio.voaplus.com/kissfm",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://s3.voscast.com:8404/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "96.9 FM"
   },
   "rasa-fm": {
     "title": "Rasa FM",
-    "type": "audio/mpeg",
-    "url": "",
+    "type": "audio/aac",
+    "url": "https://rasafm.godaddysites.com/",
     "cros": false,
-    "stream": "https://shaincast.caster.fm:47814/listen.mp3",
-    "features": "/img/asia/sri-lanka/rasa-fm.png"
+    "stream": "https://sonic01.instainternet.com/8084/stream",
+    "features": "/img/asia/sri-lanka/rasa-fm.png",
+    "streams": [
+      {
+        "url": "https://sonic01.instainternet.com/8084/stream",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://shaincast.caster.fm:47814/listen.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "Stream"
   },
   "thendral": {
     "title": "SLBC Thendral FM",
@@ -149,16 +227,47 @@
     "type": "audio/mpeg",
     "url": "https://www.lite87.com/",
     "cros": false,
-    "stream": "https://live.tnlrn.com:8020/live.mp3",
-    "features": "/img/asia/sri-lanka/lite-fm.png"
+    "stream": "https://dc02.onlineradio.voaplus.com/lite878",
+    "features": "/img/asia/sri-lanka/lite-fm.png",
+    "streams": [
+      {
+        "url": "https://dc02.onlineradio.voaplus.com/lite878",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://live.tnlrn.com:8020/live.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "87.6 FM"
   },
   "v-fm": {
     "title": "V FM Radio",
     "type": "audio/mpeg",
     "url": "https://www.vfm.lk/",
     "cros": false,
-    "stream": "https://eu2-centova.serverse.com/proxy/fmlanka/stream",
-    "features": "/img/asia/sri-lanka/v-fm.png"
+    "stream": "https://dc1.serverse.com/proxy/fmlanka/stream/1/",
+    "features": "/img/asia/sri-lanka/v-fm.png",
+    "streams": [
+      {
+        "url": "https://dc1.serverse.com/proxy/fmlanka/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://dc1.serverse.com:7178/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://eu2-centova.serverse.com/proxy/fmlanka/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "107.0 FM"
   },
   "sinhala-commercial-service": {
     "title": "SLBC Sinhala Commercial Service",
@@ -204,9 +313,22 @@
     "title": "Real Radio",
     "type": "audio/mpeg",
     "url": "http://realradio.lk/",
-    "cros": true,
-    "stream": "http://s3.voscast.com:8406/stream/1/",
-    "features": "/img/asia/sri-lanka/real.png"
+    "cros": false,
+    "stream": "https://srv01.onlineradio.voaplus.com/realfm",
+    "features": "/img/asia/sri-lanka/real.png",
+    "streams": [
+      {
+        "url": "https://srv01.onlineradio.voaplus.com/realfm",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://s3.voscast.com:8406/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "97.1 FM"
   },
   "slbc-sri-lanka": {
     "title": "SLBC Radio",
@@ -238,9 +360,22 @@
     "type": "audio/mpeg",
     "url": "http://bathusha.lk/",
     "cros": true,
-    "stream": "http://eu10.fastcast4u.com:8270/stream/1/",
+    "stream": "http://eu10.fastcast4u.com:14550/stream",
     "features": "/img/asia/sri-lanka/bathusha.png",
-    "schedule": "https://api.webrad.io/data/playlist/130/bathusha?time="
+    "schedule": "https://api.webrad.io/data/playlist/130/bathusha?time=",
+    "streams": [
+      {
+        "url": "http://eu10.fastcast4u.com:14550/stream",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "http://eu10.fastcast4u.com:8270/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "Stream"
   },
   "lakhanda-fm": {
     "title": "Lakhanda FM",
@@ -287,17 +422,43 @@
     "title": "E FM",
     "type": "audio/mpeg",
     "url": "http://efm.lk/",
-    "cros": true,
-    "stream": "http://207.148.74.192:7860/stream.mp3",
-    "features": "/img/asia/sri-lanka/e-fm.png"
+    "cros": false,
+    "stream": "https://a3.asurahosting.com/listen/efm/radio.mp3",
+    "features": "/img/asia/sri-lanka/e-fm.png",
+    "streams": [
+      {
+        "url": "https://a3.asurahosting.com/listen/efm/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://207.148.74.192:7860/stream.mp3",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "88.3 FM"
   },
   "shree-fm": {
     "title": "Shree FM",
     "type": "audio/mpeg",
     "url": "http://shreefm.lk/",
-    "cros": true,
-    "stream": "http://207.148.74.192:7860/stream2.mp3",
-    "features": "/img/asia/sri-lanka/shree-fm.png"
+    "cros": false,
+    "stream": "https://a3.asurahosting.com/listen/shreefm/radio.mp3",
+    "features": "/img/asia/sri-lanka/shree-fm.png",
+    "streams": [
+      {
+        "url": "https://a3.asurahosting.com/listen/shreefm/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://207.148.74.192:7860/stream2.mp3",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "99.0 FM"
   },
   "slbc-tamil": {
     "title": "SLBC Tamil National Service",
@@ -319,9 +480,22 @@
     "title": "Ran FM",
     "type": "audio/mpeg",
     "url": "http://ranfm.lk/",
-    "cros": true,
-    "stream": "http://207.148.74.192:7860/ran.mp3",
-    "features": "/img/asia/sri-lanka/ran-fm.png"
+    "cros": false,
+    "stream": "https://a3.asurahosting.com/listen/ranfm/radio.mp3",
+    "features": "/img/asia/sri-lanka/ran-fm.png",
+    "streams": [
+      {
+        "url": "https://a3.asurahosting.com/listen/ranfm/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://207.148.74.192:7860/ran.mp3",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "102.2 FM"
   },
   "slbc-kandurata-fm": {
     "title": "SLBC Kandurata FM",
@@ -348,5 +522,77 @@
     "stream": "https://streams.radio.co/sea5dddd6b/listen",
     "features": "/img/asia/sri-lanka/bestcoast-fm.png",
     "schedule": "https://api.webrad.io/data/playlist/130/bestcoast-fm?time="
+  },
+  "imai": {
+    "title": "Imai FM Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://imaifm.com/",
+    "cros": false,
+    "stream": "https://centova71.instainternet.com/proxy/imaifmradio?mp=/stream/1/",
+    "streams": [
+      {
+        "url": "https://centova71.instainternet.com/proxy/imaifmradio?mp=/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://centova71.instainternet.com:9219/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "features": "/img/asia/sri-lanka/imai.png",
+    "source": "instant-audio"
+  },
+  "krushi": {
+    "title": "Krushi Radio",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "https://krushiradio.lk/",
+    "cros": false,
+    "stream": "https://radioserver.krushiradio.lk:8000/radio.mp3",
+    "features": "/img/asia/sri-lanka/krushi.png",
+    "source": "instant-audio"
+  },
+  "malayagam": {
+    "title": "Malayagam FM",
+    "type": "audio/mpeg",
+    "signal": "Stream",
+    "url": "",
+    "cros": true,
+    "stream": "http://cast5.my-control-panel.com:8167/stream/1/",
+    "features": "/img/asia/sri-lanka/malayagam.png",
+    "source": "instant-audio"
+  },
+  "rangiri-sri-lanka": {
+    "title": "Rangiri Sri Lanka Radio",
+    "type": "audio/mpeg",
+    "signal": "107.2 FM",
+    "url": "https://www.rangirisrilanka.lk/",
+    "cros": false,
+    "stream": "https://rangiri.radioca.st/stream/1/",
+    "features": "/img/asia/sri-lanka/rangiri-sri-lanka.png",
+    "source": "instant-audio"
+  },
+  "singha-fm": {
+    "title": "Sitha FM",
+    "type": "audio/mpeg",
+    "signal": "88.6 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://shaincast.caster.fm:48148/listen.mp3",
+    "features": "/img/asia/sri-lanka/singha-fm.png",
+    "source": "instant-audio"
+  },
+  "sinhala": {
+    "title": "SLCB Sinhala National Service",
+    "type": "audio/mpeg",
+    "signal": "91.7 FM",
+    "url": "https://www.slbc.lk/",
+    "cros": true,
+    "stream": "http://220.247.227.6:8000/Snsstream",
+    "features": "/img/asia/sri-lanka/sinhala.png",
+    "source": "instant-audio"
   }
 }

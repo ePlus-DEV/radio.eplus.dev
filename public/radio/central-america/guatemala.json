@@ -1,13 +1,26 @@
 {
   "949": {
     "title": "949 Radio (Ciudad de Guatemala)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://949.com.gt/",
     "cros": false,
-    "stream": "https://ais-sa2.cdnstream1.com/2528_32.aac?v=223434",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/949FMAAC_SC",
     "features": "/img/central-america/guatemala/949.png",
     "schedule": "https://api.webrad.io/data/playlist/9/949?time=",
-    "favorite": true
+    "favorite": true,
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/949FMAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://ais-sa2.cdnstream1.com/2528_32.aac?v=223434",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "94.9 FM"
   },
   "emisoras-guatemala": {
     "title": "Emisoras Unidas (Ciudad de Guatemala)",
@@ -100,20 +113,51 @@
   "exitos": {
     "title": "Radio Éxitos FM",
     "type": "application/x-mpegURL",
-    "url": "",
+    "url": "https://www.chapinradio.com/radios/exitos-90-9-en-linea-chapin-radio/",
     "cros": false,
-    "stream": "https://d18i3y87cxlfxy.cloudfront.net/exitos.m3u8",
+    "stream": "https://ddycmnicl95kp.cloudfront.net/live/yff15vi5xsxi/master.m3u8",
     "features": "/img/central-america/guatemala/exitos.png",
-    "schedule": "https://api.webrad.io/data/playlist/9/exitos?time="
+    "schedule": "https://api.webrad.io/data/playlist/9/exitos?time=",
+    "streams": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/yff15vi5xsxi/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://d18i3y87cxlfxy.cloudfront.net/exitos.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "90.9 FM"
   },
   "rhema-guatemala": {
     "title": "Rhema Stereo (Ciudad de Guatemala)",
     "type": "audio/mpeg",
     "url": "http://rcg.gt/",
     "cros": false,
-    "stream": "https://streamingv2.shoutcast.com/rhema-stereo-917-fm",
+    "stream": "https://radio.fiberstreams.com:2000/stream/8710/stream/1/",
     "features": "/img/central-america/guatemala/rhema-guatemala.png",
-    "schedule": "https://api.webrad.io/data/playlist/9/rhema-guatemala?time="
+    "schedule": "https://api.webrad.io/data/playlist/9/rhema-guatemala?time=",
+    "streams": [
+      {
+        "url": "https://radio.fiberstreams.com:2000/stream/8710/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://radio.fiberstreams.com:8710/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      },
+      {
+        "url": "https://streamingv2.shoutcast.com/rhema-stereo-917-fm",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "91.7 FM"
   },
   "vision-ciudad-de-guatemala": {
     "title": "Stereo Visión (Ciudad de Guatemala)",
@@ -126,12 +170,25 @@
   },
   "clasica-1065": {
     "title": "Clásica (Ciudad de Guatemala)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://clasica1065.com/",
     "cros": false,
-    "stream": "https://ais-sa2.cdnstream1.com/2529_32.aac",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CLASICA_1065AAC_SC",
     "features": "/img/central-america/guatemala/clasica-1065.png",
-    "schedule": "https://api.webrad.io/data/playlist/9/clasica-1065?time="
+    "schedule": "https://api.webrad.io/data/playlist/9/clasica-1065?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CLASICA_1065AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://ais-sa2.cdnstream1.com/2529_32.aac",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "102.5 FM"
   },
   "yosisideral": {
     "title": "Yosi Sideral FM",
@@ -147,26 +204,65 @@
     "type": "application/x-mpegURL",
     "url": "https://www.chapinradio.com/radios/la-marca-94-1-fm/",
     "cros": false,
-    "stream": "https://d2w2rv7garh5uu.cloudfront.net/lamarca.m3u8",
-    "features": "/img/central-america/guatemala/la-marca-941.png"
+    "stream": "https://ddycmnicl95kp.cloudfront.net/live/x9til9l95v7l/master.m3u8",
+    "features": "/img/central-america/guatemala/la-marca-941.png",
+    "streams": [
+      {
+        "url": "https://ddycmnicl95kp.cloudfront.net/live/x9til9l95v7l/master.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      },
+      {
+        "url": "https://d2w2rv7garh5uu.cloudfront.net/lamarca.m3u8",
+        "type": "application/x-mpegURL",
+        "cros": false
+      }
+    ],
+    "signal": "94.1 FM"
   },
   "red": {
     "title": "La Red FM",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://www.lared1061.com/",
     "cros": false,
-    "stream": "https://ais-sa2.cdnstream1.com/2530_32.aac",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_REDAAC_SC",
     "features": "/img/central-america/guatemala/red.png",
-    "schedule": "https://api.webrad.io/data/playlist/9/red?time="
+    "schedule": "https://api.webrad.io/data/playlist/9/red?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_REDAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://ais-sa2.cdnstream1.com/2530_32.aac",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "106.1 FM"
   },
   "fm-globo-guatemala": {
     "title": "Globo",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://globo989.com/",
     "cros": false,
-    "stream": "https://ais-sa2.cdnstream1.com/2531_32.aac",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/GLOBO_989AAC_SC",
     "features": "/img/central-america/guatemala/fm-globo-guatemala.png",
-    "schedule": "https://api.webrad.io/data/playlist/9/fm-globo-guatemala?time="
+    "schedule": "https://api.webrad.io/data/playlist/9/fm-globo-guatemala?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/GLOBO_989AAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://ais-sa2.cdnstream1.com/2531_32.aac",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "98.9 FM"
   },
   "punto": {
     "title": "Radio Punto (Ciudad de Guatemala)",
@@ -179,12 +275,25 @@
   },
   "radio-mia-937": {
     "title": "Radio Mía",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://mia937.com/",
     "cros": false,
-    "stream": "https://ais-sa2.cdnstream1.com/2526_32.aac",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIAAAC_SC",
     "features": "/img/central-america/guatemala/radio-mia-937.png",
-    "schedule": "https://api.webrad.io/data/playlist/9/radio-mia-937?time="
+    "schedule": "https://api.webrad.io/data/playlist/9/radio-mia-937?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/MIAAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://ais-sa2.cdnstream1.com/2526_32.aac",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "93.7 FM"
   },
   "kiss-fm": {
     "title": "Kiss FM (Ciudad de Guatemala)",
@@ -208,9 +317,22 @@
     "type": "audio/mpeg",
     "url": "https://www.lamega.com.gt/",
     "cros": false,
-    "stream": "https://sh4.radioonlinehd.com:8564/stream",
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_MEGA_SC",
     "features": "/img/central-america/guatemala/la-mega.png",
-    "schedule": "https://api.webrad.io/data/playlist/9/la-mega?time="
+    "schedule": "https://api.webrad.io/data/playlist/9/la-mega?time=",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_MEGA_SC",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://sh4.radioonlinehd.com:8564/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "107.7 FM"
   },
   "atmosfera": {
     "title": "Atmósfera FM",
@@ -232,11 +354,24 @@
   },
   "ilumina": {
     "title": "Ilumina FM (Ciudad de Guatemala)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://ilumina.fm/",
     "cros": false,
-    "stream": "https://ss.redradios.net:8026/stream",
-    "features": "/img/central-america/guatemala/ilumina.png"
+    "stream": "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio/6793dcfc099ac631ddd67e05/67c5cc3b28ec658a8c7848a6/icecast.audio",
+    "features": "/img/central-america/guatemala/ilumina.png",
+    "streams": [
+      {
+        "url": "https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio/6793dcfc099ac631ddd67e05/67c5cc3b28ec658a8c7848a6/icecast.audio",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://ss.redradios.net:8026/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "98.1 FM"
   },
   "stereo-100": {
     "title": "Stereo Cien (Quetzaltenango)",
@@ -252,8 +387,21 @@
     "type": "audio/mpeg",
     "url": "https://radioestrella.net/",
     "cros": false,
-    "stream": "https://sh1.radioonlinehd.com:8000/;",
-    "features": "/img/central-america/guatemala/estrella.png"
+    "stream": "https://stream.zeno.fm/fhgeiizn0xguv",
+    "features": "/img/central-america/guatemala/estrella.png",
+    "streams": [
+      {
+        "url": "https://stream.zeno.fm/fhgeiizn0xguv",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://sh1.radioonlinehd.com:8000/;",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "89.3 FM"
   },
   "maria": {
     "title": "Radio María",
@@ -287,8 +435,21 @@
     "type": "audio/mpeg",
     "url": "https://estereosalvaciongt.com/",
     "cros": false,
-    "stream": "https://server.radiogs.org:7045/stream/1/",
-    "features": "/img/central-america/guatemala/estereo-salvacion.png"
+    "stream": "https://radiozone.org/8072/stream/1/",
+    "features": "/img/central-america/guatemala/estereo-salvacion.png",
+    "streams": [
+      {
+        "url": "https://radiozone.org/8072/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://server.radiogs.org:7045/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "92.3 FM"
   },
   "chimalteca-chimaltenango": {
     "title": "La Chimalteca (Chimaltenango)",
@@ -319,9 +480,22 @@
     "title": "Stereo Hits",
     "type": "audio/mpeg",
     "url": "http://stereohits967.com/",
-    "cros": true,
-    "stream": "https://stream.zeno.fm/cbf77nz72k8uv",
-    "features": "/img/central-america/guatemala/stereo-hits.png"
+    "cros": false,
+    "stream": "https://cast5.my-control-panel.com/proxy/stereohits/stream",
+    "features": "/img/central-america/guatemala/stereo-hits.png",
+    "streams": [
+      {
+        "url": "https://cast5.my-control-panel.com/proxy/stereohits/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.zeno.fm/cbf77nz72k8uv",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "96.7 FM"
   },
   "tic-tac-guatemala": {
     "title": "Radio Tic Tac",
@@ -335,9 +509,22 @@
     "title": "Radio Norte",
     "type": "audio/mpeg",
     "url": "http://radionorte680.com/",
-    "cros": true,
-    "stream": "https://stream.zeno.fm/a68m31ux5k8uv",
-    "features": "/img/central-america/guatemala/norte-fm.png"
+    "cros": false,
+    "stream": "https://cast5.my-control-panel.com/proxy/radionorte/stream",
+    "features": "/img/central-america/guatemala/norte-fm.png",
+    "streams": [
+      {
+        "url": "https://cast5.my-control-panel.com/proxy/radionorte/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.zeno.fm/a68m31ux5k8uv",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "97.1 FM"
   },
   "tgw": {
     "title": "Radio TGW (Ciudad de Guatemala)",
@@ -366,10 +553,77 @@
   },
   "club": {
     "title": "Club Radio (Antigua Guatemala)",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "",
     "cros": false,
-    "stream": "https://ais-sa2.cdnstream1.com/2539_32.aac",
-    "features": "/img/central-america/guatemala/club.png"
+    "stream": "https://playerservices.streamtheworld.com/api/livestream-redirect/CLUB_RADIOAAC_SC",
+    "features": "/img/central-america/guatemala/club.png",
+    "streams": [
+      {
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CLUB_RADIOAAC_SC",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://ais-sa2.cdnstream1.com/2539_32.aac",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "102.5 FM"
+  },
+  "maya": {
+    "title": "FM Maya (San Benito)",
+    "type": "audio/aac",
+    "signal": "99.3 FM",
+    "url": "https://fmmaya.com/",
+    "cros": false,
+    "stream": "https://app0103.sonicpanelradio.com:8194/stream/1/",
+    "streams": [
+      {
+        "url": "https://app0103.sonicpanelradio.com:8194/stream/1/",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "http://app0103.sonicpanelradio.com:8194/stream/1/",
+        "type": "audio/aac",
+        "cros": true
+      }
+    ],
+    "features": "/img/central-america/guatemala/maya.png",
+    "source": "instant-audio"
+  },
+  "megamax": {
+    "title": "Megamax",
+    "type": "audio/mpeg",
+    "signal": "90.5 FM",
+    "url": "",
+    "cros": false,
+    "stream": "https://stream.zeno.fm/2hp85hx40a0uv",
+    "features": "/img/central-america/guatemala/megamax.png",
+    "source": "instant-audio"
+  },
+  "radio-nacional-tgw-107-3-fm-ciudad-de-guatemala": {
+    "title": "Radio Nacional TGW 107.3 FM (Ciudad de Guatemala)",
+    "type": "audio/mpeg",
+    "signal": "107.3 FM",
+    "url": "https://radiotgw.gob.gt/",
+    "cros": false,
+    "stream": "https://stream.radiotgw.gob.gt/8002/stream/1/",
+    "streams": [
+      {
+        "url": "https://stream.radiotgw.gob.gt/8002/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://stream.radiotgw.gob.gt:8002/stream/1/",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "features": "/img/central-america/guatemala/radio-nacional-tgw-107-3-fm-ciudad-de-guatemala.png",
+    "source": "instant-audio"
   }
 }

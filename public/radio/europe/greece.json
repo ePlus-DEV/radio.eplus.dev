@@ -73,10 +73,23 @@
   "kalamaria-fm": {
     "title": "Καλαμαριά FM",
     "type": "audio/mpeg",
-    "url": "",
+    "url": "https://www.kalamariafm.gr/",
     "cros": false,
-    "stream": "https://ice.greekstream.net/focusfm_128",
-    "features": "/img/europe/greece/kalamaria-fm.png"
+    "stream": "https://ice.greekstream.net/gnomi",
+    "features": "/img/europe/greece/kalamaria-fm.png",
+    "streams": [
+      {
+        "url": "https://ice.greekstream.net/gnomi",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://ice.greekstream.net/focusfm_128",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "101.7 FM"
   },
   "en-lefko": {
     "title": "En Lefko",
@@ -89,12 +102,25 @@
   },
   "athens-up": {
     "title": "Athens Up Radio",
-    "type": "audio/mpeg",
+    "type": "audio/aac",
     "url": "https://athensupradio.wixsite.com/athensupradio",
     "cros": false,
-    "stream": "https://stream.radiojar.com/9ndpdg3c0s8uv",
+    "stream": "https://athensupradio.evostream.gr/listen/up_radio_-_athens/radio.mp3",
     "features": "/img/europe/greece/athens-up.png",
-    "schedule": "https://api.webrad.io/data/playlist/148/athens-up?time="
+    "schedule": "https://api.webrad.io/data/playlist/148/athens-up?time=",
+    "streams": [
+      {
+        "url": "https://athensupradio.evostream.gr/listen/up_radio_-_athens/radio.mp3",
+        "type": "audio/aac",
+        "cros": false
+      },
+      {
+        "url": "https://stream.radiojar.com/9ndpdg3c0s8uv",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "88.6 FM"
   },
   "diesi-fm": {
     "title": "δίεση FM",
@@ -161,9 +187,22 @@
     "type": "audio/mpeg",
     "url": "https://ellinadikofm.gr/",
     "cros": false,
-    "stream": "https://kazura.site:8000/radio.mp3",
+    "stream": "https://webradios.stream:8020/live",
     "features": "/img/europe/greece/ellinadiko-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/148/ellinadiko-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/148/ellinadiko-fm?time=",
+    "streams": [
+      {
+        "url": "https://webradios.stream:8020/live",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "https://kazura.site:8000/radio.mp3",
+        "type": "audio/mpeg",
+        "cros": false
+      }
+    ],
+    "signal": "102.0 FM"
   },
   "best-92-6-fm": {
     "title": "Best",
@@ -284,10 +323,23 @@
     "title": "Venus",
     "type": "audio/mpeg",
     "url": "https://venusfm.gr/",
-    "cros": true,
-    "stream": "http://sh.onweb.gr:8808/stream/1/",
+    "cros": false,
+    "stream": "https://cast6.my-control-panel.com/proxy/venus1051/stream",
     "features": "/img/europe/greece/venus-fm.png",
-    "schedule": "https://api.webrad.io/data/playlist/148/venus-fm?time="
+    "schedule": "https://api.webrad.io/data/playlist/148/venus-fm?time=",
+    "streams": [
+      {
+        "url": "https://cast6.my-control-panel.com/proxy/venus1051/stream",
+        "type": "audio/mpeg",
+        "cros": false
+      },
+      {
+        "url": "http://sh.onweb.gr:8808/stream/1/",
+        "type": "audio/mpeg",
+        "cros": true
+      }
+    ],
+    "signal": "105.1 FM"
   },
   "1055-rock": {
     "title": "1055 Rock",
