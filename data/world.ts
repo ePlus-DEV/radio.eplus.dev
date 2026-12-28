@@ -62,7 +62,7 @@ const world = {
       "flag": "/img/africa/flags/madagascar.png",
       "data": "/assets/radio/africa/madagascar.json",
       "timezone": "Indian/Antananarivo",
-      "station": 34
+      "station": 35
     },
     "morocco": {
       "name": "world.africa.morocco",
@@ -604,6 +604,13 @@ const world = {
       "flag": "/img/north-america/flags/trinidad-and-tobago.png",
       "data": "/assets/radio/north-america/trinidad-and-tobago.json",
       "timezone": "America/Port_of_Spain",
+      "station": 0
+    },
+    "united-states": {
+      "name": "world.north_america.united_states",
+      "flag": "/img/north-america/flags/united-states.png",
+      "data": "/assets/radio/north-america/united-states.json",
+      "timezone": "America/New_York",
       "station": 0
     }
   },
