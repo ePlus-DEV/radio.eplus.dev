@@ -401,5 +401,27 @@
     "stream": "https://icecast.teveo.cu/9VVnwcww",
     "features": "/img/north-america/cuba/nuevitas.png",
     "source": "instant-audio"
+  },
+  "romance106": {
+    "title": "Romance106",
+    "description": "Romantic ballads and Latin pop in Spanish from Santa Clara, Villa Clara, Cuba.",
+    "type": "audio/mpeg",
+    "url": "https://www.wner.es/#romance",
+    "category": "Romantic ballads and Latin pop",
+    "language": "Spanish",
+    "cros": false,
+    "stream": "https://s13.myradiostream.com:41400/listen.mp3",
+    "features": "/img/north-america/cuba/romance106.png"
+  },
+  "neonradio-xl": {
+    "title": "NeonRadio XL",
+    "description": "Latin and international music presented in Spanish from Santa Clara, Villa Clara, Cuba.",
+    "type": "audio/mpeg",
+    "url": "https://www.wner.es/#neon",
+    "category": "Latin and international music",
+    "language": "Spanish",
+    "cros": false,
+    "stream": "https://s12.myradiostream.com:16754/listen.mp3",
+    "features": "/img/north-america/cuba/neonradio-xl.png"
   }
 }
