@@ -62,7 +62,7 @@ const world = {
       "flag": "/img/africa/flags/madagascar.png",
       "data": "/assets/radio/africa/madagascar.json",
       "timezone": "Indian/Antananarivo",
-      "station": 34
+      "station": 35
     },
     "morocco": {
       "name": "world.africa.morocco",

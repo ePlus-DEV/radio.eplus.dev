@@ -389,5 +389,17 @@
     "stream": "https://securestreams.autopo.st:2584/;",
     "features": "/img/africa/madagascar/sioka-fm-106.png",
     "source": "instant-audio"
+  },
+  "radio-soafy-103-fm": {
+    "title": "Radio SOAFY 103 FM",
+    "description": "Local news, live discussions and Malagasy music from Antsohihy, Sofia, Madagascar.",
+    "type": "audio/mpeg",
+    "signal": "103.0 FM",
+    "url": "https://radiosoafy.mg/",
+    "category": "Local news, talk and Malagasy music",
+    "language": "French and Malagasy",
+    "cros": false,
+    "stream": "https://play.radioking.io/radio-soafy",
+    "features": "/img/africa/madagascar/radio-soafy-103-fm.png"
   }
 }
