@@ -605,6 +605,13 @@ const world = {
       "data": "/assets/radio/north-america/trinidad-and-tobago.json",
       "timezone": "America/Port_of_Spain",
       "station": 0
+    },
+    "united-states": {
+      "name": "world.north_america.united_states",
+      "flag": "/img/north-america/flags/united-states.png",
+      "data": "/assets/radio/north-america/united-states.json",
+      "timezone": "America/New_York",
+      "station": 0
     }
   },
   "oceania": {
