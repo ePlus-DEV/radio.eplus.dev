@@ -1,0 +1,54 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+
+const readJson = path => JSON.parse(
+  readFileSync(new URL('../' + path, import.meta.url), 'utf8'),
+);
+
+const world = readJson('public/radio/world.json');
+const catalog = readJson('public/radio/north-america/united-states.json');
+
+test('United States is a North America country with flag, data and timezone', () => {
+  const entry = world.north_america['united-states'];
+  assert.ok(entry, 'united-states must exist in world metadata');
+  assert.equal(entry.name, 'world.north_america.united_states');
+  assert.equal(entry.flag, '/img/north-america/flags/united-states.png');
+  assert.equal(entry.data, '/assets/radio/north-america/united-states.json');
+  assert.equal(entry.timezone, 'America/New_York');
+  assert.ok(existsSync(new URL('../public' + entry.flag, import.meta.url)));
+});
+
+test('all seven locales name the United States', () => {
+  for (const name of ['en-US', 'vi-VN', 'fr-FR', 'ja-JP', 'ru-RU', 'zh-CN', 'zh-TW']) {
+    const lang = readJson('lang/' + name + '.json');
+    assert.ok(
+      typeof lang.world.north_america.united_states === 'string'
+        && lang.world.north_america.united_states.trim(),
+      name,
+    );
+  }
+});
+
+test('United States catalog seeds verified stations including La Pegadera Digital', () => {
+  assert.equal(Object.keys(catalog).length, 18);
+  for (const slug of ['npr-24-hour', 'kexp', 'kcrw-89-9-fm', 'jazz24', 'wqxr', 'la-pegadera-digital']) {
+    assert.ok(catalog[slug], slug + ' must be listed');
+  }
+  const pegadera = catalog['la-pegadera-digital'];
+  assert.equal(pegadera.title, 'La Pegadera Digital');
+  assert.equal(pegadera.type, 'audio/aac');
+  assert.equal(pegadera.stream, 'https://s4.radio.co/s1d29c8a13/low');
+  assert.equal(pegadera.language, 'Spanish');
+});
+
+test('every United States station has an HTTPS stream and local PNG artwork', () => {
+  for (const [slug, entry] of Object.entries(catalog)) {
+    assert.match(entry.stream, /^https:\/\//, slug);
+    assert.equal(entry.cros, false, slug);
+    assert.match(entry.features, /^\/img\/north-america\/united-states\/.+\.png$/, slug);
+    const logo = readFileSync(new URL('../public' + entry.features, import.meta.url));
+    assert.deepEqual([...logo.subarray(0, 4)], [0x89, 0x50, 0x4e, 0x47], slug);
+    assert.ok(logo.length > 512, slug + ' artwork should not be an empty placeholder');
+  }
+});
