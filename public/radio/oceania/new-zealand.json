@@ -138,7 +138,15 @@
     "cros": false,
     "stream": "https://rhema-radio.streamguys1.com/rhema-lifefm.mp3",
     "features": "/img/oceania/new-zealand/life-auckland.png",
-    "schedule": "https://api.webrad.io/data/playlist/71/life-auckland?time="
+    "schedule": "https://api.webrad.io/data/playlist/71/life-auckland?time=",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 96,
+      "sampleRateHz": 48000,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:55Z"
+    }
   },
   "virsa-nz": {
     "title": "Radio Virsa NZ",
@@ -331,7 +339,15 @@
     "cros": false,
     "stream": "https://station.thecheese.co.nz/listen/the_cheese/aac",
     "features": "/img/oceania/new-zealand/the-cheese.png",
-    "schedule": "https://api.webrad.io/data/playlist/71/the-cheese?time="
+    "schedule": "https://api.webrad.io/data/playlist/71/the-cheese?time=",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 192,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:43:02Z"
+    }
   },
   "heads": {
     "title": "Heads",
@@ -348,7 +364,14 @@
     "url": "https://www.rnz.co.nz/international",
     "cros": false,
     "stream": "https://stream-ice.radionz.co.nz/international_aac64",
-    "features": "/img/oceania/new-zealand/new-zealand-international.png"
+    "features": "/img/oceania/new-zealand/new-zealand-international.png",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:43:04Z"
+    }
   },
   "coast-fm-nz-christchurch": {
     "title": "Coast FM NZ (Christchurch)",

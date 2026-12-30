@@ -19,7 +19,14 @@
         "cros": true
       }
     ],
-    "signal": "1026 AM"
+    "signal": "1026 AM",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 56,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:32Z"
+    }
   },
   "abc-national": {
     "title": "ABC Radio National",
@@ -65,7 +72,14 @@
         "cros": false
       }
     ],
-    "signal": "Stream"
+    "signal": "Stream",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 56,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:32Z"
+    }
   },
   "2sm": {
     "title": "2SM",
@@ -269,7 +283,15 @@
     "url": "https://radiometro.com.au/",
     "cros": false,
     "stream": "https://stream.radiometro.com.au/stream/1/",
-    "features": "/img/oceania/australia/metro.png"
+    "features": "/img/oceania/australia/metro.png",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:46Z"
+    }
   },
   "fbi": {
     "title": "FBi Radio",
