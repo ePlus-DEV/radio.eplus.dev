@@ -183,6 +183,7 @@
 </template>
 
 <script lang="ts" setup>
+import { createHlsSession, listenForNativeHlsReady } from "~/utils/hls-session.mjs";
 import { useListeningStore } from "~/stores/listening";
 import { isCustomStreamStation } from "~/utils/custom-radio-streams.mjs";
 import { useListeningDurationStore } from "~/stores/listeningDuration";
@@ -414,6 +415,8 @@ const setPlayerMini = (value: boolean): void => {
 };
 
 let hlsInstance: any = null;
+let hlsSession: ReturnType<typeof createHlsSession> | null = null;
+let detachNativeReady: (() => void) | null = null;
 let detachNativeHlsMetadata: (() => void) | null = null;
 const hlsSongBuffer = createTimedHlsTrackBuffer({ appleMusic: true });
 
@@ -428,8 +431,6 @@ let pausedAtMs = 0;
 
 const RECONNECT_BASE_DELAY = 1200;
 
-let hlsNetworkRecoveryCount = 0;
-let hlsMediaRecoveryCount = 0;
 
 const hlsLevelBitrates = ref<Array<{ bitrate?: number }>>([]);
 const sourceList = computed<RadioSource[]>(() => {
@@ -603,11 +604,11 @@ const destroyHls = (): void => {
   hlsLevelBitrates.value = [];
   detachNativeHlsMetadata?.();
   detachNativeHlsMetadata = null;
-  if (!hlsInstance) return;
-  hlsInstance.destroy();
+  detachNativeReady?.();
+  detachNativeReady = null;
+  hlsSession?.destroy();
+  hlsSession = null;
   hlsInstance = null;
-  hlsNetworkRecoveryCount = 0;
-  hlsMediaRecoveryCount = 0;
 };
 
 const clearReconnectTimer = (): void => {
@@ -840,102 +841,67 @@ const configureHlsSource = async (
 
     if (autoplay && !userPaused.value) {
       // Register before load(): cached/native manifests can become ready immediately.
-      media.addEventListener(
-        "loadedmetadata",
-        () => {
-          if (version !== sourceVersion || userPaused.value) return;
-          void tryPlay();
-        },
-        { once: true },
-      );
+      detachNativeReady = listenForNativeHlsReady(media, () => {
+        if (version !== sourceVersion || userPaused.value) return;
+        void tryPlay();
+      });
       startFallbackProbe();
     }
     media.load();
     return;
   }
 
-  hlsInstance = new Hls();
-  // Feature-detect real timed ID3 inside HLS already decoded by hls.js.
-  // This is not audio fingerprinting; no metadata => no guessed song.
-  // Never inspect or log Apple accessKey / tokenized stream URLs.
   const metadataStationUrl = props.stationUrl;
-  if (metadataStationUrl?.startsWith('/global-radio/apple-music/')) {
-    hlsInstance.on(Hls.Events.FRAG_PARSING_METADATA, (_event: unknown, data: { samples?: unknown[] }) => {
-      if (version !== sourceVersion || userPaused.value
-        || playback.station?.url !== metadataStationUrl) return;
-      hlsSongBuffer.add(data?.samples);
-      flushHlsSongMetadata();
-    });
-  }
-  hlsInstance.on(Hls.Events.MEDIA_ATTACHED, () => {
-    if (version !== sourceVersion || !hlsInstance) return;
-    hlsInstance.loadSource(source.src);
-  });
-
-  hlsInstance.on(Hls.Events.MANIFEST_PARSED, () => {
-    if (version !== sourceVersion) return;
-
-    hlsLevelBitrates.value = Array.isArray(hlsInstance?.levels)
-      ? hlsInstance.levels.map((level: any) => ({ bitrate: Number(level?.bitrate) || 0 }))
-      : [];
-    applyHlsQuality(hlsInstance, preferences.streamQuality);
-
-    clearReconnectTimer();
-    streamError.value = false;
-
-    if (autoplay && !userPaused.value) {
-      startFallbackProbe();
-      void tryPlay();
-    }
-  });
-
-  hlsInstance.on(Hls.Events.ERROR, (_event: unknown, data: any) => {
-    if (version !== sourceVersion || !data?.fatal || !hlsInstance) return;
-    sourceFailureReason.value = playbackFailureReason({ hlsType: data.type });
-    clearStablePlaybackTimer();
-    if (!preferences.autoReconnect) { stopPlaybackFailure(); return; }
-
-    waiting.value = false;
-    playing.value = false;
-
-    if (!online.value) {
-      clearFallbackProbeTimer();
-      return;
-    }
-
-    if (
-      data.type === Hls.ErrorTypes.NETWORK_ERROR &&
-      hlsNetworkRecoveryCount < 1
-    ) {
-      hlsNetworkRecoveryCount += 1;
+  hlsSession = createHlsSession(Hls, {
+    isCurrent: () => version === sourceVersion && mediaElement.value === media,
+    onMetadata: metadataStationUrl?.startsWith('/global-radio/apple-music/')
+      ? (data: { samples?: unknown[] }) => {
+          if (userPaused.value || playback.station?.url !== metadataStationUrl) return;
+          hlsSongBuffer.add(data?.samples);
+          flushHlsSongMetadata();
+        }
+      : undefined,
+    onReady: (engine: any) => {
+      hlsLevelBitrates.value = Array.isArray(engine.levels)
+        ? engine.levels.map((level: any) => ({ bitrate: Number(level?.bitrate) || 0 }))
+        : [];
+      applyHlsQuality(engine, preferences.streamQuality);
+      clearReconnectTimer();
+      streamError.value = false;
+      if (autoplay && !userPaused.value) {
+        startFallbackProbe();
+        void tryPlay();
+      }
+    },
+    onFailure: (type: string) => {
+      if (userPaused.value) {
+        // A fatal paused session cannot be reused. Only a new Play may reconnect.
+        activeResolvedSrc = "";
+        destroyHls();
+        return false;
+      }
+      sourceFailureReason.value = playbackFailureReason({ hlsType: type });
+      clearStablePlaybackTimer();
+      if (!preferences.autoReconnect) {
+        stopPlaybackFailure();
+        return false;
+      }
+      waiting.value = false;
+      playing.value = false;
+      if (!online.value) clearFallbackProbeTimer();
+      return online.value;
+    },
+    onRecover: () => {
       waiting.value = true;
-      hlsInstance.startLoad();
       startFallbackProbe();
-      return;
-    }
-
-    if (
-      data.type === Hls.ErrorTypes.MEDIA_ERROR &&
-      hlsMediaRecoveryCount < 1
-    ) {
-      hlsMediaRecoveryCount += 1;
-      waiting.value = true;
-      hlsInstance.recoverMediaError();
-      startFallbackProbe();
-      return;
-    }
-
-    unsupportedSource.value = data.type === Hls.ErrorTypes.MEDIA_ERROR;
-    // Never log full stream URLs: some providers use tokenized query strings.
-    console.warn("Fatal HLS playback error", {
-      type: data.type,
-      details: data.details,
-      sourceIndex: activeSourceIndex.value + 1,
-    });
-    scheduleReconnect();
+    },
+    onFallback: (unsupported: boolean) => {
+      unsupportedSource.value = unsupported;
+      scheduleReconnect();
+    },
   });
-
-  hlsInstance.attachMedia(media);
+  hlsInstance = hlsSession.engine;
+  hlsSession.attach(media, source.src);
 };
 
 const stopPlaybackFailure = (): void => {
@@ -1072,8 +1038,10 @@ const scheduleReconnect = (): void => {
   waiting.value = true;
   pendingAutoPlay.value = true;
 
+  const version = sourceVersion;
   reconnectTimer = setTimeout(() => {
     reconnectTimer = null;
+    if (version !== sourceVersion || userPaused.value || !online.value || !preferences.autoReconnect) return;
     advanceFallbackSource();
   }, RECONNECT_BASE_DELAY);
 };

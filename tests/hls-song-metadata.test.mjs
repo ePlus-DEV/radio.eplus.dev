@@ -124,7 +124,7 @@ test('wire actual hls.js metadata to existing player and queue, not another stre
   const player = await readFile(new URL('../components/player/Player.vue', import.meta.url), 'utf8');
   const realtime = await readFile(new URL('../composables/useStationRealtime.ts', import.meta.url), 'utf8');
   const store = await readFile(new URL('../stores/playback.ts', import.meta.url), 'utf8');
-  assert.match(player, /Hls\.Events\.FRAG_PARSING_METADATA/);
+  assert.match(await readFile(new URL('../utils/hls-session.mjs', import.meta.url), 'utf8'), /Hls\.Events\.FRAG_PARSING_METADATA/);
   assert.match(player, /attachNativeHlsSongMetadata\(media, version\)/);
   assert.match(player, /extractNativeHlsId3Track\(track\.activeCues, \{ appleMusic: true \}\)/);
   assert.match(player, /detachNativeHlsMetadata\?\.\(\)/);
