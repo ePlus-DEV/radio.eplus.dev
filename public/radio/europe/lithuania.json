@@ -16,7 +16,7 @@
     "url": "http://www.pliusas.fm/",
     "cros": true,
     "stream": "http://radio.m-1.fm/m1plius/mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/m-1-plius-monogram.svg",
     "source": "radio-browser:9612c706-0601-11e8-ae97-52543be04c81"
   },
   "laluna-mp3": {
@@ -46,7 +46,7 @@
     "url": "https://www.ziniuradijas.lt/easy-fm/",
     "cros": false,
     "stream": "https://netradio.ziniur.lt/easyfm.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/easy-fm-monogram.svg",
     "source": "radio-browser:38129622-6899-11ea-9d09-52543be04c81"
   },
   "zipfm": {
@@ -74,7 +74,7 @@
     "url": "https://radio.m-1.fm/m-1dance/aac",
     "cros": false,
     "stream": "https://radio.m-1.fm/m-1dance/aac",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/m-1-dance-monogram.svg",
     "source": "radio-browser:79625aa6-cf6a-4daa-b0e8-6da0b103eaa3"
   },
   "radiocentras": {
@@ -84,7 +84,7 @@
     "url": "https://rc.lt/",
     "cros": false,
     "stream": "https://stream2.rc.lt/rc128.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/radiocentras-0b5592b3.png",
     "source": "radio-browser:b56671bc-2a27-40a2-84ac-5c474217ca8c"
   },
   "m-1-aac": {
@@ -94,7 +94,7 @@
     "url": "http://www.m-1.fm/",
     "cros": true,
     "stream": "http://stream.m-1.fm/M-1aacp",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/m-1-aac-monogram.svg",
     "source": "radio-browser:963d153d-0601-11e8-ae97-52543be04c81"
   },
   "m-1": {
@@ -103,7 +103,7 @@
     "url": "http://m-1.lt/",
     "cros": false,
     "stream": "https://stream.m-1.fm/m1/aacp64",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/m-1-monogram.svg",
     "source": "radio-browser:4a097926-fed9-4d61-8ed0-bc8fcf66df83",
     "streams": [
       {
@@ -160,7 +160,8 @@
     "url": "http://www.startfm.lt/",
     "cros": true,
     "stream": "http://eteris.startfm.lt/startfm.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/start-fm-94-2-mhz-vilnius-mp3-logo.webp",
+    "artwork_source_url": "https://startfm.lt/startfm_logo.png",
     "source": "radio-browser:9615943c-0601-11e8-ae97-52543be04c81"
   },
   "mano-fm": {
@@ -169,7 +170,7 @@
     "url": "http://manofm.lt/new/",
     "cros": true,
     "stream": "http://klausyk.manofm.lt:8000/Icecast2",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/mano-fm-monogram.svg",
     "source": "radio-browser:b4431493-7fea-438c-9e3d-58c00d9f40d5"
   },
   "marijos-radijas": {
@@ -179,7 +180,7 @@
     "url": "http://www.marijosradijas.lt/",
     "cros": true,
     "stream": "http://stream.marijosradijas.lt:8001/marijosradijas.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/marijos-radijas-monogram.svg",
     "source": "radio-browser:bb99cddc-0054-4f6c-9913-cf78470b4d7c"
   },
   "palanga-street-radio": {
@@ -228,7 +229,7 @@
     "url": "https://radijas.org",
     "cros": true,
     "stream": "http://maidas.kli.lt:8000/admin.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/mazeikiu-aidas-monogram.svg",
     "source": "radio-browser:9d53edd7-5e1d-11e9-a622-52543be04c81"
   },
   "pmr-lt-world-music-radio": {
@@ -258,7 +259,7 @@
     "url": "https://radijas.org",
     "cros": true,
     "stream": "http://radio.15min.lt:8000/neringafm",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/neringa-fm-monogram.svg",
     "source": "radio-browser:fc2b3444-4a56-4dfc-bbbe-327c913d269b"
   },
   "tau": {
@@ -268,7 +269,7 @@
     "url": "http://www.tau.lt/",
     "cros": true,
     "stream": "http://radijas.tau.lt:8000/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/tau-monogram.svg",
     "source": "radio-browser:773bbd5a-41fe-11e8-b74d-52543be04c81"
   },
   "play-radio": {
@@ -277,7 +278,7 @@
     "url": "https://n08.radiojar.com/d9cm273ystzuv",
     "cros": false,
     "stream": "https://n08.radiojar.com/d9cm273ystzuv",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/play-radio-monogram.svg",
     "source": "radio-browser:4c65c801-7411-462c-9c0b-e7c1741e1c6e"
   },
   "vilnius-fm": {
@@ -305,7 +306,7 @@
     "url": "http://manofm.lt/new/",
     "cros": true,
     "stream": "http://stream.manofm.lt/listen?",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/mano-fm-lt-monogram.svg",
     "source": "radio-browser:1270309f-8058-4bf0-ace7-5ee437332de0"
   },
   "gold-fm": {
@@ -342,7 +343,7 @@
     "url": "https://radijas.org",
     "cros": true,
     "stream": "http://185.11.24.72:8000/neringafm",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/neringafm-monogram.svg",
     "source": "radio-browser:370189e7-3883-499d-bf89-701906716c65"
   },
   "power-hit-radio-lt": {
@@ -352,7 +353,7 @@
     "url": "https://powerhitradio.tv3.lt/",
     "cros": false,
     "stream": "https://ice.leviracloud.eu/phr192-mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/power-hit.png",
     "source": "radio-browser:c3b21b89-73da-4aec-b762-d9236c1a27ce"
   },
   "rock-radio": {
@@ -362,7 +363,7 @@
     "url": "https://rockradio.lt/",
     "cros": true,
     "stream": "http://65.21.202.84:8026/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/rock-radio-monogram.svg",
     "source": "radio-browser:99ad8f21-596f-4216-b3c6-da9ee9dd9a00"
   },
   "power-hit-radio-lt-45cdda89": {
@@ -371,7 +372,7 @@
     "url": "https://powerhitradio.tv3.lt/",
     "cros": false,
     "stream": "https://n02a-eu.rcs.revma.com/f31w7e0fveuvv",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/power-hit.png",
     "source": "radio-browser:45cdda89-9ef0-4cab-802f-9c9fdf117b8c"
   },
   "m-1-plius-330c6d80": {
@@ -380,7 +381,7 @@
     "url": "https://www.pliusas.fm/",
     "cros": false,
     "stream": "https://radio.m-1.fm/m1plius/aacp64",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/m-1-plius-330c6d80-monogram.svg",
     "source": "radio-browser:330c6d80-ed43-4210-a0dd-6496e10ee966"
   },
   "kapsai": {
@@ -390,7 +391,7 @@
     "url": "https://www.facebook.com/radijaskapsai/",
     "cros": true,
     "stream": "http://91.211.246.42:8000/Kapsai-HD",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/kapsai-monogram.svg",
     "source": "radio-browser:fa44d9a2-69fd-4ed4-aca5-387ddc028851"
   },
   "mazeikiai-fm": {
@@ -400,7 +401,7 @@
     "url": "https://www.facebook.com/Mazeikiai.FM/",
     "cros": true,
     "stream": "http://91.211.246.42:8000/Mazeikiai",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/mazeikiai-fm-monogram.svg",
     "source": "radio-browser:ff04dbd9-38f7-4156-b174-d3fdd23e7c95"
   },
   "lrt-radijas": {
@@ -427,7 +428,8 @@
     "url": "https://powerradio.webstarts.com/",
     "cros": false,
     "stream": "https://cast1.my-control-panel.com/proxy/eventas/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/power-logo.webp",
+    "artwork_source_url": "https://files.secure.website/wscfus/4975061/uploads/power_radio_logo.gif",
     "source": "radio-browser:d134f955-f21e-4086-a572-c9cb5999f7e9"
   },
   "lrt-opus": {
@@ -445,7 +447,8 @@
     "url": "https://europeanhitradio.lt/",
     "cros": false,
     "stream": "https://stream.ehr.lt:8443/ehr",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/european-hit-radio-logo.webp",
+    "artwork_source_url": "https://europeanhitradio.lt/figma/ehr-logo-official-white.png",
     "source": "radio-browser:a4917182-7492-44d4-a0a9-782cc855cd39"
   },
   "geras-fm": {
@@ -472,7 +475,8 @@
     "url": "https://powerradio.yourwebsitespace.com/",
     "cros": true,
     "stream": "http://cast1.my-control-panel.com:8527/;",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/power-logo.webp",
+    "artwork_source_url": "https://files.secure.website/wscfus/4975061/uploads/power_radio_logo.gif",
     "source": "radio-browser:348fdcda-2321-4da6-86c0-d42e54b64006"
   },
   "zip-fm-is-kasetes": {
@@ -481,7 +485,8 @@
     "url": "https://zipfm.lt/",
     "cros": false,
     "stream": "https://klausyk.radijas.lt/listen/is-kasetes/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/zip-fm-is-kasetes-logo.webp",
+    "artwork_source_url": "https://zipfm.lt/media/site-icons/zipfm/favicon-32.png?v=1789027017",
     "source": "radio-browser:0f4365a7-96cf-4daf-b96d-9fe8a93096a6"
   },
   "topfm": {
@@ -508,7 +513,7 @@
     "url": "https://tavobalsas.fm/",
     "cros": false,
     "stream": "https://c18.radioboss.fm:8529/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/tavo-balsas-lt-monogram.svg",
     "source": "radio-browser:cc71aeb0-fe7e-458c-aa5e-c58ff9158b7a"
   },
   "pmr": {
@@ -528,7 +533,8 @@
     "url": "https://www.fred.fm/",
     "cros": false,
     "stream": "https://s10.webradio-hosting.com/proxy/fredradiolt/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/fred-film-radio-24-lietuviu-kalba-logo.webp",
+    "artwork_source_url": "https://www.fred.fm/wp-content/uploads/2014/12/Fred-Logo_trasp_-copia.png",
     "source": "radio-browser:b4d3e648-6c5e-4d08-8b6b-0b55a87a085f"
   },
   "kelyje-kaunas": {
@@ -537,7 +543,7 @@
     "url": "https://www.radijaskelyje.lt/",
     "cros": true,
     "stream": "http://212.95.45.82:8014/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/radijo-stotis-kelyje.png",
     "source": "radio-browser:b67bdd56-b31a-4c5a-b1fc-7e3a906939f1"
   },
   "relax-fm-100-hitu": {
@@ -546,7 +552,7 @@
     "url": "https://100hitu.lt/",
     "cros": false,
     "stream": "https://klausyk.radijas.lt/listen/100hitu/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/relax-fm.png",
     "source": "radio-browser:e003d249-6d3d-44a8-aa79-c8cc5bcfca74"
   },
   "pukas-lt": {
@@ -555,7 +561,7 @@
     "url": "https://pukas.lt/",
     "cros": true,
     "stream": "http://212.95.45.82:8000/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/pukas-lt-monogram.svg",
     "source": "radio-browser:3d651b1e-3355-4eab-9295-487a40f745a8"
   },
   "x-radio": {
@@ -564,7 +570,7 @@
     "url": "http://185.8.60.5:8000/;",
     "cros": true,
     "stream": "http://185.8.60.5:8000/;",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/x-radio-monogram.svg",
     "source": "radio-browser:374336f6-d115-4471-92c1-162195f114fa"
   },
   "radijo-musikii": {
@@ -582,7 +588,7 @@
     "url": "http://www.gerasfm.lt/",
     "cros": false,
     "stream": "https://stream.goldfm.lt/gerasfm.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/geras2-fm-monogram.svg",
     "source": "radio-browser:32078da8-5a4e-450e-9fd3-c2fc128b9cd7"
   },
   "lsg-radijas": {
@@ -601,7 +607,7 @@
     "url": "https://saulesradijas.lt/",
     "cros": true,
     "stream": "http://saule-mp3.vinlita.lt:8008/stream.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/saules-radijas-lt-monogram.svg",
     "source": "radio-browser:9c95a062-1333-4b7b-a987-0886e98130cd"
   },
   "relax-fm-sentimentai": {
@@ -610,7 +616,7 @@
     "url": "https://relaxfm.lt/",
     "cros": false,
     "stream": "https://klausyk.radijas.lt/listen/sentimentai/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/relax-fm.png",
     "source": "radio-browser:267e2897-d074-4bce-a3b4-815e28e42723"
   },
   "utenos-radijas": {
@@ -619,7 +625,8 @@
     "url": "https://utenosradijas.lt/",
     "cros": false,
     "stream": "https://gyvai.ursrv.eu/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/utenos-radijas-logo.webp",
+    "artwork_source_url": "https://utenosradijas.lt/assets/logo-wordmark.png",
     "source": "radio-browser:95b0996e-e162-4573-a85f-d0c098492fcc"
   },
   "kelyje-klaipeda": {
@@ -628,7 +635,7 @@
     "url": "https://www.radijaskelyje.lt/",
     "cros": true,
     "stream": "http://212.95.45.82:8024/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/radijo-stotis-kelyje.png",
     "source": "radio-browser:24575342-b243-4912-8a6a-a763d377f1f2"
   },
   "leproradio": {
@@ -655,7 +662,7 @@
     "url": "https://mp3islam.com/",
     "cros": false,
     "stream": "https://radio.mp3islam.com/listen/abdulbasit/radio.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/abdulbasit-abdulsamad-monogram.svg",
     "source": "radio-browser:653bb6ff-92ca-4c53-9c85-be957f7ec73b"
   },
   "gold-fm-263460df": {
@@ -664,7 +671,7 @@
     "url": "http://goldfm.lt/",
     "cros": false,
     "stream": "https://stream.goldfm.lt/goldfm.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/gold-fm.png",
     "source": "radio-browser:263460df-4482-4802-b4eb-8b5c26bcde4f"
   },
   "audiomastering-lt": {
@@ -673,7 +680,7 @@
     "url": "https://radio.audiomastering.lt/",
     "cros": true,
     "stream": "http://radio.audiomastering.lt:8000/hq",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/audiomastering-lt-monogram.svg",
     "source": "radio-browser:0cd4f3f1-0942-4cce-ab42-d891b6692454"
   },
   "radio-r": {
@@ -683,7 +690,8 @@
     "url": "https://radior.lt/",
     "cros": false,
     "stream": "https://stream1.relaxfm.lt/rrb128.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/radio-r-logo.webp",
+    "artwork_source_url": "https://radior.lt/wp-content/uploads/2024/09/radior-logo-color-1.png",
     "source": "radio-browser:1d047835-06d4-4fc4-93a7-b6511f02a7a6"
   },
   "mantinho-dance-pulse-fm": {
@@ -702,7 +710,8 @@
     "url": "https://e99.live/",
     "cros": false,
     "stream": "https://live.e99.live/main",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/estakada99-logo.webp",
+    "artwork_source_url": "https://e99.live/180x180.png",
     "source": "radio-browser:72b62bb4-df0f-4129-b11a-eb1b2f478335"
   },
   "pukas-2": {
@@ -722,7 +731,8 @@
     "url": "https://rdtk.me/",
     "cros": false,
     "stream": "https://rdtk.out.airtime.pro/rdtk_a",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/rdtk-logo.webp",
+    "artwork_source_url": "https://rdtk.me/wp-content/uploads/2026/04/cropped-лого-закругл-углы_-180x180.png",
     "source": "radio-browser:eeebf3a9-34b7-49d0-8d6f-b270d8a7e775"
   },
   "powerhitradio-lithuania": {
@@ -731,7 +741,7 @@
     "url": "https://powerhitradio.tv3.lt/",
     "cros": false,
     "stream": "https://stream.rcs.revma.com/f31w7e0fveuvv",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/power-hit.png",
     "source": "radio-browser:b3038d06-e18d-40d0-a697-fbe77fd80003"
   },
   "radio-3": {
@@ -741,7 +751,7 @@
     "url": "https://radio3.tv3.lt/",
     "cros": false,
     "stream": "https://n23-eu.rcs.revma.com/8cwskd80zxcwv?rj-ttl=5&rj-tok=AAABoLM9aPsAjNpxlJ9phX3bxg",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/radio-3-monogram.svg",
     "source": "radio-browser:4210734f-cb64-411a-b947-972ac97f99f4"
   },
   "radio-audiomastering-lt": {
@@ -770,7 +780,7 @@
     "url": "https://radio.eugenijus.lt/",
     "cros": true,
     "stream": "http://live.eugenijus.lt:9000/eugenijus",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/truckers-rave-monogram.svg",
     "source": "radio-browser:72e03db3-3f67-4f92-ac76-0d74d099da52"
   },
   "truckers-rave-f807f4e0": {
@@ -780,7 +790,7 @@
     "url": "https://radio.eugenijus.lt/",
     "cros": false,
     "stream": "https://myradio24.org/eugenijus",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/truckers-rave-f807f4e0-monogram.svg",
     "source": "radio-browser:f807f4e0-303b-4631-a263-e7840d529522"
   },
   "revo-banga-rock": {
@@ -790,7 +800,7 @@
     "url": "https://radijas.org",
     "cros": true,
     "stream": "http://sigi2kas.asuscomm.com:8000/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/lithuania/revo-banga-rock-monogram.svg",
     "source": "radio-browser:35162bfe-068b-47c4-a247-a50d4aa19625"
   },
   "fm99": {

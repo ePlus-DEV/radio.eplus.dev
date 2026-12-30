@@ -48,6 +48,7 @@
     "cros": false,
     "stream": "https://streams.kqed.org/kqedradio",
     "features": "/img/north-america/united-states/kqed-88-5-fm.png",
+    "artwork_source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/KQED-logo.svg/250px-KQED-logo.svg.png",
     "source": "radio-browser:1917c8c0-c1d8-4da8-b5db-971e3ac39f13",
     "technical": {
       "format": "MP3",
@@ -147,6 +148,7 @@
     "cros": false,
     "stream": "https://wxpnhi.xpn.org/xpnhi",
     "features": "/img/north-america/united-states/wxpn-88-5-fm.png",
+    "artwork_source_url": "https://xpn.org/wp-content/themes/astra-child/assets/images/wxpnSq150.jpg",
     "source": "radio-browser:960dd7a5-0601-11e8-ae97-52543be04c81",
     "technical": {
       "format": "MP3",
@@ -319,6 +321,7 @@
     "cros": false,
     "stream": "https://stream.radioparadise.com/aac-320",
     "features": "/img/north-america/united-states/radio-paradise.png",
+    "artwork_source_url": "https://vsh-smedia.radioparadise.com/uploads/RP_Logo_Flat_HCR_Green_1_18a033c355.png",
     "source": "radio-browser:c4b9884e-cf60-47f2-8643-18ff26cd54fd",
     "technical": {
       "format": "AAC",

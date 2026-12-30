@@ -691,7 +691,7 @@
     "url": "https://www.irishpubradio.com/index.php",
     "cros": true,
     "stream": "http://solid24.streamupsolutions.com:8026/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/iris-pub.png",
     "source": "radio-browser:db747080-d906-484c-9132-4b289dbb9c26"
   },
   "today-fm-instant-audio": {
@@ -721,7 +721,7 @@
     "url": "https://www.phever.ie/",
     "cros": true,
     "stream": "http://uk1.internet-radio.com:8200/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/phever-radio.png",
     "source": "radio-browser:a7683a1d-462c-4fa8-8ea1-e61c597371ed"
   },
   "zenith-classic-rock": {
@@ -741,7 +741,8 @@
     "url": "https://8radio.com/",
     "cros": false,
     "stream": "https://edge4.audioxi.com/8RADIO",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/8radio-logo.webp",
+    "artwork_source_url": "https://8radio.com/8radio-transparent-logo.png",
     "source": "radio-browser:91868544-2e2e-421d-b1ba-a67ac155d1c3"
   },
   "classic-hits-4fm": {
@@ -770,7 +771,7 @@
     "url": "https://www.rte.ie/radio/",
     "cros": false,
     "stream": "https://liveaudio.rte.ie/hls-radio/radio1/chunklist.m3u8",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/rte-radio-1.png",
     "source": "radio-browser:ca6de309-f3fc-4e52-80e7-eacb885dd318"
   },
   "rte-lyric-fm-instant-audio": {
@@ -790,7 +791,8 @@
     "url": "https://8radio.com/listen/8radio320k/",
     "cros": false,
     "stream": "https://stream.rcast.net/66127",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/8radio-logo.webp",
+    "artwork_source_url": "https://8radio.com/8radio-transparent-logo.png",
     "source": "radio-browser:6650bb57-12aa-41d3-8ae4-ed5dcf0909cd"
   },
   "christmas-fm-classical-carols": {
@@ -820,7 +822,7 @@
     "url": "https://gemradio.webs.com/",
     "cros": true,
     "stream": "http://95.217.34.48:8928/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/gem-radio-new-wave.png",
     "source": "radio-browser:1a67978d-cf66-4bdf-b902-31017f9b5936"
   },
   "rte-gold": {
@@ -830,7 +832,7 @@
     "url": "https://www.rte.ie/radio/",
     "cros": false,
     "stream": "https://liveaudio.rte.ie/hls-radio/gold/chunklist.m3u8",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/rte-gold.png",
     "source": "radio-browser:8f7e7bbb-bfe6-453c-9213-fdc2eb88a561"
   },
   "radio-zodiac-ireland": {
@@ -840,7 +842,7 @@
     "url": "http://www.radiozodiac.com/",
     "cros": true,
     "stream": "http://www.radioking.com/play/radio-zodiac-ireland",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/radio-zodiac-ireland-monogram.svg",
     "source": "radio-browser:92d157ae-2a18-11e8-91bf-52543be04c81"
   },
   "radio-maria-ireland": {
@@ -850,7 +852,7 @@
     "url": "http://www.radiomaria.ie/",
     "cros": true,
     "stream": "http://dreamsiteradiocp2.com:8014/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/radio-maria-ireland-monogram.svg",
     "source": "radio-browser:9615f63a-0601-11e8-ae97-52543be04c81"
   },
   "easy-radio-ireland-easy-mix": {
@@ -860,7 +862,7 @@
     "url": "https://easy.radio/station/47/665",
     "cros": false,
     "stream": "https://streaming.exclusive.radio/uber/easymix/icecast.audio",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/easy-radio-ireland-easy-mix-monogram.svg",
     "source": "radio-browser:aae9455c-4af5-43c5-9d6d-bfbf7ec50c86"
   },
   "christmas-fm-instant-audio": {
@@ -880,7 +882,7 @@
     "url": "https://trancepulsefm.ie/",
     "cros": true,
     "stream": "http://stream.trance.ie:8000/tpmixes",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/united-kingdom/trancepulse-fm.jpg",
     "source": "radio-browser:95d11361-31e0-4822-8204-5a0e05acfbfa"
   },
   "phever-radio": {
@@ -899,7 +901,7 @@
     "url": "https://trancepulsefm.ie/",
     "cros": false,
     "stream": "https://stream.trance.ie:8443/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/united-kingdom/trancepulse-fm.jpg",
     "source": "radio-browser:79f786a8-0f1b-494c-a965-1fd4f90bfb73"
   },
   "christmas-fm-ireland": {
@@ -947,7 +949,8 @@
     "url": "http://heartbeatfm.net/",
     "cros": true,
     "stream": "http://cast5.magicstreams.gr:8010/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/heartbeat-fm-logo.webp",
+    "artwork_source_url": "https://heartbeatfm.net/wp-content/uploads/2025/04/Heartbeat-Logo-Master.png",
     "source": "radio-browser:9615c387-0601-11e8-ae97-52543be04c81"
   },
   "rte-2-fm": {
@@ -956,7 +959,7 @@
     "url": "https://www.rte.ie/radio/2fm/",
     "cros": false,
     "stream": "https://icecast.rte.ie/2fm",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/rte-2fm.png",
     "source": "radio-browser:d1f3bbb8-bb22-4efd-9f23-0e22ad2ae209"
   },
   "cork-96-fm": {
@@ -966,7 +969,7 @@
     "url": "https://96fm.ie/",
     "cros": true,
     "stream": "http://wg.cdn.tibus.net/96fm",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/corks-fm.png",
     "source": "radio-browser:cd81d32c-871f-4050-9534-80bc3e60c12b"
   },
   "radio-siamsa": {
@@ -976,7 +979,8 @@
     "url": "https://siamsa.ie/",
     "cros": false,
     "stream": "https://cast02.siamsa.ie/radio/8000/radio.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/radio-siamsa-logo.webp",
+    "artwork_source_url": "https://siamsa.ie/favicon.ico",
     "source": "radio-browser:aa92d0d1-fce2-4897-9211-0a10fd879471"
   },
   "sunshine-106-8": {
@@ -1005,7 +1009,7 @@
     "url": "https://www.ucbireland.ie/",
     "cros": false,
     "stream": "https://stream.btsstream.com/stream/iworship",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/ucb-dublin.png",
     "source": "radio-browser:6297d10b-e9a9-4f6b-8504-0aba01f646bd"
   },
   "deephouse-radio": {
@@ -1015,7 +1019,7 @@
     "url": "http://dhr.com/",
     "cros": true,
     "stream": "http://ec1.everestcast.host:1490/stream?xi1amefeqvksbquhue3jidp6boikushz",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/deephouse-radio-monogram.svg",
     "source": "radio-browser:cfb55d7d-9576-4dc8-ac00-e8e912e10578"
   },
   "freedom-fm": {
@@ -1035,7 +1039,8 @@
     "url": "https://www.powerfm.org/",
     "cros": false,
     "stream": "https://www.powerfm.org:8443/powerfm.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/powerfm-dublin-320kbps-mp3-logo.webp",
+    "artwork_source_url": "https://powerfm.org/favicon.ico",
     "source": "radio-browser:65dc00f6-2a86-4195-a64f-91aed29bd153"
   },
   "wired-fm-fm-99-9-limerick-ireland": {
@@ -1045,7 +1050,8 @@
     "url": "http://www.wiredfm.ie/",
     "cros": false,
     "stream": "https://s2.radio.co/sf0986595a/listen",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/wired-fm-fm-99-9-limerick-ireland-logo.webp",
+    "artwork_source_url": "http://www.wiredfm.ie/images/152x152/22178200/WIRED99.9FM_Emblems_RGB_1-6yevQx9txsJeSSh0J4ZtRw-6RGGcbHoUwkI-OomWLHZfA.png",
     "source": "radio-browser:04cf4250-cc1b-4a50-98e9-886058ab3096"
   },
   "rte-2fm": {
@@ -1055,7 +1061,7 @@
     "url": "https://www.rte.ie/radio/",
     "cros": false,
     "stream": "https://liveaudio.rte.ie/hls-radio/2fm/chunklist.m3u8",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/rte-2fm.png",
     "source": "radio-browser:8cd4957a-9a7f-4493-b231-196b434b34f5"
   },
   "radio-psychobilly": {
@@ -1074,7 +1080,7 @@
     "url": "https://www.retronow.ie/",
     "cros": true,
     "stream": "http://retronow.radioca.st/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/retronow-monogram.svg",
     "source": "radio-browser:9bd7e003-fa39-4b83-b402-eb85434dbc0d"
   },
   "rte-raidio-na-gaeltachta-instant-audio": {
@@ -1084,7 +1090,7 @@
     "url": "https://www.rte.ie/radio/rnag/",
     "cros": false,
     "stream": "https://liveaudio.rte.ie/hls-radio/rnag/chunklist.m3u8",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/rte-raidio-na-gaeltachta.png",
     "source": "radio-browser:17bd5838-0913-498e-b914-bbdd564e2ee5"
   },
   "dublins-q102": {
@@ -1124,7 +1130,7 @@
     "url": "http://www.irishpubradio.com/",
     "cros": true,
     "stream": "http://solid24.streamupsolutions.com:8026/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/iris-pub.png",
     "source": "radio-browser:e30883d9-2a3d-4c5b-8518-a472646f5a4a"
   },
   "irish-pub-radio-c5613036": {
@@ -1153,7 +1159,7 @@
     "url": "https://www.classichits.ie/classic-hits-80s/",
     "cros": false,
     "stream": "https://edge7.audioxi.com/CH80S",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/classic-hits.png",
     "source": "radio-browser:264a1e04-46a9-4f46-944d-ca65e1c2ff36"
   },
   "christmas-fm-classics": {
@@ -1171,7 +1177,7 @@
     "url": "https://www.98fm.com/",
     "cros": false,
     "stream": "https://edge.audioxi.com/98DANCE",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/98fm.png",
     "source": "radio-browser:147538f0-2ca5-4844-97af-90cd2be99c28"
   },
   "powerfm-dublin-320kbps-ogg-vorbis": {
@@ -1180,7 +1186,8 @@
     "url": "https://www.powerfm.org:8443/",
     "cros": false,
     "stream": "https://www.powerfm.org:8443/powerfm.ogg",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/powerfm-dublin-320kbps-mp3-logo.webp",
+    "artwork_source_url": "https://powerfm.org/favicon.ico",
     "source": "radio-browser:e3119588-7d01-446c-9bcc-5cb9e302943f"
   },
   "mixlive-ie-insomniafm": {
@@ -1190,7 +1197,7 @@
     "url": "https://www.mixlive.ie/",
     "cros": true,
     "stream": "http://635.cloudrad.io:8092/;stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/mixlive-ie-insomniafm-monogram.svg",
     "source": "radio-browser:3305af2f-65b0-11e8-b15b-52543be04c81"
   },
   "today-fm-80s": {
@@ -1200,7 +1207,7 @@
     "url": "https://www.todayfm.com/",
     "cros": false,
     "stream": "https://edge3.audioxi.com/T80",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/today-fm.png",
     "source": "radio-browser:51b12504-53a5-4a90-9cf0-097b0acfd891"
   },
   "christmas-fm-classical-carols-17b6bf00": {
@@ -1218,7 +1225,7 @@
     "url": "https://www.solidgoldradioireland.com/",
     "cros": false,
     "stream": "https://az11.yesstreaming.net:8020/radio.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/solid-gold-radio-ireland-monogram.svg",
     "source": "radio-browser:5c153996-c2f7-4bdb-a326-5b45dc7816a5"
   },
   "gem-new-wave-radio-d42c11ea": {
@@ -1257,7 +1264,8 @@
     "url": "http://nearfm.ie/",
     "cros": true,
     "stream": "http://stream11.shoutcastsolutions.com:8114/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/nearfm-logo.webp",
+    "artwork_source_url": "https://nearfm.ie/wp-content/uploads/2014/05/near-top-logo-long-1.png",
     "source": "radio-browser:6597cfec-22fa-11e9-a80b-52543be04c81"
   },
   "lmfm": {
@@ -1276,7 +1284,7 @@
     "url": "https://www.flirtfm.ie/",
     "cros": true,
     "stream": "http://streams.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/flirt-fm-101-3-monogram.svg",
     "source": "radio-browser:a67d4b9c-fc8f-482f-adeb-3c3d0a54c5fa"
   },
   "planetradioie": {
@@ -1286,7 +1294,8 @@
     "url": "https://planetradio.ie/",
     "cros": false,
     "stream": "https://media.planetradio.ie/radio/8000/OnAir",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/planetradioie-logo.webp",
+    "artwork_source_url": "https://planetradio.ie/wp-content/uploads/2020/06/PR-1800-x-1720-PNG.png",
     "source": "radio-browser:ab60fa96-0abd-4896-9156-91874f8240d2"
   },
   "kfm-97-6": {
@@ -1314,7 +1323,7 @@
     "url": "https://www.rte.ie/radio/radio1/",
     "cros": true,
     "stream": "http://icecast.rte.ie/ieradio1",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/rte-radio-1.png",
     "source": "radio-browser:bccbc87b-3ecf-489a-aacd-cd60249450c9"
   },
   "dundalk-fm": {
@@ -1324,7 +1333,8 @@
     "url": "http://www.dundalkfm.com/",
     "cros": true,
     "stream": "http://80.249.249.245:8000/;?1485109331489",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/dundalk-fm-logo.webp",
+    "artwork_source_url": "https://dundalkfm.ie/wp-content/uploads/2026/02/dundalk-fm-logo-horizontal-for-black-backs-2-300x68px.png",
     "source": "radio-browser:9615d92c-0601-11e8-ae97-52543be04c81"
   },
   "lmfm-country": {
@@ -1363,7 +1373,7 @@
     "url": "https://web.archive.org/web/20250118062911/https://www.ceol.fm/",
     "cros": true,
     "stream": "http://ceol.fm:8000/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/ceol-fm-monogram.svg",
     "source": "radio-browser:2b33fcdc-8eba-4a2d-9e93-59050bd80bb2"
   },
   "onic-movies": {
@@ -1393,7 +1403,7 @@
     "url": "https://www.beat102103.com/",
     "cros": true,
     "stream": "http://stream.audioxi.com/BEATAAC",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/beat-102-103.png",
     "source": "radio-browser:2ac62767-b780-4c89-9bee-00098817a794"
   },
   "total-country-inchicore": {
@@ -1402,7 +1412,7 @@
     "url": "https://www.totalcountryfm.com/",
     "cros": false,
     "stream": "https://totalcountry.radioca.st/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/total-country-inchicore-monogram.svg",
     "source": "radio-browser:4eddf8c5-0fe3-4009-8d0a-830b0f153dab"
   },
   "st-itas-hospital-radio": {
@@ -1421,7 +1431,7 @@
     "url": "https://www.circleofwhitelight.com/",
     "cros": false,
     "stream": "https://eu4.fastcast4u.com/proxy/cowlradio?mp=/1",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/circle-of-white-light-radio-monogram.svg",
     "source": "radio-browser:7daeeed1-ab41-44b2-af95-532ad0ab0fc7"
   },
   "rte-lyric-fm-8ea007b1": {
@@ -1431,7 +1441,7 @@
     "url": "https://www.rte.ie/radio/",
     "cros": false,
     "stream": "https://liveaudio.rte.ie/hls-radio/lyric/chunklist.m3u8",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/rte-lyric-fm.png",
     "source": "radio-browser:8ea007b1-157d-4972-a967-ffcb4baa61c7"
   },
   "christmas-fm-classical": {
@@ -1458,7 +1468,7 @@
     "url": "https://www.solidgoldradioireland.com/",
     "cros": false,
     "stream": "https://a1.asurahosting.com:10000/radio.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/solid-gold-radio-ireland-b42d1cbe-monogram.svg",
     "source": "radio-browser:b42d1cbe-acf8-4a1f-a077-5675daefeab2"
   },
   "xt-independent-alternate": {
@@ -1468,7 +1478,7 @@
     "url": "http://xt.ie/",
     "cros": true,
     "stream": "http://xt.stream.ie/xt",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/ireland/xt-independent-alternate-monogram.svg",
     "source": "radio-browser:de9ea92b-48a3-43c8-8dba-10e6e18a5e57"
   },
   "club-fm-dublin": {

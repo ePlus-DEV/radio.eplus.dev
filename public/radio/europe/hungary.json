@@ -432,7 +432,7 @@
     "url": "https://radio1.hu/",
     "cros": true,
     "stream": "http://icast.connectmedia.hu/5201/live.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/1-budapest.png",
     "source": "radio-browser:d00a8843-b483-4de5-94bc-31bda20e732a"
   },
   "kossuth-radio": {
@@ -442,7 +442,7 @@
     "url": "http://www.mediaklikk.hu/kossuth/",
     "cros": true,
     "stream": "http://mr-stream.mediaconnect.hu/4734/mr1.aac",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/mr1-kossuth.png",
     "source": "radio-browser:960c0a73-0601-11e8-ae97-52543be04c81"
   },
   "mercy-radio-kabare": {
@@ -462,7 +462,7 @@
     "url": "http://www.petofilive.hu/",
     "cros": true,
     "stream": "http://mr-stream.mediaconnect.hu/4737/mr2.aac",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/mr2-petofi.png",
     "source": "radio-browser:960e7334-0601-11e8-ae97-52543be04c81"
   },
   "oxygen-the-80s-hits": {
@@ -481,7 +481,7 @@
     "url": "http://www.megadanceradio.hu/",
     "cros": true,
     "stream": "http://megadanceradio.hopto.org:8000/livemega.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/mega-dance.png",
     "source": "radio-browser:96282505-0601-11e8-ae97-52543be04c81"
   },
   "inforadio-instant-audio": {
@@ -521,7 +521,7 @@
     "url": "http://tilos.hu/",
     "cros": true,
     "stream": "http://stream.tilos.hu/tilos",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/tilos.png",
     "source": "radio-browser:960bec79-0601-11e8-ae97-52543be04c81"
   },
   "oxygen-magyar-zene": {
@@ -531,7 +531,7 @@
     "url": "https://oxygenmusic.hu/",
     "cros": false,
     "stream": "https://oxygenmusic.hu:8443/oxygenmagyarzene",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/oxygen-music.png",
     "source": "radio-browser:2a92a6fe-de99-48a5-a542-5c64626d3361"
   },
   "poptarisznya": {
@@ -541,7 +541,8 @@
     "url": "http://www.poptarisznya.hu/",
     "cros": true,
     "stream": "http://adas.poptarisznya.hu:8200/live.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/poptarisznya-logo.webp",
+    "artwork_source_url": "https://poptarisznya.hu/wp-content/uploads/2025/05/poplogo_small.jpg",
     "source": "radio-browser:9628205d-0601-11e8-ae97-52543be04c81"
   },
   "laza-radio-ogg-320-kbps": {
@@ -551,7 +552,7 @@
     "url": "https://lazaradio.com/",
     "cros": true,
     "stream": "http://stream.lazaradio.com:8100/live.ogg",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/laza-radio-mulatos.png",
     "source": "radio-browser:0aa60a8b-1ad9-4d80-b407-a25c81475643"
   },
   "poptarisznya-oldies": {
@@ -561,7 +562,8 @@
     "url": "http://www.poptarisznya.hu/",
     "cros": true,
     "stream": "http://adas.poptarisznya.hu:8200/oldies.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/poptarisznya-logo.webp",
+    "artwork_source_url": "https://poptarisznya.hu/wp-content/uploads/2025/05/poplogo_small.jpg",
     "source": "radio-browser:962822c6-0601-11e8-ae97-52543be04c81"
   },
   "danko-radio": {
@@ -571,7 +573,7 @@
     "url": "http://www.mediaklikk.hu/danko/",
     "cros": true,
     "stream": "http://mr-stream.mediaconnect.hu/4747/mr7.aac",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/danko.png",
     "source": "radio-browser:960c0804-0601-11e8-ae97-52543be04c81"
   },
   "oxygen-classic-rock": {
@@ -591,7 +593,7 @@
     "url": "http://www.mediaklikk.hu/bartok/",
     "cros": true,
     "stream": "http://mr-stream.mediaconnect.hu/4742/mr3hq.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/bartok.png",
     "source": "radio-browser:961d7d8c-0601-11e8-ae97-52543be04c81"
   },
   "danubius-radio": {
@@ -620,7 +622,8 @@
     "url": "http://www.magicdiscoradio.com/",
     "cros": true,
     "stream": "http://188.165.11.30:4420/live.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/magic-disco-radio-logo.webp",
+    "artwork_source_url": "https://magicdiscoradio.com/wp-content/uploads/2026/05/magic-disco-radio-logo-1-400-1.png",
     "source": "radio-browser:c8d5fb09-82f5-11e9-aa30-52543be04c81"
   },
   "klubradio-zebradio": {
@@ -639,7 +642,8 @@
     "url": "https://superdjradio.hu/",
     "cros": true,
     "stream": "http://stream.diazol.hu:35150/autodj",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/superdj-radio-logo.webp",
+    "artwork_source_url": "https://superdjradio.hu/assets/images/logosdr.png",
     "source": "radio-browser:6d968ef2-f19a-4f1f-a21f-d226ffa72578"
   },
   "oxygen-oldies": {
@@ -679,7 +683,7 @@
     "url": "http://klasszikradio.hu/hu/",
     "cros": false,
     "stream": "https://radio.musorok.org/listen/klasszik/radio.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/klasszik.png",
     "source": "radio-browser:07bf63f2-5ffe-4865-a571-7b1b0f6e6e05"
   },
   "oxygen-the-90s-hits": {
@@ -699,7 +703,7 @@
     "url": "https://radiohallgatas.hu",
     "cros": false,
     "stream": "https://icast.connectmedia.hu/4736/mr1.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/mr1-kossuth.png",
     "source": "radio-browser:5748c0aa-acb0-4823-9383-d8b40131eaf3"
   },
   "mixradio-fresh": {
@@ -709,7 +713,7 @@
     "url": "http://www.mixradio.hu/",
     "cros": true,
     "stream": "http://adas.adasszerver.hu/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/mix-1.png",
     "source": "radio-browser:139060ec-9a58-479b-9086-1c0de9ff5c4e"
   },
   "bdpst-rock-radio-hi-fi-lossless-flac": {
@@ -719,7 +723,8 @@
     "url": "https://www.bdpstrock.hu/",
     "cros": true,
     "stream": "http://s2.audiostream.hu:8091/bdpstrock_FLAC",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/bdpst-rock-radio-hi-fi-lossless-flac-logo.webp",
+    "artwork_source_url": "https://www.bdpstrock.hu/logo192.png",
     "source": "radio-browser:54340297-7ceb-4ac0-80db-79bf534303ff"
   },
   "power-fm-rock-fm": {
@@ -729,7 +734,7 @@
     "url": "http://www.powerfm.hu/rockfm.html",
     "cros": true,
     "stream": "http://s39.myradiostream.com:11590/listen/;.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/power-fm-rock-fm-monogram.svg",
     "source": "radio-browser:47c0d54d-381b-11e8-bb9b-52543be04c81"
   },
   "dance-wave-retro-7863fbdf": {
@@ -749,7 +754,7 @@
     "url": "https://oxygenmusic.hu/",
     "cros": false,
     "stream": "https://oxygenmusic.hu:8443/oxygenindie",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/oxygen-music.png",
     "source": "radio-browser:08e9cef4-84cb-47d4-bbe3-30dcb2f9d743"
   },
   "coolfm-funky-soul": {
@@ -759,7 +764,7 @@
     "url": "https://coolfm.hu/radio/digitalis-radiok/",
     "cros": false,
     "stream": "https://mediagw.e-tiger.net/stream/zc25",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/dance-90s.png",
     "source": "radio-browser:b0082c76-dc7d-48f1-b0ee-fca28d3ad6bb"
   },
   "base-fm": {
@@ -808,7 +813,7 @@
     "url": "http://rockerradio.online/",
     "cros": true,
     "stream": "http://rockerradio.online/live.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/rocker-radio-monogram.svg",
     "source": "radio-browser:4512f735-bea8-11e9-8502-52543be04c81"
   },
   "sunshine-fm-instant-audio": {
@@ -817,7 +822,7 @@
     "url": "http://www.sunshinefm.hu/",
     "cros": true,
     "stream": "http://195.56.193.129:8100/;stream/1",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/sunshine-fm.png",
     "source": "radio-browser:960ef68b-0601-11e8-ae97-52543be04c81"
   },
   "fm-103-9-a-rock": {
@@ -867,7 +872,8 @@
     "url": "https://bdpstrock.hu/",
     "cros": true,
     "stream": "http://s2.audiostream.hu/bdpstrock_320k",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/bdpst-rock-radio-hi-fi-lossless-flac-logo.webp",
+    "artwork_source_url": "https://www.bdpstrock.hu/logo192.png",
     "source": "radio-browser:83eb8d1e-beed-4802-8f5b-63575203f206"
   },
   "tilos-radio-fm-90-3": {
@@ -877,7 +883,7 @@
     "url": "http://tilos.hu/",
     "cros": true,
     "stream": "http://stream.tilos.hu:8000/tilos",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/tilos.png",
     "source": "radio-browser:19cf80e9-a1dd-442d-8bbd-c42a383646f0"
   },
   "dance-wave-retro-77cd3a60": {
@@ -897,7 +903,7 @@
     "url": "https://mediaklikk.hu/kossuth/",
     "cros": false,
     "stream": "https://mr-stream.connectmedia.hu/4736/mr1.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/mr1-kossuth.png",
     "source": "radio-browser:48acbf47-f731-4c22-91b2-385d2fbb76c9"
   },
   "radiozora-chill": {
@@ -907,7 +913,8 @@
     "url": "https://radiozora.fm/",
     "cros": true,
     "stream": "http://chill.out.airtime.pro:8000/chill_a",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/radiozora-chill-logo.webp",
+    "artwork_source_url": "https://2026.radiozora.fm/wp-content/themes/2026.radiozora.fm/icons/apple-touch-icon.png",
     "source": "radio-browser:364d9e8c-bdf2-11e8-aaf2-52543be04c81"
   },
   "disco-diamond-2": {
@@ -917,7 +924,7 @@
     "url": "https://radiohallgatas.hu",
     "cros": true,
     "stream": "http://discodiamond.radioca.st/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/disco-diamond-2-monogram.svg",
     "source": "radio-browser:f2a846a8-f211-498b-a59e-dd2445e25fb7"
   },
   "coolfm-filmzenek": {
@@ -947,7 +954,8 @@
     "url": "http://superdjradio.hu/",
     "cros": true,
     "stream": "http://s03.diazol.hu:35150/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/superdj-radio-logo.webp",
+    "artwork_source_url": "https://superdjradio.hu/assets/images/logosdr.png",
     "source": "radio-browser:b55b21e1-6edf-46a3-9b89-3f3c4a45764a"
   },
   "ceu-medieval-radio": {
@@ -957,7 +965,8 @@
     "url": "http://www.medievalradio.org/",
     "cros": true,
     "stream": "http://137.74.85.85:7020/;stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/ceu-medieval-radio-logo.webp",
+    "artwork_source_url": "https://medievalradio.org/wp-content/uploads/2021/01/meds_radio_pp_logo_2020_circle.png",
     "source": "radio-browser:96354b4c-0601-11e8-ae97-52543be04c81"
   },
   "coolfm-youtube-hot-hits": {
@@ -967,7 +976,7 @@
     "url": "https://coolfm.hu/radio/digitalis-radiok/",
     "cros": false,
     "stream": "https://mediagw.e-tiger.net/stream/zc22",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/dance-90s.png",
     "source": "radio-browser:a88e23e7-34c7-4ef6-9c83-2b932e16cc7f"
   },
   "forras-radio": {
@@ -976,7 +985,7 @@
     "url": "http://www.forrasradio.hu/",
     "cros": true,
     "stream": "http://91.82.85.44:9000/;stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/forras.png",
     "source": "radio-browser:96281df5-0601-11e8-ae97-52543be04c81"
   },
   "park-fm": {
@@ -1034,7 +1043,8 @@
     "url": "http://www.balatonica.hu/",
     "cros": true,
     "stream": "http://balatonica.hu:8000/stream_high",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/balatonica-radio-logo.webp",
+    "artwork_source_url": "https://www.balatonica.hu/img/logo_blue.png",
     "source": "radio-browser:bafa3b8e-1393-11ea-a87e-52543be04c81"
   },
   "dance-wave-b943ed28": {
@@ -1054,7 +1064,7 @@
     "url": "https://mediaklikk.hu/petofi/",
     "cros": false,
     "stream": "https://mr-stream.connectmedia.hu/4738/mr2.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/mr2-petofi.png",
     "source": "radio-browser:c263c5f5-10c4-472f-b2f4-bb39cc2fa152"
   },
   "jazzy-groove": {
@@ -1074,7 +1084,8 @@
     "url": "https://mannafm.hu/",
     "cros": true,
     "stream": "http://icast.connectmedia.hu/4780/live.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/manna-fm-98-6-logo.webp",
+    "artwork_source_url": "https://mannafm.hu/wp-content/uploads/2021/09/ujmanna-logo-headerlogo.png",
     "source": "radio-browser:091b6a6e-2c76-11e9-a35e-52543be04c81"
   },
   "radio-dikh": {
@@ -1084,7 +1095,7 @@
     "url": "https://radiodikh.hu/",
     "cros": true,
     "stream": "http://icast.connectmedia.hu/6121/live.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/radio-dikh-monogram.svg",
     "source": "radio-browser:830e106c-00a4-4bcc-a2a2-eb5e92c81011"
   },
   "danubius-957c4b96": {
@@ -1103,7 +1114,7 @@
     "url": "http://www.tilos.hu/",
     "cros": true,
     "stream": "http://stream.tilos.hu/tilos_32.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/tilos.png",
     "source": "radio-browser:557e07e9-45b4-4e04-b651-219205989404"
   },
   "superdj-radio-a5a51617": {
@@ -1113,7 +1124,8 @@
     "url": "https://radiohallgatas.hu",
     "cros": true,
     "stream": "http://stream.diazol.hu:35150/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/superdj-radio-logo.webp",
+    "artwork_source_url": "https://superdjradio.hu/assets/images/logosdr.png",
     "source": "radio-browser:a5a51617-f726-4521-b2e7-8891e16d02ef"
   },
   "danceable-radio": {
@@ -1123,7 +1135,7 @@
     "url": "https://myradiostream.com/station/flashplayer.php?s=s9&p=35944",
     "cros": true,
     "stream": "http://s9.myradiostream.com:35944/;",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/danceable-radio-monogram.svg",
     "source": "radio-browser:9627f201-0601-11e8-ae97-52543be04c81"
   },
   "coolfm-2000-es-evek": {
@@ -1133,7 +1145,7 @@
     "url": "https://coolfm.hu/radio/digitalis-radiok/",
     "cros": false,
     "stream": "https://mediagw.e-tiger.net/stream/zc03",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/dance-90s.png",
     "source": "radio-browser:f695fb83-4723-471f-9e38-f96a7477b064"
   },
   "sunshine-fm-4c7cca1d": {
@@ -1143,7 +1155,7 @@
     "url": "https://www.sunshinefm.hu/",
     "cros": true,
     "stream": "http://195.56.193.129:8100/;stream/1?icy=http",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/sunshine-fm.png",
     "source": "radio-browser:4c7cca1d-5d9c-4676-8393-c3ad622ec471"
   },
   "dance-wave-9b67ef8f": {
@@ -1162,7 +1174,7 @@
     "url": "https://stream.phost.hu:8004/retro",
     "cros": false,
     "stream": "https://stream.phost.hu:8004/retro",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/mix-1.png",
     "source": "radio-browser:20f45ba0-06af-4efb-86f4-9d739af3b175"
   },
   "cool-fm-dance-2000s": {
@@ -1182,7 +1194,7 @@
     "url": "https://coolfm.hu/radio/digitalis-radiok/",
     "cros": false,
     "stream": "https://mediagw.e-tiger.net/stream/zc18",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/dance-90s.png",
     "source": "radio-browser:da1238b9-5b2e-4de2-af7d-51649da28369"
   },
   "coolfm-nyari-slagerek": {
@@ -1231,7 +1243,7 @@
     "url": "http://civilradio.hu/",
     "cros": true,
     "stream": "http://civilradio.hu:8000/;stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/civil.png",
     "source": "radio-browser:960c9818-0601-11e8-ae97-52543be04c81"
   },
   "radiozora": {
@@ -1241,7 +1253,8 @@
     "url": "https://radiozora.fm/",
     "cros": true,
     "stream": "http://trance.out.airtime.pro:8000/trance_a",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/radiozora-chill-logo.webp",
+    "artwork_source_url": "https://2026.radiozora.fm/wp-content/themes/2026.radiozora.fm/icons/apple-touch-icon.png",
     "source": "radio-browser:7fb7c62b-bdf1-11e8-aaf2-52543be04c81"
   },
   "best-fm-nyiregyhaza": {
@@ -1251,7 +1264,8 @@
     "url": "https://bestfmnyiregyhaza.hu/",
     "cros": false,
     "stream": "https://icast.connectmedia.hu/5115/live.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/best-fm-nyiregyhaza-logo.webp",
+    "artwork_source_url": "https://bestfmnyiregyhaza.hu/images/radio.jpg",
     "source": "radio-browser:3c94be67-ad12-49d3-900a-59d06c9420e2"
   },
   "nota-fm-128k-mp3": {
@@ -1261,7 +1275,7 @@
     "url": "http://notafm.hu/",
     "cros": true,
     "stream": "http://live.notafm.hu:8000/notafm.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/nota-fm-128k-mp3-monogram.svg",
     "source": "radio-browser:48812636-b158-49ea-9df4-f6f58b466658"
   },
   "radio-inside": {
@@ -1271,7 +1285,7 @@
     "url": "https://www.radioinside.eu/",
     "cros": false,
     "stream": "https://radioinside.eu/live.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/inside.png",
     "source": "radio-browser:7a69f5c7-fa49-4735-be48-fc5bd1dd19d8"
   },
   "bias-radio": {
@@ -1280,7 +1294,8 @@
     "url": "https://biasradio.com/",
     "cros": false,
     "stream": "https://admin.biasradio.com/listen/bias_radio/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/hungary/bias-radio-logo.webp",
+    "artwork_source_url": "https://biasradio.com/assets/apple-touch-icon.png",
     "source": "radio-browser:de6dab52-485e-4794-a7de-32e8d3e792bd"
   },
   "radio-1-gong": {

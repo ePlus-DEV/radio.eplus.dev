@@ -626,7 +626,8 @@
     "url": "http://www.retrofm.se/",
     "cros": false,
     "stream": "https://live-bauerse-fm.sharp-stream.com/retrofm_aacp?ua=WEB&aw_0_1st.playerid=SBS_RP_WEB&aw_0_1st.skey=1575715192&companionAds=true&listenerId=@@GUID@@",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/sweden/retro-fm-skane-logo.webp",
+    "artwork_source_url": "https://www.retrofm.se/uploads/stations/484fb6d7-71d8-4905-84c3-6a339fce1e15-w150.png",
     "source": "radio-browser:8b00bcfc-4d94-11ea-b877-52543be04c81"
   },
   "country-rocks-radio-fe4b3646": {
@@ -636,7 +637,7 @@
     "url": "http://countryrocksradio.com/",
     "cros": true,
     "stream": "http://stream.dbmedia.se/crrMP3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/sweden/country-rocks-radio.png",
     "source": "radio-browser:fe4b3646-7164-11e8-83fa-52543be04c81"
   },
   "106-7-rockklassiker": {
@@ -715,7 +716,7 @@
     "url": "http://www.svenskfolkmusik.nu/",
     "cros": true,
     "stream": "http://mediaserv38.live-streams.nl:8107/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/sweden/svensk-folkmusik-akka-radio-monogram.svg",
     "source": "radio-browser:d077ae1e-60ef-422b-b9ac-159e56b319d4"
   },
   "sveriges-radio-p3-e4f6d392": {
@@ -754,7 +755,7 @@
     "url": "http://radio.dawnshadow.se/sdxradio.html",
     "cros": true,
     "stream": "http://radio.dawnshadow.se:8000/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/sweden/sdx-synthetic-experience-ebm-synth-and-industrial-monogram.svg",
     "source": "radio-browser:f60c842e-6d57-4586-ac29-1e0a5b621f5d"
   },
   "mix-megapol-gbg": {
@@ -889,7 +890,7 @@
     "url": "http://www.narradio.se/",
     "cros": true,
     "stream": "http://radiostreamone.mine.nu/18020",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/sweden/stockholm-fm-88-0-sweden.gif",
     "source": "radio-browser:957584f4-cef4-11e8-a54a-52543be04c81"
   },
   "bandit-metal-78563d75": {
@@ -1026,7 +1027,8 @@
     "url": "https://bozradio.com/",
     "cros": true,
     "stream": "http://streaming.live365.com/a80252",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/sweden/bozradio-logo.webp",
+    "artwork_source_url": "https://boz.radio/gfx/bozradio-big-b-with-stroke.png",
     "source": "radio-browser:38e8cb32-9efa-11e9-a787-52543be04c81"
   },
   "star-70s": {
@@ -1220,7 +1222,7 @@
     "url": "https://spinning-seal-fm-home-website.hxkprogram.repl.co/",
     "cros": false,
     "stream": "https://stream.zeno.fm/9q3ez3k3fchvv",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/sweden/spinning-seal-fm-monogram.svg",
     "source": "radio-browser:79930fba-66b9-42cc-8b40-cf766176a38d"
   },
   "dunken-fm": {
@@ -1307,7 +1309,7 @@
     "url": "http://www.narradio.se/",
     "cros": true,
     "stream": "http://live.narradio.se:8010/;stream.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/sweden/stockholm-fm-88-0-sweden.gif",
     "source": "radio-browser:587e1851-aa43-4c62-a4b1-8b7f2517a31a"
   },
   "sveriges-radio-p1-418fc299": {
@@ -1356,7 +1358,7 @@
     "url": "http://radiolaholm.nu/",
     "cros": true,
     "stream": "http://stream.zeno.fm/tf8vczzxrg0uv",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/sweden/radio-laholm-monogram.svg",
     "source": "radio-browser:3c9f18c4-2d3a-4cc0-ae29-bbb1de69984c"
   },
   "sveriges-radio-p4-vast": {

@@ -16,7 +16,8 @@
     "url": "http://www.ehrhiti.lv/",
     "cros": true,
     "stream": "http://stream.europeanhitradio.com:8000/Stream_24.aac",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:962cd7e3-0601-11e8-ae97-52543be04c81",
     "favorite": true
   },
@@ -93,7 +94,8 @@
     "url": "http://www.radioenergy.lv/",
     "cros": true,
     "stream": "http://radio1.radioenergy.lv:8000/",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/radio-energy-lv-russian-logo.webp",
+    "artwork_source_url": "https://www.radioenergy.lv/apple-touch-icon.png",
     "source": "radio-browser:962ce682-0601-11e8-ae97-52543be04c81"
   },
   "european-hit-radio-russkie-hiti": {
@@ -103,7 +105,8 @@
     "url": "http://www.russkiehiti.lv/",
     "cros": true,
     "stream": "http://stream.europeanhitradio.com:8000/khr.aac",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:962cdd18-0601-11e8-ae97-52543be04c81"
   },
   "european-hit-radio-party-service": {
@@ -113,7 +116,8 @@
     "url": "http://www.ehrhiti.lv/",
     "cros": true,
     "stream": "http://stream.europeanhitradio.com:8000/Stream_12.aac",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:41282747-3723-11e8-bb9b-52543be04c81"
   },
   "alise-plus": {
@@ -123,7 +127,7 @@
     "url": "http://aliseplus.lv/",
     "cros": true,
     "stream": "http://fm2inet.aliseplus.lv:8080/",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/alisa-plus-lv.png",
     "source": "radio-browser:188ed2d5-48ea-4c6f-a435-aebdd36c8c0e"
   },
   "european-hit-radio-top-40": {
@@ -133,7 +137,8 @@
     "url": "https://www.ehrhiti.lv/",
     "cros": true,
     "stream": "http://stream.europeanhitradio.com:8000/Stream_27.aac",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:962cd710-0601-11e8-ae97-52543be04c81"
   },
   "european-hit-radio-latviesu-hiti": {
@@ -143,7 +148,8 @@
     "url": "https://www.ehrhiti.lv/",
     "cros": true,
     "stream": "http://stream.europeanhitradio.com:8000/Stream_22.aac",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:962cdb92-0601-11e8-ae97-52543be04c81"
   },
   "european-hit-radio": {
@@ -153,7 +159,8 @@
     "url": "http://www.ehrhiti.lv/",
     "cros": true,
     "stream": "http://stream.europeanhitradio.com:8000/ehr.aac",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:962cd63f-0601-11e8-ae97-52543be04c81"
   },
   "radio-swh": {
@@ -173,7 +180,8 @@
     "url": "http://www.radioswhplus.lv/",
     "cros": true,
     "stream": "http://80.232.162.149:8000/plus96mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/radio-swh-962ccb33-logo.webp",
+    "artwork_source_url": "https://play.radioswh.lv/imgs/radio-logo/logo-2.png",
     "source": "radio-browser:962ccb33-0601-11e8-ae97-52543be04c81"
   },
   "top-radio": {
@@ -192,7 +200,8 @@
     "url": "https://www.radiotev.lv/",
     "cros": true,
     "stream": "http://stream.radiotev.lv:8002/radiov",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/radio-tev-logo.webp",
+    "artwork_source_url": "https://radiotev.lv/uploads/LOGO/RADIO%20TEV_melns_74px.png",
     "source": "radio-browser:d4369a14-f912-4a79-8185-3e875eaa27b4"
   },
   "radio-swh-rock": {
@@ -212,7 +221,7 @@
     "url": "http://starfm.skaties.lv/",
     "cros": true,
     "stream": "http://starfm.live.advailo.com/audio/mp3/icecast.audio",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/star-fm-monogram.svg",
     "source": "radio-browser:96182ce2-0601-11e8-ae97-52543be04c81"
   },
   "lrmarockradio": {
@@ -221,7 +230,8 @@
     "url": "https://www.rockradio.lv/",
     "cros": false,
     "stream": "https://c22.radioboss.fm:18318/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/lrmarockradio-logo.webp",
+    "artwork_source_url": "https://lrma.lv/wp-content/uploads/2026/02/cropped-cropped-Generated-Image-February-26-2026-9_59PM-2.webp",
     "source": "radio-browser:ed04903b-7042-4456-a70f-5cc60311138b"
   },
   "talsi-lounge": {
@@ -240,7 +250,8 @@
     "url": "https://latvijasradio.com",
     "cros": false,
     "stream": "https://stream.radioskonto.lv:8443/stereo",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/skonto-logo.webp",
+    "artwork_source_url": "https://radiotev.lv/uploads/LOGO/128x83/128%20px%20RADIO%20SKONTO.jpg",
     "source": "radio-browser:3bf92492-e4e9-4eca-9355-2fa997c6c908"
   },
   "european-hit-radio-darbam": {
@@ -270,7 +281,8 @@
     "url": "https://xo.fm/",
     "cros": false,
     "stream": "https://live.xo.fm/xofm128",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/xo-fm-logo.webp",
+    "artwork_source_url": "https://xo.fm/view/site/favicons/apple-touch-icon.png",
     "source": "radio-browser:a8c3a4a2-f984-11e9-bbf2-52543be04c81"
   },
   "latvijas-radio-3-klasika": {
@@ -300,7 +312,7 @@
     "url": "http://www.radiolg.lv/",
     "cros": true,
     "stream": "http://www.radiolg.lv:8000/128_aac",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/latgales-radio-monogram.svg",
     "source": "radio-browser:962cf13d-0601-11e8-ae97-52543be04c81"
   },
   "nordic-chillout-radio": {
@@ -319,7 +331,8 @@
     "url": "https://stream.radioskontoplus.lv:8443/st128",
     "cros": false,
     "stream": "https://stream.radioskontoplus.lv:8443/st128",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/skonto-plus-logo.webp",
+    "artwork_source_url": "https://radiotev.lv/uploads/LOGO/128x83/128%20px%20PLUS.jpg",
     "source": "radio-browser:439af308-cfeb-44da-97f9-95fdefd6ecf1"
   },
   "radio-swh-spin-fm": {
@@ -329,7 +342,7 @@
     "url": "http://www.spinfm.lv/",
     "cros": true,
     "stream": "http://80.232.162.149:8000/spin96mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/spin-fm.png",
     "source": "radio-browser:962ccd96-0601-11e8-ae97-52543be04c81"
   },
   "european-hit-radio-fresh": {
@@ -349,7 +362,7 @@
     "url": "http://www.naba.lv/",
     "cros": false,
     "stream": "https://muste.latvijasradio.lv/shoutcast/mp4:naba.stream/playlist.m3u8",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/radio-naba-monogram.svg",
     "source": "radio-browser:9609d503-0601-11e8-ae97-52543be04c81",
     "streams": [
       {
@@ -382,7 +395,8 @@
     "url": "https://www.ehrhiti.lv/",
     "cros": true,
     "stream": "http://stream.europeanhitradio.com:8000/ehr.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:a634b031-51ec-444f-bbbe-5308ab9bb6cd"
   },
   "radio-7": {
@@ -413,7 +427,7 @@
     "url": "https://live.relaxfm.lv/",
     "cros": false,
     "stream": "https://live.relaxfm.lv/02",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/relax-monogram.svg",
     "source": "radio-browser:bde3792c-747b-4e43-b1a2-2f0d08774395"
   },
   "radio-maria-latvia": {
@@ -423,7 +437,7 @@
     "url": "http://www.rml.lv/",
     "cros": true,
     "stream": "http://dreamsiteradiocp2.com:8046/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/radio-maria-latvia-monogram.svg",
     "source": "radio-browser:628f09dd-5a7e-11e9-a622-52543be04c81"
   },
   "radio-swh-8db82b5b": {
@@ -432,7 +446,8 @@
     "url": "https://www.radioswhplus.lv/",
     "cros": false,
     "stream": "https://live.radioswh.lv:8443/plusmp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/radio-swh-962ccb33-logo.webp",
+    "artwork_source_url": "https://play.radioswh.lv/imgs/radio-logo/logo-2.png",
     "source": "radio-browser:8db82b5b-4b50-4c65-9f22-6489b8068700"
   },
   "latvijas-radio-5": {
@@ -441,7 +456,7 @@
     "url": "https://pieci.lv//lv/lr5/",
     "cros": false,
     "stream": "https://muste.latvijasradio.lv/pieci/smil:k2.smil/playlist.m3u8",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/latvijas-radio-5-monogram.svg",
     "source": "radio-browser:2d916da8-1d21-44a8-b1cb-2457216714ad",
     "streams": [
       {
@@ -500,7 +515,8 @@
     "url": "http://kurzemesradio.lv/",
     "cros": false,
     "stream": "https://kurzemesradio.lv:8443/stream/1/",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/kurzemes-radio-logo.webp",
+    "artwork_source_url": "https://kurzemesradio.lv/wp-content/themes/kurzemesradio/assets/images/logo_white.png",
     "source": "radio-browser:5f563e34-3e8e-4395-8359-712b476f076d",
     "streams": [
       {
@@ -556,7 +572,8 @@
     "url": "https://www.ehr.fm/",
     "cros": true,
     "stream": "http://stream.ehrhiti.lv:8000/Stream_32.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:f49b84d0-e073-4001-a81e-9b2bb9b466b2"
   },
   "latviesu-hiti": {
@@ -631,7 +648,8 @@
     "url": "https://www.ehr.fm/",
     "cros": true,
     "stream": "http://stream.ehrhiti.lv:8000/Stream_12.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:da477156-e592-4a90-8c3e-381981cbf29c"
   },
   "mix-fm-102-7": {
@@ -651,7 +669,7 @@
     "url": "https://latvijasradio.com",
     "cros": false,
     "stream": "https://live.njoyradio.lv/02",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/njoy-radio-latvia.png",
     "source": "radio-browser:ebe13afc-9ede-4596-a313-e8db4b2b0f16"
   },
   "top-radio-lv": {
@@ -661,7 +679,7 @@
     "url": "https://topradio.tv3.lv/",
     "cros": false,
     "stream": "https://live.advailo.com/topradio/live/playlist.m3u8",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/top-radio-lv-monogram.svg",
     "source": "radio-browser:ada2c0a7-08b9-48dc-a6b7-d85d701a159e"
   },
   "ehr-dance": {
@@ -671,7 +689,8 @@
     "url": "https://www.ehr.fm/",
     "cros": true,
     "stream": "http://stream.europeanhitradio.com:8000/Stream_24.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:3c201538-e4e1-4576-9c08-468583f79d98"
   },
   "starfm": {
@@ -710,7 +729,8 @@
     "url": "https://www.ehr.fm/",
     "cros": true,
     "stream": "http://stream.ehrhiti.lv:8000/Stream_64.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:6f1ed812-b827-47bb-a8cb-14c37a740bf5"
   },
   "retro-fm-disco": {
@@ -738,7 +758,7 @@
     "url": "https://jainaro.wixsite.com/jainaro",
     "cros": false,
     "stream": "https://c28.radioboss.fm:18234/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/your-city-padio-monogram.svg",
     "source": "radio-browser:1ffa1528-eea5-4b32-81c7-8098970678b5"
   },
   "tirkultura": {
@@ -787,7 +807,8 @@
     "url": "https://www.ehr.fm/",
     "cros": true,
     "stream": "http://stream.ehrhiti.lv:8000/Stream_73.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:4eb37cd9-cca8-453d-bf14-9d8aba81fb7d"
   },
   "ehr-top-40-a2035787": {
@@ -797,7 +818,8 @@
     "url": "https://www.ehr.fm/",
     "cros": true,
     "stream": "http://stream.europeanhitradio.com:8000/Stream_27.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:a2035787-2838-46c5-81ef-1e5098e3735c"
   },
   "lustigs-radio": {
@@ -817,7 +839,8 @@
     "url": "https://www.ehr.fm/",
     "cros": true,
     "stream": "http://stream.ehrhiti.lv:8000/Stream_67.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:aa64093e-7155-4a60-9b32-66c490a3a877"
   },
   "radio-talsi-misc": {
@@ -836,7 +859,7 @@
     "url": "https://mp3islam.com/",
     "cros": false,
     "stream": "https://radio.mp3islam.com/listen/abdulbasit/radio.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/abdulbasit-abdulsamad-monogram.svg",
     "source": "radio-browser:ef307d68-610c-4a0d-a8de-42a6bf6f017c"
   },
   "ehr-darbam": {
@@ -846,7 +869,8 @@
     "url": "https://www.ehr.fm/",
     "cros": true,
     "stream": "http://stream.ehrhiti.lv:8000/Stream_23.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/latvia/european-hit-radio-dance-logo.webp",
+    "artwork_source_url": "https://www.ehr.fm/build/favicons/favicon.png",
     "source": "radio-browser:eb8f210a-5afb-4218-b76f-6de963148842"
   },
   "alisa-plus-lv": {
