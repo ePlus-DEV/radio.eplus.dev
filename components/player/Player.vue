@@ -191,7 +191,7 @@ import { createListeningDurationClock, shouldResumeListeningAfterRestore } from 
 import { usePlaybackStore } from "~/stores/playback";
 import { useListenerPreferencesStore } from "~/stores/listenerPreferences";
 import { shouldReconnectToLive, safeLiveSyncPosition } from "~/utils/listener-preferences.mjs";
-import { hasVerifiedQualityOptions, rankPlaybackSourcesByQuality, selectHlsAdaptivePlan } from "~/utils/station-quality.mjs";
+import { hasVerifiedQualityOptions, rankPlaybackSourcesByQuality, applyHlsQuality } from "~/utils/station-quality.mjs";
 import { usesSystemVolumeControls } from "~/utils/mobile-volume.mjs";
 import type { RadioSource, RadioStationOption } from "~/types/radio";
 import {
@@ -872,25 +872,13 @@ const configureHlsSource = async (
     hlsInstance.loadSource(source.src);
   });
 
-  const applyHlsQualityCap = (): void => {
-    if (!hlsInstance) return;
-    const plan = selectHlsAdaptivePlan(hlsInstance.levels, preferences.streamQuality);
-    if (!plan.multiLevel) return;
-    hlsInstance.autoLevelCapping = plan.autoLevelCapping;
-    if (plan.nextLevel >= 0 && hlsInstance.nextLevel !== plan.nextLevel) {
-      hlsInstance.nextLevel = plan.nextLevel;
-    } else if (preferences.streamQuality === 'auto' && hlsInstance.nextLevel !== -1) {
-      hlsInstance.nextLevel = -1;
-    }
-  };
-
   hlsInstance.on(Hls.Events.MANIFEST_PARSED, () => {
     if (version !== sourceVersion) return;
 
     hlsLevelBitrates.value = Array.isArray(hlsInstance?.levels)
       ? hlsInstance.levels.map((level: any) => ({ bitrate: Number(level?.bitrate) || 0 }))
       : [];
-    applyHlsQualityCap();
+    applyHlsQuality(hlsInstance, preferences.streamQuality);
 
     clearReconnectTimer();
     streamError.value = false;
@@ -1443,6 +1431,9 @@ const unbindMediaEvents = (): void => {
   detachMediaEvents();
   detachMediaEvents = () => {};
 };
+
+// HLS-only quality changes leave the source URL unchanged.
+watch(() => preferences.streamQuality, mode => applyHlsQuality(hlsInstance, mode), { flush: 'post' });
 
 watch(() => preferences.autoReconnect, (enabled) => {
   if (!enabled) {

@@ -31,7 +31,7 @@ test('glob, minimatch, terser, and node-forge resolve to patched versions', asyn
   const manifest = JSON.parse(await read('package.json'));
   const lock = JSON.parse(await read('package-lock.json'));
   assert.equal(manifest.overrides.glob, '14.0.9');
-  assert.equal(manifest.overrides.minimatch, '11.0.18');
+  assert.equal(manifest.overrides.minimatch, '11.0.25');
   assert.equal(manifest.overrides['readdir-glob'], '4.0.0');
   assert.equal(manifest.overrides.terser, '5.51.4');
   assert.equal(manifest.overrides['node-forge'], '1.6.0');
@@ -64,7 +64,7 @@ test('redirect client must be patched to prevent cross-origin credential forward
 test('December security updates pin every resolved affected package', async () => {
   const manifest = JSON.parse(await read('package.json'));
   const lock = JSON.parse(await read('package-lock.json'));
-  for (const [name, version] of Object.entries({ 'cross-spawn': '7.1.2', tar: '8.1.8', ws: '8.23.2' })) {
+  for (const [name, version] of Object.entries({ 'cross-spawn': '7.1.2', tar: '8.2.3', ws: '8.23.2' })) {
     assert.equal(manifest.overrides[name], version);
     const entries = Object.entries(lock.packages).filter(([path]) =>
       path === 'node_modules/' + name || path.endsWith('/node_modules/' + name));
