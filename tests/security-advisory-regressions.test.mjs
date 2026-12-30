@@ -34,7 +34,7 @@ test('glob, minimatch, terser, and node-forge resolve to patched versions', asyn
   assert.equal(manifest.overrides.minimatch, '11.0.18');
   assert.equal(manifest.overrides['readdir-glob'], '4.0.0');
   assert.equal(manifest.overrides.terser, '5.51.4');
-  assert.equal(manifest.overrides['node-forge'], '1.4.5');
+  assert.equal(manifest.overrides['node-forge'], '1.6.0');
   assert.equal(manifest.overrides.deepmerge, undefined);
 
   const installed = (name) => Object.entries(lock.packages)
