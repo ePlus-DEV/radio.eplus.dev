@@ -6,7 +6,8 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://g5.turbohost.eu:8004/stream96",
-    "features": "/img/europe/bulgaria/96.webp",
+    "features": "/img/europe/bulgaria/96.png",
+    "artwork_source_url": "https://cdn.instant.audio/images/logos/bg-radio-org/zega.png",
     "source": "radio-browser:c8b4f6dd-161f-49cf-ba07-26453bbf671f"
   },
   "999": {
@@ -635,7 +636,8 @@
     "url": "https://bg-radio.org",
     "cros": false,
     "stream": "https://s8.yesstreaming.net:17051/autodj",
-    "features": "/img/europe/bulgaria/radio-jugomania.webp",
+    "features": "/img/europe/bulgaria/radio-jugomania.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/6/127966.v1.png",
     "source": "radio-browser:345d48b7-bfe4-4e33-afeb-b5ab1d07aa96"
   },
   "lele-male-instant-audio": {
@@ -655,7 +657,8 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://listen.hotget.net:810/",
-    "features": "/img/europe/bulgaria/hot-dance.webp",
+    "features": "/img/europe/bulgaria/hot-dance-logo.webp",
+    "artwork_source_url": "https://cdn.instant.audio/images/logos/bg-radio-org/hot-dens.png",
     "source": "radio-browser:331464ed-2614-11e9-a80b-52543be04c81"
   },
   "katra-fm": {
@@ -694,7 +697,7 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://stream.metacast.eu/radio1128",
-    "features": "/img/europe/bulgaria/radio-1.webp",
+    "features": "/img/europe/bulgaria/1-106.png",
     "source": "radio-browser:f5317e43-f378-4689-b186-776dfdf30fe1"
   },
   "radio-hushove": {
@@ -704,7 +707,7 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://79.98.108.173:8006/radioxaschove",
-    "features": "/img/europe/bulgaria/radio-hushove.webp",
+    "features": "/img/europe/bulgaria/radio-hushove-monogram.svg",
     "source": "radio-browser:6add574d-b765-4ada-b195-debee680e3de"
   },
   "radio-sladko-izkushenie": {
@@ -714,7 +717,7 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://g5.turbohost.eu:8006/autodj",
-    "features": "/img/europe/bulgaria/radio-sladko-izkushenie.webp",
+    "features": "/img/europe/bulgaria/radio-sladko-izkushenie-monogram.svg",
     "source": "radio-browser:f27e1f22-49ca-43c1-8ba1-c52ba01a5c7c"
   },
   "extreme-deep-house": {
@@ -763,7 +766,7 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://79.98.108.170:8053/",
-    "features": "/img/europe/bulgaria/radio-retro-folk.webp",
+    "features": "/img/europe/bulgaria/radio-retro-folk-monogram.svg",
     "source": "radio-browser:28950e81-adbf-445b-ac81-367e35e739d3"
   },
   "mixx": {
@@ -829,7 +832,8 @@
     "url": "https://play-radio0.jump.bg:7489/live",
     "cros": false,
     "stream": "https://play-radio0.jump.bg:7489/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/bulgaria/badrock-classic-rock-logo.webp",
+    "artwork_source_url": "https://cdn.instant.audio/images/logos/bg-radio-org/badrock-classic-rock.png",
     "source": "radio-browser:6a52f8f9-4ff1-4443-b501-4507d6070dbb"
   },
   "nova-news-964a7ab6": {
@@ -868,7 +872,8 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://a1.virtualradio.eu:8000/discoradio",
-    "features": "/img/europe/bulgaria/raimos-disco-radio.webp",
+    "features": "/img/europe/bulgaria/raimos-disco-radio-logo.webp",
+    "artwork_source_url": "https://cdn.instant.audio/images/logos/bg-radio-org/raimos-discoradio.png",
     "source": "radio-browser:63e43cf1-482d-4352-afe2-4133aeff12a3"
   },
   "opus-8b16985b": {
@@ -907,7 +912,7 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://stream.metacast.eu/bgradio128",
-    "features": "/img/europe/bulgaria/bg-radio-eae5ec5b.webp",
+    "features": "/img/europe/bulgaria/bg-radio.png",
     "source": "radio-browser:eae5ec5b-bf87-48fb-b21c-dcf0658efa38"
   },
   "fm": {
@@ -917,7 +922,7 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://193.108.24.21:8000/fmplus",
-    "features": "/img/europe/bulgaria/fm.webp",
+    "features": "/img/europe/bulgaria/fm-plus.png",
     "source": "radio-browser:66041a35-1f6f-4579-95bd-97eebe7b60a1"
   },
   "bnr-horizont-instant-audio": {
@@ -955,7 +960,7 @@
     "url": "https://bg-radio.org",
     "cros": false,
     "stream": "https://radio.jump.bg/proxy/radio12/stream",
-    "features": "/img/europe/bulgaria/radio-zorana-sofia.webp",
+    "features": "/img/europe/bulgaria/zorana.png",
     "source": "radio-browser:277a3721-3418-4fe4-9a6e-1ea87f4db9d5"
   },
   "radio-horo-plus": {
@@ -965,7 +970,8 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://g5.turbohost.eu:8020/stream256",
-    "features": "/img/europe/bulgaria/radio-horo-plus.webp",
+    "features": "/img/europe/bulgaria/radio-horo-plus-logo.webp",
+    "artwork_source_url": "https://cdn.instant.audio/images/logos/bg-radio-org/radio-horo.png",
     "source": "radio-browser:cdc70bdd-0050-4595-8be2-bf3ff7da6110"
   },
   "radio-maia": {
@@ -983,7 +989,7 @@
     "url": "http://193.108.24.6:8000/zrock.m3u",
     "cros": true,
     "stream": "http://193.108.24.6:8000/zrock",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/bulgaria/z-rock.png",
     "source": "radio-browser:b6263bc5-f1e3-47e5-b034-d93de9b0ab49"
   },
   "radio-dobrudja": {
@@ -993,7 +999,8 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://5.104.174.128:8000/radiodobrudja",
-    "features": "/img/europe/bulgaria/radio-dobrudja.webp",
+    "features": "/img/europe/bulgaria/radio-dobrudja-logo.webp",
+    "artwork_source_url": "https://cdn.instant.audio/images/logos/bg-radio-org/dobrudza.png",
     "source": "radio-browser:7cee1082-bd9f-4b72-92a0-b5c2e0decce4"
   },
   "radio-1-bulgaria-de10a769": {
@@ -1051,7 +1058,8 @@
     "url": "https://bg-radio.org",
     "cros": false,
     "stream": "https://eu1.reliastream.com/proxy/love80?mp=/MLR90S",
-    "features": "/img/europe/bulgaria/metro-love-90s-plus.webp",
+    "features": "/img/europe/bulgaria/metro-love-90s-plus-logo.webp",
+    "artwork_source_url": "https://cdn.instant.audio/images/logos/bg-radio-org/metro-love.png",
     "source": "radio-browser:6866b413-18de-4eff-92d2-2405598a43a7"
   },
   "tangra-mega-rock-bd8a6b13": {
@@ -1080,7 +1088,7 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://79.98.108.170:8043/;",
-    "features": "/img/europe/bulgaria/radio-slavi.webp",
+    "features": "/img/europe/bulgaria/radio-slavi-monogram.svg",
     "source": "radio-browser:2b50c4c2-0f07-468c-bfa1-88f8c77607b3"
   },
   "radio-favorit": {
@@ -1090,7 +1098,7 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://79.98.108.170:8235/stream",
-    "features": "/img/europe/bulgaria/radio-favorit.webp",
+    "features": "/img/europe/bulgaria/radio-favorit-monogram.svg",
     "source": "radio-browser:786036b5-a816-4c20-9296-89b5b1120908"
   },
   "radio-melody": {
@@ -1120,7 +1128,8 @@
     "url": "https://bg-radio.org",
     "cros": false,
     "stream": "https://play.onlinedjradio.com:7000/live",
-    "features": "/img/europe/bulgaria/onlinedjradio.webp",
+    "features": "/img/europe/bulgaria/onlinedjradio-logo.webp",
+    "artwork_source_url": "https://cdn.instant.audio/images/logos/bg-radio-org/onlajn-dj.png",
     "source": "radio-browser:de3b4926-f22f-4704-9b8d-29fd3c1337d1"
   },
   "radio-veronika-6b681eda": {
@@ -1159,7 +1168,8 @@
     "url": "https://bg-radio.org",
     "cros": false,
     "stream": "https://eu1.reliastream.com/proxy/love80?mp=/MLR80S",
-    "features": "/img/europe/bulgaria/metro-love-80s.webp",
+    "features": "/img/europe/bulgaria/metro-love-90s-plus-logo.webp",
+    "artwork_source_url": "https://cdn.instant.audio/images/logos/bg-radio-org/metro-love.png",
     "source": "radio-browser:a4dd70ed-9120-43db-95a2-47fc09205fe4"
   },
   "bg-estrada-8a6a10ac": {
@@ -1189,7 +1199,7 @@
     "url": "https://bg-radio.org",
     "cros": false,
     "stream": "https://play-radio0.jump.bg:7028/live",
-    "features": "/img/europe/bulgaria/bad-rock-radio-1.webp",
+    "features": "/img/europe/bulgaria/bad-rock-radio-1-monogram.svg",
     "source": "radio-browser:9ff0313b-5adf-4b1a-85f8-0eda7926f8d3"
   },
   "k2": {

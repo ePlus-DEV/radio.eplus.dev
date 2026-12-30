@@ -959,6 +959,15 @@ async function tryDownloadStationImage(country, stationSlug, imageUrl, referer) 
 export function classifyStationArtwork(imagePath = "") {
   const image = String(imagePath || "").trim();
 
+  if (image.startsWith("/img/") && image.endsWith("-monogram.svg")) {
+    return {
+      status: "fallback",
+      source: "station-initials",
+      reason: "no-usable-source",
+      needs_reprocess: true,
+    };
+  }
+
   if (!image || image === DEFAULT_STATION_IMAGE) {
     return {
       status: "fallback",

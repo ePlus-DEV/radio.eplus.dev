@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import { readFile, readdir, rm } from 'node:fs/promises';
 import { join, relative, resolve } from 'node:path';
 
@@ -20,7 +21,23 @@ async function listFiles(directory) {
   return files;
 }
 
-export async function compactPrPreviewAssets(output = '.output/public') {
+// The preview checkout is a merge commit. Include changed files as well as
+// references to existing logos newly reused by a station in this PR.
+function changedArtwork() {
+  if (process.env.GITHUB_EVENT_NAME !== 'pull_request') return [];
+  const diff = (...args) => execFileSync('git', [
+    'diff', '--no-renames', '--no-ext-diff', 'HEAD^1', 'HEAD', ...args,
+  ], { encoding: 'utf8', maxBuffer: 16 * 1024 * 1024 });
+  const files = diff('--name-only', '--', 'public/img/').split('\n')
+    .map(path => path.replace(/^public\//, '/'));
+  const catalog = diff('-U0', '--', 'public/radio/', 'public/catalog/providers/');
+  for (const match of catalog.matchAll(/^\+\s*"(?:features|image)"\s*:\s*"([^"]+)"/gm)) {
+    files.push(match[1]);
+  }
+  return files;
+}
+
+export async function compactPrPreviewAssets(output = '.output/public', artwork = changedArtwork()) {
   const root = resolve(output);
   const imagesRoot = join(root, 'img');
   let images;
@@ -41,6 +58,8 @@ export async function compactPrPreviewAssets(output = '.output/public') {
     if (asset.includes('..')) return;
     keep.add(normalized(asset));
   };
+
+  for (const path of artwork) add(path);
 
   // Honor every statically referenced image in the representative HTML.
   const outputFiles = await listFiles(root);

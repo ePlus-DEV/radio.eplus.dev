@@ -6,7 +6,8 @@
     "url": "https://skylos90fm.gr/",
     "cros": true,
     "stream": "http://n01.radiojar.com/819r8wupdrruv?rj-ttl=5&rj-tok=AAABePEMVGgAGH9g3lsAx7imBA",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/90-logo.webp",
+    "artwork_source_url": "https://skylos90fm.gr/wp-content/uploads/2019/12/cropped-mad-designer-1-180x180.png",
     "source": "radio-browser:854d0452-c4d3-48b9-9e00-8486ec1af61b"
   },
   "sfera": {
@@ -452,7 +453,7 @@
     "url": "http://www.radiokiss.gr/",
     "cros": true,
     "stream": "http://live.radiokiss.gr/kissfm1006hq.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/kiss-fm-100-6-monogram.svg",
     "source": "radio-browser:bf841429-a5f3-11e8-abb8-52543be04c81"
   },
   "real-fm-97-8": {
@@ -482,7 +483,7 @@
     "url": "http://www.kiss929.gr/",
     "cros": true,
     "stream": "http://netradio.live24.gr/kissfmathens",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/kiss-fm.png",
     "source": "radio-browser:961ddf4b-0601-11e8-ae97-52543be04c81"
   },
   "sport-fm-94-6": {
@@ -492,7 +493,7 @@
     "url": "http://www.sport-fm.gr/",
     "cros": true,
     "stream": "http://netradio.live24.gr/sportfm7712",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/nova-sport-fm.png",
     "source": "radio-browser:96185f35-0601-11e8-ae97-52543be04c81"
   },
   "skai-100-3": {
@@ -501,7 +502,7 @@
     "url": "http://www.skairadio.gr/",
     "cros": true,
     "stream": "http://netradio.live24.gr/skai1003",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/skai-fm.png",
     "source": "radio-browser:2d35016c-59d8-11e9-a622-52543be04c81"
   },
   "zeppelin-106-7": {
@@ -521,7 +522,7 @@
     "url": "http://sfera.gr/",
     "cros": true,
     "stream": "http://sfera.live24.gr/sfera4132",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/sfera.png",
     "source": "radio-browser:9611d448-0601-11e8-ae97-52543be04c81"
   },
   "fm-90-1": {
@@ -531,7 +532,8 @@
     "url": "http://www.parapolitikaradio.gr/",
     "cros": true,
     "stream": "http://netradio.live24.gr/athinaradio",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/fm-90-1-logo.webp",
+    "artwork_source_url": "https://www.parapolitikaradio.gr/wp-content/themes/parapolitika-radio/assets/images/logo-new.png",
     "source": "radio-browser:962418d1-0601-11e8-ae97-52543be04c81"
   },
   "ellinikos-93-2": {
@@ -541,7 +543,8 @@
     "url": "http://www.ellinikos932.fm/",
     "cros": true,
     "stream": "http://netradio.live24.gr/orange9320",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/ellinikos-93-2-logo.webp",
+    "artwork_source_url": "https://ellinikos932.gr/wp-content/uploads/2024/09/cropped-Layer_1.png",
     "source": "radio-browser:96463caa-0601-11e8-ae97-52543be04c81"
   },
   "psyndora-psytrance": {
@@ -560,7 +563,8 @@
     "url": "https://www.vanillaradio.com/listen-smooth-flavors/",
     "cros": false,
     "stream": "https://smooth.vanillaradio.com:8032/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/vanilla-radio-smooth-flavors-logo.webp",
+    "artwork_source_url": "https://www.vanillaradio.com/wp-content/uploads/2016/04/vanilla-logo-300x100.png",
     "source": "radio-browser:1e59df64-fe9a-4f40-924b-0659391dbec6"
   },
   "derti-98-6": {
@@ -570,7 +574,8 @@
     "url": "http://live24.gr/radio/derti",
     "cros": true,
     "stream": "http://derti.live24.gr/derty1000",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/derti-98-6-logo.webp",
+    "artwork_source_url": "https://live24.gr/resrc/styles/custom-popups/derti/images/logo-new.png",
     "source": "radio-browser:96103291-0601-11e8-ae97-52543be04c81"
   },
   "galaxy-92": {
@@ -580,7 +585,7 @@
     "url": "http://www.galaxy92.gr/",
     "cros": true,
     "stream": "http://netradio.live24.gr/galaxy9292",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/galaxy-fm.png",
     "source": "radio-browser:961180ce-0601-11e8-ae97-52543be04c81"
   },
   "laikos-fm": {
@@ -590,7 +595,8 @@
     "url": "https://www.laikos.gr/en/",
     "cros": true,
     "stream": "http://netradio.live24.gr/laikos876",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/laikos-fm.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/3/17113.v5.png",
     "source": "radio-browser:0f239691-88f0-11e8-aa66-52543be04c81"
   },
   "off-radio-athens": {
@@ -609,7 +615,7 @@
     "url": "http://www.loveradio.gr/",
     "cros": true,
     "stream": "http://netradio.live24.gr/loveradio-1000",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/love.png",
     "source": "radio-browser:960c2c57-0601-11e8-ae97-52543be04c81"
   },
   "era-deftero-programma": {
@@ -619,7 +625,7 @@
     "url": "http://webradio.ert.gr/deftero/",
     "cros": true,
     "stream": "http://radiostreaming.ert.gr/ert-deftero",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/kosmos.png",
     "source": "radio-browser:960e5aeb-0601-11e8-ae97-52543be04c81"
   },
   "play-radio": {
@@ -629,7 +635,7 @@
     "url": "http://www.playradio.gr/",
     "cros": true,
     "stream": "http://eco.onestreaming.com:8222/",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/play-radio-monogram.svg",
     "source": "radio-browser:960de34b-0601-11e8-ae97-52543be04c81"
   },
   "stone-radio": {
@@ -649,7 +655,7 @@
     "url": "http://best926.gr/",
     "cros": true,
     "stream": "http://best.live24.gr/best1222",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/best-92-6-fm.png",
     "source": "radio-browser:1dc47f93-28b1-11e8-91bf-52543be04c81"
   },
   "era-proto-programma": {
@@ -659,7 +665,7 @@
     "url": "http://webradio.ert.gr/proto/",
     "cros": true,
     "stream": "http://radiostreaming.ert.gr/ert-proto",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/kosmos.png",
     "source": "radio-browser:961bcdba-0601-11e8-ae97-52543be04c81"
   },
   "era-kosmos": {
@@ -669,7 +675,8 @@
     "url": "http://webradio.ert.gr/kosmos/",
     "cros": true,
     "stream": "http://radiostreaming.ert.gr/ert-kosmos",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/era-kosmos.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/3/45663.v4.png",
     "source": "radio-browser:96183962-0601-11e8-ae97-52543be04c81"
   },
   "radio-art-chillout": {
@@ -689,7 +696,8 @@
     "url": "https://www.rebelfm.gr/",
     "cros": true,
     "stream": "http://netradio.live24.gr/rebel1052",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/rebel-105-2-logo.webp",
+    "artwork_source_url": "https://www.rebelfm.gr/wp-content/themes/whsk_rebelfm/common/imgs/RebelFM-logo1024x1024-trimmed.png",
     "source": "radio-browser:5ecf8e87-907f-4fbb-a640-0e634fb7fab7"
   },
   "radio-art-meditation": {
@@ -719,7 +727,8 @@
     "url": "https://www.easy972.gr/",
     "cros": false,
     "stream": "https://stream.radiojar.com/cthtwxk5yvduv.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/easy-fm-972.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/9/159149.v3.png",
     "source": "radio-browser:370b93b5-f279-4b19-9b57-29049adffe00"
   },
   "metropolis-95-5": {
@@ -729,7 +738,8 @@
     "url": "https://radiofona.com.gr",
     "cros": true,
     "stream": "http://metropolis.live24.gr/metropolis955thess",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/metropolis-95-5.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/7/17137.v6.png",
     "source": "radio-browser:c8f270d9-4836-448b-83e0-773aab6f5440"
   },
   "radio-art-solo-piano": {
@@ -739,7 +749,7 @@
     "url": "https://www.radioart.com/",
     "cros": true,
     "stream": "http://live.radioart.com/fSolo_piano.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/radio-art-solo-piano-monogram.svg",
     "source": "radio-browser:96c2b150-1cad-11e8-a334-52543be04c81"
   },
   "sport-fm-94-6-b40e9589": {
@@ -749,7 +759,7 @@
     "url": "http://www.sport-fm.gr/player/",
     "cros": true,
     "stream": "http://sportfm.live24.gr/sportfm7712?344b685e2518b0370f0d731432f51438",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/nova-sport-fm.png",
     "source": "radio-browser:b40e9589-aa4b-11e9-88f4-52543be04c81"
   },
   "rythmos-94-9": {
@@ -759,7 +769,8 @@
     "url": "https://soundis.gr/rythmos949/",
     "cros": true,
     "stream": "http://stream.radiojar.com/aw1w2xfx1vduv",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/rythmos-94-9-logo.webp",
+    "artwork_source_url": "https://api.soundis.gr/resized/streams/2024/01/29/rythmos-logo-red-star_a678fca2aee4e0439592c1be8bf9e5a9.png?w=120&h=120&c=1",
     "source": "radio-browser:96b37cae-4795-4e9a-92be-178f16216ecf"
   },
   "1055-rock-instant-audio": {
@@ -769,7 +780,7 @@
     "url": "http://www.1055rock.gr/home/",
     "cros": true,
     "stream": "http://radio.1055rock.gr:30000/1055",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/1055-rock.png",
     "source": "radio-browser:961bccf9-0601-11e8-ae97-52543be04c81"
   },
   "best-radio-92-6": {
@@ -779,7 +790,7 @@
     "url": "http://www.best926.gr/",
     "cros": true,
     "stream": "http://netradio.live24.gr/best1222",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/best-92-6-fm.png",
     "source": "radio-browser:961f6001-0601-11e8-ae97-52543be04c81"
   },
   "radio-art-relaxing-violin-piano-cello": {
@@ -789,7 +800,7 @@
     "url": "https://www.radioart.com/",
     "cros": true,
     "stream": "http://air.radioart.com/fRelaxing.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/radio-art-relaxing-violin-piano-cello-monogram.svg",
     "source": "radio-browser:b27543a7-e09d-42ce-a6f8-2c7da0c75f56"
   },
   "disco-net": {
@@ -819,7 +830,8 @@
     "url": "https://www.parapolitika.gr/parapolitikafm/",
     "cros": false,
     "stream": "https://netradio.live24.gr/athinaradio",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/fm-90-1-logo.webp",
+    "artwork_source_url": "https://www.parapolitikaradio.gr/wp-content/themes/parapolitika-radio/assets/images/logo-new.png",
     "source": "radio-browser:8f174c53-5547-44d2-bb92-75a985cdb5ef"
   },
   "102-1": {
@@ -829,7 +841,7 @@
     "url": "https://xromafm.gr/",
     "cros": true,
     "stream": "http://streams.enjoyfm.gr:48500/xroma.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/102-1-monogram.svg",
     "source": "radio-browser:c54d6c66-8c62-4e3a-b745-705601904742"
   },
   "era-trito-programma": {
@@ -849,7 +861,8 @@
     "url": "http://rockmelodic-radio.com/",
     "cros": true,
     "stream": "http://live.rockmelodic-radio.com:8124/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/rock-melodic-radio.png",
+    "artwork_source_url": "https://rockmelodic-radio.com/wp-content/uploads/2015/03/favicon.png",
     "source": "radio-browser:964ff6ca-0601-11e8-ae97-52543be04c81"
   },
   "athina-984": {
@@ -859,7 +872,7 @@
     "url": "http://athina984.gr/wp-site/",
     "cros": true,
     "stream": "http://athina984.live24.gr/athina984",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/athina-984-monogram.svg",
     "source": "radio-browser:ca932026-594e-11e9-a622-52543be04c81"
   },
   "radio-art-cuban": {
@@ -898,7 +911,8 @@
     "url": "http://www.stokokkino.gr/",
     "cros": true,
     "stream": "http://stream.radiojar.com/kokkino-ath.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/stokokkino.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/5/15695.v6.png",
     "source": "radio-browser:9622b8e0-0601-11e8-ae97-52543be04c81"
   },
   "velvet-96-8": {
@@ -907,7 +921,8 @@
     "url": "http://www.velvet968.gr/",
     "cros": true,
     "stream": "http://s10.voscast.com:9942/;",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/velvet-96-8.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/6/17286.v6.png",
     "source": "radio-browser:00e0bb66-829b-11e8-aa66-52543be04c81"
   },
   "87-6": {
@@ -916,7 +931,8 @@
     "url": "https://radiofona.com.gr",
     "cros": true,
     "stream": "http://derti.live24.gr/laikos876",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/laikos-fm.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/3/17113.v5.png",
     "source": "radio-browser:ae5b880e-f2a3-11e8-a471-52543be04c81"
   },
   "rainbow-89": {
@@ -945,7 +961,8 @@
     "url": "https://www.vanillaradio.com/listen-fresh-flavors/",
     "cros": false,
     "stream": "https://fresh.vanillaradio.com:8028/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/vanilla-radio-smooth-flavors-logo.webp",
+    "artwork_source_url": "https://www.vanillaradio.com/wp-content/uploads/2016/04/vanilla-logo-300x100.png",
     "source": "radio-browser:1b095119-ae01-401b-81af-7424ed770cda"
   },
   "radio-art-flamenco": {
@@ -955,7 +972,7 @@
     "url": "https://www.radioart.com/",
     "cros": true,
     "stream": "http://air.radioart.com/fFlamenco.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/radio-art-flamenco-monogram.svg",
     "source": "radio-browser:9da93993-ec49-4ca6-9279-c47b7e80cf28"
   },
   "pepper-96-6-b0907d78": {
@@ -965,7 +982,8 @@
     "url": "http://pepper966.live24.gr/pepper9660",
     "cros": true,
     "stream": "http://pepper966.live24.gr/pepper9660",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/pepper-96-6-b0907d78.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/4/18584.v19.png",
     "source": "radio-browser:b0907d78-8536-4327-9a26-d1a2c70d464f"
   },
   "radio-art-sleep": {
@@ -985,7 +1003,7 @@
     "url": "http://www.radioart.com/",
     "cros": true,
     "stream": "http://air-tunein.radioart.com/fFolk_and_soft_rock.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/radio-art-folk-and-soft-rock-monogram.svg",
     "source": "radio-browser:ceb18f8f-ae37-11e8-aa67-52543be04c81"
   },
   "derti-107-7": {
@@ -1005,7 +1023,7 @@
     "url": "http://www.cosmoradio.gr/",
     "cros": true,
     "stream": "http://eco.onestreaming.com:8689/",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/cosmo.png",
     "source": "radio-browser:960d1eb6-0601-11e8-ae97-52543be04c81"
   },
   "radio-art-jazz-for-sleep": {
@@ -1025,7 +1043,8 @@
     "url": "https://radiofona.com.gr",
     "cros": true,
     "stream": "http://stream.radiojar.com/cthtwxk5yvduv",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/easy-97-2.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/9/159149.v3.png",
     "source": "radio-browser:8973b836-ddc2-4cf3-a19a-d3e86d3774d1"
   },
   "radio-art-yoga": {
@@ -1035,7 +1054,7 @@
     "url": "https://www.radioart.com/",
     "cros": true,
     "stream": "http://air-tunein.radioart.com/fYoga.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/radio-art-yoga-monogram.svg",
     "source": "radio-browser:6055627a-d8b5-11e8-a9cc-52543be04c81"
   },
   "7000fm": {
@@ -1045,7 +1064,8 @@
     "url": "https://7000fm.gr/",
     "cros": false,
     "stream": "https://stream.7000fm.gr/radio/8000/radio.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/7000fm-logo.webp",
+    "artwork_source_url": "https://7000fm.gr/images/favicon-512.png",
     "source": "radio-browser:4ed5e97c-7540-40d9-8ce1-7cea18080f08"
   },
   "94-1": {
@@ -1074,7 +1094,7 @@
     "url": "http://www.radio941.gr/",
     "cros": true,
     "stream": "http://eco.onestreaming.com:8536/stream?type=http&nocache=48875",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/94-1.jpg",
     "source": "radio-browser:61bf3524-9d6a-44b2-8825-4062696e3681"
   },
   "chillout-tree-pines": {
@@ -1084,7 +1104,7 @@
     "url": "https://www.chillouttreepines.com/",
     "cros": true,
     "stream": "http://n0f.radiojar.com/n4dzb3znn3quv.mp3?rj-ttl=5&rj-tok=AAABeKi_TokAUTY4EzBEHHiJzQ",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/chillout-tree-pines-monogram.svg",
     "source": "radio-browser:33ef2a84-8ea6-4864-998e-09f3a823b753"
   },
   "deftero-laika": {
@@ -1093,7 +1113,8 @@
     "url": "https://www.ertecho.gr/radio/deytero-laika/",
     "cros": true,
     "stream": "http://radiostreaming.ert.gr/ert-talaika",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/deftero-laika.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/2/119482.v5.png",
     "source": "radio-browser:77d13110-deb0-41d3-964d-b1458f9eb3d1"
   },
   "radio-art-classical-for-sleep": {
@@ -1113,7 +1134,7 @@
     "url": "http://plusradio.gr/",
     "cros": true,
     "stream": "http://eco.onestreaming.com:8039/",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/plus.png",
     "source": "radio-browser:b5bf4f76-8daf-11e8-aa66-52543be04c81"
   },
   "mousikos-98-6": {
@@ -1123,7 +1144,7 @@
     "url": "http://www.mousikos986.gr/",
     "cros": true,
     "stream": "http://netradio.live24.gr/derty1000",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/mousikos-98-6-monogram.svg",
     "source": "radio-browser:96118e26-0601-11e8-ae97-52543be04c81"
   },
   "galaxy-music-the-deep-house": {
@@ -1132,7 +1153,8 @@
     "url": "https://alexiou.wixsite.com/radiogalaxy",
     "cros": false,
     "stream": "https://stream-51.zeno.fm/sgehc2mzwd0uv?zs=DutBe-m5Sz6waLQy8l8ejg",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/galaxy-music-the-deep-house-logo.webp",
+    "artwork_source_url": "https://static.wixstatic.com/media/e08fac_93693cf8166d43179162120888dc461c%7Emv2.png/v1/fit/w_2500,h_1330,al_c/e08fac_93693cf8166d43179162120888dc461c%7Emv2.png",
     "source": "radio-browser:67a7fed2-8905-42f8-a799-96f143decfa9"
   },
   "disco-cafe": {
@@ -1142,7 +1164,8 @@
     "url": "https://www.discocafe.eu/",
     "cros": false,
     "stream": "https://azuracast.streams.ovh:8260/radio.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/disco-cafe-logo.webp",
+    "artwork_source_url": "https://discocafe.eu/images/logoshare.png",
     "source": "radio-browser:29995961-137e-4adb-bad1-71eaa989a598"
   },
   "athens-rock-96-9": {
@@ -1160,7 +1183,7 @@
     "url": "https://www.radioart.com/",
     "cros": true,
     "stream": "http://air.radioart.com/fMeditation.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/radio-art-meditation.webp",
     "source": "radio-browser:2bbee379-1767-46d0-8441-f43d7189082a"
   },
   "imagine-897-thessaloniki-gr": {
@@ -1180,7 +1203,8 @@
     "url": "https://www.ertecho.gr/radio/kosmos-jazz/",
     "cros": false,
     "stream": "https://radiostreaming.ert.gr/ert-webjazz",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/kosmos-jazz-gr.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/3/45663.v4.png",
     "source": "radio-browser:9c5b9610-805c-478f-ac5d-b6b561b78cab"
   },
   "radio-art-ambient-piano": {
@@ -1190,7 +1214,7 @@
     "url": "https://www.radioart.com/",
     "cros": true,
     "stream": "http://air.radioart.com/fAmbient_piano.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/radio-art-ambient-piano-monogram.svg",
     "source": "radio-browser:c04ed475-b85a-4b99-ba69-c7edbedebdaf"
   },
   "88-8": {
@@ -1200,7 +1224,8 @@
     "url": "http://www.immspartis.gr/",
     "cros": true,
     "stream": "http://s4.onweb.gr:8862/",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/88-8-logo.webp",
+    "artwork_source_url": "https://immspartis.gr/wp-content/uploads/2024/03/IERA-MITROPOLIS-MONEMVASIAS-KAI-SPARTIS-2-CENTERED-LINES-LOGO.png",
     "source": "radio-browser:38577bf8-3eac-11e9-aa55-52543be04c81"
   },
   "deejay-radio-97-5-fm-corfu-greece": {
@@ -1210,7 +1235,7 @@
     "url": "http://www.djradio.gr/",
     "cros": true,
     "stream": "http://s4.onweb.gr:8470/",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/corfu-dee-jay-97-5.png",
     "source": "radio-browser:8d119a9d-7ff9-4226-bce2-feeaf80cc49b"
   },
   "zucca-radio": {
@@ -1239,7 +1264,8 @@
     "url": "https://focusfm.gr/",
     "cros": false,
     "stream": "https://ice.greekstream.net/focusfm",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/focus-103-6.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/8/17358.v4.png",
     "source": "radio-browser:c90a120f-1c4d-474c-9a8d-3750505c5670"
   },
   "101-1": {
@@ -1249,7 +1275,7 @@
     "url": "http://www.glentifm.gr/",
     "cros": true,
     "stream": "http://onairmediagroup.live24.gr/glenti1011xanthi",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/glenti-fm.png",
     "source": "radio-browser:f2cadd18-ad6d-4a27-9130-524fd02db594"
   },
   "radio-art-vocal-chillout": {
@@ -1268,7 +1294,8 @@
     "url": "https://www.vanillaradio.com/",
     "cros": false,
     "stream": "https://stream.vanillaradio.com:8003/live",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/vanilla-radio-smooth-flavors-logo.webp",
+    "artwork_source_url": "https://www.vanillaradio.com/wp-content/uploads/2016/04/vanilla-logo-300x100.png",
     "source": "radio-browser:dc5e17c8-fd20-4886-ade1-1a77ed84944e"
   },
   "92-8": {
@@ -1278,7 +1305,8 @@
     "url": "http://aeolosradio.gr/",
     "cros": true,
     "stream": "http://eco.onestreaming.com:8552/;",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/92-8-logo.webp",
+    "artwork_source_url": "https://aeolosradio.gr/images/logo.png",
     "source": "radio-browser:5ff773ab-807e-4981-9425-a36c982ff134"
   },
   "106-1": {
@@ -1288,7 +1316,7 @@
     "url": "http://www.radiodistomo.gr/",
     "cros": true,
     "stream": "http://radio.icehosting.com:8091/live.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/106-1-monogram.svg",
     "source": "radio-browser:516b56c9-96ec-4a56-b6c0-37e85b0a7d2f"
   },
   "rebetiko-sealabs": {
@@ -1297,7 +1325,7 @@
     "url": "https://rebetiko.sealabs.net/",
     "cros": false,
     "stream": "https://rebetiko.sealabs.net/radio",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/rebetiko-sealabs-monogram.svg",
     "source": "radio-browser:e87fda89-97d8-4660-b049-0c0b8b84e6f3"
   },
   "kriti-fm-87-5": {
@@ -1307,7 +1335,7 @@
     "url": "http://www.875.gr/",
     "cros": true,
     "stream": "http://s3.onweb.gr:8878/stream",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/greece/kriti-fm-87-5-monogram.svg",
     "source": "radio-browser:96245f5e-0601-11e8-ae97-52543be04c81"
   },
   "corfu-dee-jay-97-5": {
