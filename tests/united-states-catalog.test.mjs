@@ -72,3 +72,11 @@ test('Botflix Radioo keeps both direct AAC streams when switching quality', () =
   assert.deepEqual(order('data-saver'), [low, primary]);
   assert.deepEqual(order('highest'), [primary, low]);
 });
+
+test('Botflix Radioo uses its own local artwork instead of the ePlus app icon', () => {
+  const station = catalog['botflix-radioo'];
+  assert.match(station.artwork_source_url, /^https:\/\/images\.radio\.co\/station_logos\/s9a23f1380\./);
+  const logo = readFileSync(new URL('../public' + station.features, import.meta.url));
+  const appIcon = readFileSync(new URL('../public/brand/android-chrome-192x192.png', import.meta.url));
+  assert.ok(!logo.equals(appIcon), 'Do not restore the generic app icon for Botflix Radioo');
+});
