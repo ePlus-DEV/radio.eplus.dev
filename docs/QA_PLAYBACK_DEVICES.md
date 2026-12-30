@@ -100,3 +100,22 @@ uptime verification.
 3. Review #341 only when MP3/AAC/HLS fallback and retry cases are documented.
 4. Do not close #340 or #341, or claim production QA passed, on the strength
    of code merge or synthetic browser tests alone.
+
+## Data Saver comparison (#349)
+
+On 2026-12-30, FFmpeg 7.1.6 produced 249,777 bytes at 64 kbps and
+729,753 bytes at 192 kbps for the same 30 seconds of synthetic pink noise
+(65.8% fewer AAC/ADTS bytes). Reproduce on Linux with Bash using the two
+rates advertised by Botflix Radioo.
+
+```bash
+for rate in 64 192; do
+  ffmpeg -loglevel error -f lavfi -i 'anoisesrc=color=pink:seed=349:sample_rate=44100:duration=30' \
+    -ac 2 -c:a aac -b:a "${rate}k" -f adts - | wc -c
+done
+```
+
+This measures encoded payload only. Network overhead, buffering, reconnects
+and real device usage can change the result. On iOS, check switching from
+Auto to Data Saver to Highest and back during playback, confirm one active
+audio session and verify a silent reload. Record native HLS separately.

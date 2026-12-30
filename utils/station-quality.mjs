@@ -192,3 +192,12 @@ export function selectHlsAdaptivePlan(levels, mode) {
     selectedBitrateKbps: null,
   };
 }
+
+// nextLevel reports the buffered fragment, while manualLevel tracks the user's override.
+export function applyHlsQuality(hls, mode) {
+  if (!hls) return;
+  const plan = selectHlsAdaptivePlan(hls.levels, mode);
+  if (!plan.multiLevel) return;
+  if (hls.autoLevelCapping !== plan.autoLevelCapping) hls.autoLevelCapping = plan.autoLevelCapping;
+  if (hls.manualLevel !== plan.nextLevel) hls.nextLevel = plan.nextLevel;
+}
