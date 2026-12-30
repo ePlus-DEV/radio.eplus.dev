@@ -140,15 +140,23 @@ export function parseStreamResponseHeaders(rawHeaders) {
 
   const contentType = get('content-type').toLowerCase();
   const mime = contentType.split(';')[0].trim();
-  const codecsParam = contentType.match(/codecs\s*=\s*"?([^";]+)"?/i)?.[1] || '';
+  const codecsParam = mime.startsWith('audio/') ? contentType.match(/codecs\s*=\s*"?([^";]+)"?/i)?.[1] || '' : '';
 
-  const icyAudioInfo = get('icy-audio-info');
-  const infoBitrate = icyAudioInfo.match(/(?:^|;)\s*(?:ice-bitrate|bitrate)\s*=\s*(\d+)/i)?.[1];
-  const infoSampleRate = icyAudioInfo.match(/(?:^|;)\s*(?:ice-samplerate|samplerate)\s*=\s*(\d+)/i)?.[1];
-
-  const icyBitrate = get('icy-br') || get('x-audiocast-bitrate') || infoBitrate || '';
-  const bitrateKbps = validBitrateKbps(icyBitrate.split(',')[0].trim());
-  const sampleRateHz = validSampleRateHz((get('icy-sr') || infoSampleRate || '').trim());
+  // Icecast and SHOUTcast may repeat declarations or disagree. Keep only
+  // unambiguous whole numbers, including comma-joined repeated HTTP fields.
+  const info = [get('icy-audio-info'), get('ice-audio-info')]
+    .flatMap(value => value.split(/[;,]/))
+    .map(field => field.trim().split(/\s*=\s*/));
+  function measurement(key, headers, validate) {
+    const values = headers.flatMap(name => get(name).split(','))
+      .concat(info.filter(([name]) => key.test(name)).map(parts => parts.length === 2 ? parts[1] : 'invalid'))
+      .map(value => value.trim()).filter(Boolean);
+    if (!values.length || values.some(value => !/^\d+$/.test(value))) return null;
+    const numbers = new Set(values.map(Number));
+    return numbers.size === 1 ? validate(values[0]) : null;
+  }
+  const bitrateKbps = measurement(/^(?:ice-)?bitrate$/i, ['icy-br', 'x-audiocast-bitrate'], validBitrateKbps);
+  const sampleRateHz = measurement(/^(?:ice-)?samplerate$/i, ['icy-sr'], validSampleRateHz);
 
   let format = '';
   let codec = normalizeHlsCodecToken(codecsParam);
@@ -161,9 +169,11 @@ export function parseStreamResponseHeaders(rawHeaders) {
   } else if (mime === 'audio/aacp') {
     format = 'AAC';
     if (!codec) codec = 'HE-AAC';
-  } else if (mime === 'audio/aac' || mime === 'audio/mp4') {
+  } else if (mime === 'audio/aac') {
     format = 'AAC';
     if (!codec) codec = 'AAC';
+  } else if (mime === 'audio/mp4' && /AAC/.test(codec)) {
+    format = 'AAC';
   } else if (mime === 'audio/opus') {
     format = 'OPUS';
     if (!codec) codec = 'Opus';
@@ -174,6 +184,9 @@ export function parseStreamResponseHeaders(rawHeaders) {
     if (!codec) codec = 'FLAC';
   }
 
+  if (mime === 'text/html' || mime === 'application/json') {
+    return { format: '', codec: '', bitrateKbps: null, sampleRateHz: null, provenance: '', isHlsMime: false };
+  }
   const hasIcyMetadata = Boolean(bitrateKbps !== null || sampleRateHz !== null);
   const provenance = hasIcyMetadata
     ? 'icy-headers'
