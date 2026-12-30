@@ -1483,7 +1483,8 @@
     "url": "https://www.linn.co.uk/linn-radio",
     "cros": true,
     "stream": "http://radio.linn.co.uk:8000/autodj",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/united-kingdom/linn-jazz-logo.webp",
+    "artwork_source_url": "https://www.linn.co.uk/assets/dist/img/logo-black-horizontal.png",
     "source": "radio-browser:73490696-3343-4fa2-8045-b8d11e3bb0fb",
     "technical": {
       "format": "MP3",
@@ -1782,7 +1783,7 @@
     "url": "http://www.radiocaroline.audio/caroline-flashback.html",
     "cros": true,
     "stream": "http://sc6.radiocaroline.net:8040/;stream.mp3",
-    "features": "https://s3.eplus.dev/i/station-on-air.png",
+    "features": "/img/europe/united-kingdom/caroline.png",
     "source": "radio-browser:9605a234-0601-11e8-ae97-52543be04c81",
     "technical": {
       "format": "MP3",

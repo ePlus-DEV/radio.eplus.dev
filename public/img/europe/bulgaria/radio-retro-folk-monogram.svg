@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" width="160" height="110">
+  <rect width="160" height="110" rx="16" fill="#954022"/>
+  <text x="80" y="66" fill="white" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="50">RRF</text>
+  <path d="M58 87h44" stroke="white" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+</svg>

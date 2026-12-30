@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 import { appendFile, mkdir, readFile, writeFile, access, unlink, copyFile } from "node:fs/promises";
-import { constants as fsConstants } from "node:fs";
+import { constants as fsConstants, readFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
@@ -958,6 +958,26 @@ async function tryDownloadStationImage(country, stationSlug, imageUrl, referer) 
 
 export function classifyStationArtwork(imagePath = "") {
   const image = String(imagePath || "").trim();
+
+  if (image.startsWith("/img/") && image.endsWith("-monogram.svg")) {
+    // Older catalog paths can now contain the station's embedded logo.
+    if (/^\/img\/[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9.-]+-monogram\.svg$/.test(image)) {
+      try {
+        const svg = readFileSync(path.join(ROOT, "public", image), "utf8");
+        if (svg.includes('xlink:href="data:image/png;base64,')) {
+          return { status: "local", source: "repository", needs_reprocess: false };
+        }
+      } catch (error) {
+        if (error.code !== "ENOENT") throw error;
+      }
+    }
+    return {
+      status: "fallback",
+      source: "station-initials",
+      reason: "no-usable-source",
+      needs_reprocess: true,
+    };
+  }
 
   if (!image || image === DEFAULT_STATION_IMAGE) {
     return {

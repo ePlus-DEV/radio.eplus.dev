@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { createPlaybackStation } from '../utils/playback-station.mjs';
@@ -71,4 +72,27 @@ test('Botflix Radioo keeps both direct AAC streams when switching quality', () =
   assert.deepEqual(order('auto'), [primary, low]);
   assert.deepEqual(order('data-saver'), [low, primary]);
   assert.deepEqual(order('highest'), [primary, low]);
+});
+
+test('Botflix Radioo uses its own local artwork instead of the ePlus app icon', () => {
+  const station = catalog['botflix-radioo'];
+  assert.match(station.artwork_source_url, /^https:\/\/images\.radio\.co\/station_logos\/s9a23f1380\./);
+  const logo = readFileSync(new URL('../public' + station.features, import.meta.url));
+  const appIcon = readFileSync(new URL('../public/brand/android-chrome-192x192.png', import.meta.url));
+  assert.ok(!logo.equals(appIcon), 'Do not restore the generic app icon for Botflix Radioo');
+});
+
+test('US station logos are distinct and never fall back to app or WordPress icons', () => {
+  const seen = new Set();
+  const appIcon = readFileSync(new URL('../public/brand/android-chrome-192x192.png', import.meta.url));
+  for (const [slug, station] of Object.entries(catalog)) {
+    const logo = readFileSync(new URL('../public' + station.features, import.meta.url));
+    assert.ok(!logo.equals(appIcon), slug);
+    const key = createHash('sha256').update(logo).digest('hex');
+    // The previous WXPN file was the generic WordPress icon.
+    assert.notEqual(key, '342df98db67a9804afae7f1f8e74c9019ac3bc05b38b363d457fda5ae8348324', slug);
+    assert.ok(!seen.has(key), slug + ' duplicates another station logo');
+    seen.add(key);
+  }
+  assert.equal(new URL(catalog['wxpn-88-5-fm'].artwork_source_url).hostname, 'xpn.org');
 });
