@@ -221,7 +221,7 @@
     "station_count": "{count} đài radio",
     "search_channels": "Tìm đài radio...",
     "no_channels": "Không tìm thấy đài radio",
-    "filter_stations": "Lọc đài theo tên…",
+    "filter_stations": "Tên, thể loại, ngôn ngữ, codec hoặc kbps…",
     "sort_default": "Thứ tự mặc định",
     "sort_az": "Tên A–Z",
     "sort_za": "Tên Z–A",

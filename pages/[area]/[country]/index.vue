@@ -43,12 +43,14 @@
       :stations="stations"
       :active-station-id="activeStationId"
       :country-name="countryName"
+      :filter-text="stationFilterText"
       filterable
     />
   </div>
 </template>
 
 <script setup lang="ts">
+import { stationFilterTerms } from "~/utils/station-filter-terms.mjs";
 import type { RadioCatalogEntry as Channel, RadioStationOption } from "~/types/radio";
 import { usePlaybackStore } from "~/stores/playback";
 import { useListeningStore } from "~/stores/listening";
@@ -156,6 +158,11 @@ const catalog = computed<Record<string, Channel>>(() =>
 );
 
 const stationEntries = computed(() => Object.entries(catalog.value));
+// Build only when a listener filters. Keep technical fields out of the playback queue.
+const filterTerms = computed(() => new Map(
+  stationEntries.value.map(([id, channel]) => [id, stationFilterTerms(channel)] as const),
+));
+const stationFilterText = (id: string) => filterTerms.value.get(id) ?? "";
 const stations = computed<RadioStationOption[]>(() =>
   stationEntries.value.map(([stationId, channel]) => ({
     id: stationId,

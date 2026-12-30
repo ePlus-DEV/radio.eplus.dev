@@ -221,7 +221,7 @@
     "station_count": "{count} радиостанций",
     "search_channels": "Поиск радиостанций…",
     "no_channels": "Станции не найдены",
-    "filter_stations": "Фильтр станций по названию…",
+    "filter_stations": "Название, жанр, язык, кодек или кбит/с…",
     "sort_default": "Порядок по умолчанию",
     "sort_az": "Название A–Z",
     "sort_za": "Название Z–A",

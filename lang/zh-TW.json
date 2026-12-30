@@ -221,7 +221,7 @@
     "station_count": "{count} 個電台",
     "search_channels": "搜尋電台...",
     "no_channels": "找不到電台",
-    "filter_stations": "按名稱篩選電台…",
+    "filter_stations": "名稱、類型、語言、編碼或位元率…",
     "sort_default": "預設順序",
     "sort_az": "名稱 A–Z",
     "sort_za": "名稱 Z–A",

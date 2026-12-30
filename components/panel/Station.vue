@@ -154,6 +154,7 @@ const props = withDefaults(
     disabledReason?: string;
     /** Country pages opt in to the client-side name filter + sort toolbar. */
     filterable?: boolean;
+    filterText?: (id: string) => string;
   }>(),
   {
     stations: () => [],
@@ -178,7 +179,7 @@ const sortItems = computed(() => [
   { label: t("panel.sort_za"), value: "za" },
 ]);
 const visibleStations = computed(() =>
-  filterAndSortStations(props.stations, filterQuery.value, sortMode.value),
+  filterAndSortStations(props.stations, filterQuery.value, sortMode.value, props.filterText),
 );
 const filterActive = computed(() => Boolean(filterQuery.value.trim()));
 const clearFilter = (): void => {

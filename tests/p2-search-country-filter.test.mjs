@@ -19,7 +19,7 @@ test('PanelStation toolbar is opt-in via filterable and only the country page en
   assert.match(panel, /filterable: false/);
   // Toolbar and filtered rendering are wired to the pure helper.
   assert.match(panel, /v-if="filterable"/);
-  assert.match(panel, /filterAndSortStations\(props\.stations, filterQuery\.value, sortMode\.value\)/);
+  assert.match(panel, /filterAndSortStations\(props\.stations, filterQuery\.value, sortMode\.value, props\.filterText\)/);
   assert.match(panel, /v-for="station in visibleStations"/);
   assert.match(panel, /panel\.filter_stations/);
   assert.match(panel, /panel\.clear_filter/);
@@ -95,10 +95,29 @@ test('all seven locales carry the P2 filter and search strings', async () => {
   }
   const en = JSON.parse(await read('lang/en-US.json'));
   const vi = JSON.parse(await read('lang/vi-VN.json'));
-  assert.equal(en.panel.filter_stations, 'Filter stations by name…');
-  assert.equal(vi.panel.filter_stations, 'Lọc đài theo tên…');
+  assert.equal(en.panel.filter_stations, 'Name, genre, language, codec or kbps…');
+  assert.equal(vi.panel.filter_stations, 'Tên, thể loại, ngôn ngữ, codec hoặc kbps…');
   assert.equal(en.search.results_title, 'Search results');
   assert.equal(vi.search.results_title, 'Kết quả tìm kiếm');
   assert.equal(en.search.view_all, 'View all results');
   assert.equal(vi.search.view_all, 'Xem tất cả kết quả');
+});
+
+test('country search combines names, language, genre and verified alternative bitrates without changing queue entries', async () => {
+  const { stationFilterTerms } = await import('../utils/station-filter-terms.mjs');
+  const { filterAndSortStations } = await import('../utils/station-search.mjs');
+  const catalog = JSON.parse(await read('public/radio/north-america/united-states.json'));
+  const list = Object.entries(catalog).map(([id, meta]) => Object.freeze({ id, title: meta.title }));
+  const terms = id => stationFilterTerms(catalog[id]);
+  const find = query => filterAndSortStations(list, query, 'default', terms);
+  const botflix = list.find(entry => entry.id === 'botflix-radioo');
+  assert.deepEqual(find('botflix English electronic AAC 64 kbps'), [botflix]);
+  assert.deepEqual(find('botflix 192kbps'), [botflix]);
+  assert.deepEqual(find('botflix 92kbps'), []);
+  assert.deepEqual(find('streamer.radio.co'), []);
+  assert.deepEqual(filterAndSortStations(list, '', 'default', () => assert.fail('eager filter')), list);
+  assert.equal(stationFilterTerms({
+    stream: 'https://example.com/secret', bitrate: 64, codec: 'AAC',
+    streams: [null, { technical: { codec: 'MP3', bitrateKbps: 128 } }],
+  }), '');
 });
