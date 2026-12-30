@@ -31,7 +31,20 @@ test('catalog artwork excludes known generic logos and hotlink error images', ()
       const data = readFileSync(new URL(station.features.slice(1), root));
       assert.ok(!placeholders.has(digest(data)), key);
       if (station.features.endsWith('-monogram.svg')) {
-        assert.match(data.toString(), /<text [^>]+>[\p{L}\d+]{1,4}<\/text>/u, key);
+        const svg = data.toString();
+        const embedded = svg.match(/xlink:href="data:image\/png;base64,([A-Za-z0-9+/=]+)"/);
+        const result = classifyStationArtwork(station.features);
+        if (embedded) {
+          const png = Buffer.from(embedded[1], 'base64');
+          assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a', key);
+          assert.ok(!placeholders.has(digest(png)), key);
+          assert.match(svg, /<metadata id="artwork_source_url">https:\/\//, key);
+          assert.equal(result.status, 'local', key);
+          assert.equal(result.needs_reprocess, false, key);
+          continue;
+        }
+        assert.equal(result.needs_reprocess, true, key);
+        assert.match(svg, /<text [^>]+>[\p{L}\d+]{1,4}<\/text>/u, key);
         assert.ok(!station.artwork_source_url, key);
       }
     }
