@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
+import { createPlaybackStation } from '../utils/playback-station.mjs';
+import { rankPlaybackSourcesByQuality, extractVerifiedBitrates } from '../utils/station-quality.mjs';
 
 const readJson = path => JSON.parse(
   readFileSync(new URL('../' + path, import.meta.url), 'utf8'),
@@ -31,7 +33,7 @@ test('all seven locales name the United States', () => {
 });
 
 test('United States catalog seeds verified stations including La Pegadera Digital', () => {
-  assert.equal(Object.keys(catalog).length, 18);
+  assert.equal(Object.keys(catalog).length, 19);
   for (const slug of ['npr-24-hour', 'kexp', 'kcrw-89-9-fm', 'jazz24', 'wqxr', 'la-pegadera-digital']) {
     assert.ok(catalog[slug], slug + ' must be listed');
   }
@@ -51,4 +53,22 @@ test('every United States station has an HTTPS stream and local PNG artwork', ()
     assert.deepEqual([...logo.subarray(0, 4)], [0x89, 0x50, 0x4e, 0x47], slug);
     assert.ok(logo.length > 512, slug + ' artwork should not be an empty placeholder');
   }
+});
+
+test('Botflix Radioo keeps both direct AAC streams when switching quality', () => {
+  const id = 'botflix-radioo';
+  const meta = catalog[id];
+  assert.equal(meta.title, 'Botflix Radioo');
+  assert.equal(meta.url, 'https://botflixradioo.com/');
+  const { sources } = createPlaybackStation({
+    area: 'north-america', country: 'united-states', id, meta,
+  });
+  assert.deepEqual(extractVerifiedBitrates(sources), [64, 192]);
+  assert.ok(sources.every(s => s.type === 'audio/aac' && !s.proxied));
+  const primary = 'https://streamer.radio.co/s9a23f1380/listen';
+  const low = 'https://streamer.radio.co/s9a23f1380/low';
+  const order = mode => rankPlaybackSourcesByQuality(sources, mode).map(s => s.src);
+  assert.deepEqual(order('auto'), [primary, low]);
+  assert.deepEqual(order('data-saver'), [low, primary]);
+  assert.deepEqual(order('highest'), [primary, low]);
 });

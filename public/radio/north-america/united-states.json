@@ -226,5 +226,40 @@
     "cros": false,
     "stream": "https://s4.radio.co/s1d29c8a13/low",
     "features": "/img/north-america/united-states/la-pegadera-digital.png"
+  },
+  "botflix-radioo": {
+    "title": "Botflix Radioo",
+    "description": "Botflix Records broadcasts original synth-pop, electronica and glitch rock around the clock from Los Angeles, California.",
+    "type": "audio/aac",
+    "url": "https://botflixradioo.com/",
+    "category": "Electronic music",
+    "language": "English",
+    "cros": false,
+    "stream": "https://streamer.radio.co/s9a23f1380/listen",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 192,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T03:53:45Z"
+    },
+    "streams": [
+      {
+        "url": "https://streamer.radio.co/s9a23f1380/low",
+        "type": "audio/aac",
+        "source": "alternative",
+        "technical": {
+          "format": "AAC",
+          "codec": "AAC",
+          "bitrateKbps": 64,
+          "sampleRateHz": 44100,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-30T03:53:44Z"
+        }
+      }
+    ],
+    "features": "/img/north-america/united-states/botflix-radioo.png",
+    "source": "https://github.com/ePlus-DEV/radio.eplus.dev/issues/582"
   }
 }
