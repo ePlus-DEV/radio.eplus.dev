@@ -6,7 +6,8 @@
     "url": "https://bg-radio.org",
     "cros": true,
     "stream": "http://g5.turbohost.eu:8004/stream96",
-    "features": "/img/europe/bulgaria/96-monogram.svg",
+    "features": "/img/europe/bulgaria/96.png",
+    "artwork_source_url": "https://cdn.instant.audio/images/logos/bg-radio-org/zega.png",
     "source": "radio-browser:c8b4f6dd-161f-49cf-ba07-26453bbf671f"
   },
   "999": {
@@ -635,7 +636,8 @@
     "url": "https://bg-radio.org",
     "cros": false,
     "stream": "https://s8.yesstreaming.net:17051/autodj",
-    "features": "/img/europe/bulgaria/radio-jugomania-monogram.svg",
+    "features": "/img/europe/bulgaria/radio-jugomania.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/6/127966.v1.png",
     "source": "radio-browser:345d48b7-bfe4-4e33-afeb-b5ab1d07aa96"
   },
   "lele-male-instant-audio": {

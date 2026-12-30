@@ -558,8 +558,8 @@
     "url": "https://www.yammat.fm/",
     "cros": false,
     "stream": "https://stream.yammat.fm/radio/8000/yammat.mp3",
-    "features": "/img/europe/croatia/yammat-fm-logo.webp",
-    "artwork_source_url": "https://yammat.fm/wp-content/uploads/2025/07/favicon.png",
+    "features": "/img/europe/croatia/yammat-fm.png",
+    "artwork_source_url": "https://www.yammat.fm/wp-content/uploads/2025/07/Logo_Mobile3.png",
     "source": "radio-browser:ac78d4f5-ac2b-4d9e-8f33-2187a41fb539"
   },
   "hrt-hr-2-drugi-program": {
@@ -588,7 +588,8 @@
     "url": "http://www.prvi.hr/enter",
     "cros": true,
     "stream": "http://live.enterzagreb.hr:8023/",
-    "features": "/img/europe/croatia/enter-zagreb-monogram.svg",
+    "features": "/img/europe/croatia/enter-zagreb.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/1/24781.v14.png",
     "source": "radio-browser:961bc258-0601-11e8-ae97-52543be04c81"
   },
   "radio-kaj": {
@@ -713,7 +714,8 @@
     "url": "https://www.naxi.rs/house",
     "cros": true,
     "stream": "http://naxidigital-house128.streaming.rs:8000/",
-    "features": "/img/europe/serbia/naxi.png",
+    "features": "/img/europe/croatia/naxi-house.png",
+    "artwork_source_url": "https://naxi.rs/filemanager/digital/Digatal%20male%20slike/house-mala.png",
     "source": "radio-browser:fb766cf5-cabe-4247-917b-b438f4c1b38a"
   },
   "radio-101": {
@@ -796,7 +798,8 @@
     "url": "https://radios.hr",
     "cros": true,
     "stream": "http://stream.zeno.fm/8d2pyzm5wp8uv",
-    "features": "/img/europe/croatia/radio-techno-dance-kneginec-monogram.svg",
+    "features": "/img/europe/croatia/radio-techno-dance-kneginec.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/6/101036.v11.png",
     "source": "radio-browser:55e5a025-8c6e-41ba-9397-b564f71f1b4b"
   },
   "novi-radio-zadar": {
@@ -825,7 +828,8 @@
     "url": "http://www.zagorski-radio.hr/",
     "cros": false,
     "stream": "https://s8.iqstreaming.com:2020/stream/zagorski/stream",
-    "features": "/img/europe/croatia/zagorski-radio-monogram.svg",
+    "features": "/img/europe/croatia/zagorski-radio.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/logo/6/111246.png",
     "source": "radio-browser:6e5f90fa-a898-4f20-8f97-74843e988e33"
   },
   "online-radio-kneginec": {
@@ -874,7 +878,8 @@
     "url": "http://www.radioslavonija.hr/trenutno-svira/Livestream2017.php",
     "cros": true,
     "stream": "http://s8.iqstreaming.com:8026/stream",
-    "features": "/img/europe/croatia/radio-slavonija-monogram.svg",
+    "features": "/img/europe/croatia/radio-slavonija.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/5/24605.v4.png",
     "source": "radio-browser:08edf6a5-e15a-11e8-a9cc-52543be04c81"
   },
   "hrt-radio-pula": {
@@ -1016,7 +1021,8 @@
     "url": "https://ultrasplit.hr/",
     "cros": true,
     "stream": "http://c5.hostingcentar.com:8061/;stream/1",
-    "features": "/img/europe/croatia/ultra-split-monogram.svg",
+    "features": "/img/europe/croatia/ultra-split.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/6/24896.v6.png",
     "source": "radio-browser:c3c19c7c-1377-4045-91b5-13c6fc3fc5c7"
   },
   "radio-zlatar": {
@@ -1025,7 +1031,8 @@
     "url": "https://www.radio-zlatar.hr/",
     "cros": true,
     "stream": "http://144.76.172.23:7059/",
-    "features": "/img/europe/croatia/radio-zlatar-monogram.svg",
+    "features": "/img/europe/croatia/radio-zlatar.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/9/47409.v3.png",
     "source": "radio-browser:96236b8d-0601-11e8-ae97-52543be04c81"
   },
   "otvoreni-radio-chill": {
@@ -1228,7 +1235,8 @@
     "url": "https://klfm.org/",
     "cros": false,
     "stream": "https://klfmorgborg.radioca.st/stream?type=http&nocache=1089",
-    "features": "/img/europe/croatia/klfm-org-monogram.svg",
+    "features": "/img/europe/croatia/klfm-org.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/8/24088.v5.png",
     "source": "radio-browser:72b0ac2f-7ca0-4499-9935-42f8e9a9e699"
   },
   "radio-rojc": {
@@ -1257,7 +1265,8 @@
     "url": "http://ultrafm.hr/",
     "cros": true,
     "stream": "http://c5.hostingcentar.com:8061/stream",
-    "features": "/img/europe/croatia/ultra-split-72c20df5-monogram.svg",
+    "features": "/img/europe/croatia/ultra-split-72c20df5.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/6/24896.v6.png",
     "source": "radio-browser:72c20df5-257c-11e9-a80b-52543be04c81"
   },
   "cmc-festival": {

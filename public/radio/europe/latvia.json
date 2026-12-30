@@ -180,8 +180,8 @@
     "url": "http://www.radioswhplus.lv/",
     "cros": true,
     "stream": "http://80.232.162.149:8000/plus96mp3",
-    "features": "/img/europe/latvia/radio-swh-962ccb33-logo.webp",
-    "artwork_source_url": "https://play.radioswh.lv/imgs/radio-logo/logo-2.png",
+    "features": "/img/europe/latvia/radio-swh-962ccb33.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/4/29504.v7.png",
     "source": "radio-browser:962ccb33-0601-11e8-ae97-52543be04c81"
   },
   "top-radio": {
@@ -221,7 +221,8 @@
     "url": "http://starfm.skaties.lv/",
     "cros": true,
     "stream": "http://starfm.live.advailo.com/audio/mp3/icecast.audio",
-    "features": "/img/europe/latvia/star-fm-monogram.svg",
+    "features": "/img/europe/latvia/star-fm.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/4/141404.v3.png",
     "source": "radio-browser:96182ce2-0601-11e8-ae97-52543be04c81"
   },
   "lrmarockradio": {
@@ -312,7 +313,8 @@
     "url": "http://www.radiolg.lv/",
     "cros": true,
     "stream": "http://www.radiolg.lv:8000/128_aac",
-    "features": "/img/europe/latvia/latgales-radio-monogram.svg",
+    "features": "/img/europe/latvia/latgales-radio.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/5/29525.v4.png",
     "source": "radio-browser:962cf13d-0601-11e8-ae97-52543be04c81"
   },
   "nordic-chillout-radio": {
@@ -362,7 +364,8 @@
     "url": "http://www.naba.lv/",
     "cros": false,
     "stream": "https://muste.latvijasradio.lv/shoutcast/mp4:naba.stream/playlist.m3u8",
-    "features": "/img/europe/latvia/radio-naba-monogram.svg",
+    "features": "/img/europe/latvia/radio-naba.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/7/29417.v4.png",
     "source": "radio-browser:9609d503-0601-11e8-ae97-52543be04c81",
     "streams": [
       {
@@ -427,7 +430,8 @@
     "url": "https://live.relaxfm.lv/",
     "cros": false,
     "stream": "https://live.relaxfm.lv/02",
-    "features": "/img/europe/latvia/relax-monogram.svg",
+    "features": "/img/europe/latvia/relax.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/0/29430.v9.png",
     "source": "radio-browser:bde3792c-747b-4e43-b1a2-2f0d08774395"
   },
   "radio-maria-latvia": {
@@ -446,8 +450,8 @@
     "url": "https://www.radioswhplus.lv/",
     "cros": false,
     "stream": "https://live.radioswh.lv:8443/plusmp3",
-    "features": "/img/europe/latvia/radio-swh-962ccb33-logo.webp",
-    "artwork_source_url": "https://play.radioswh.lv/imgs/radio-logo/logo-2.png",
+    "features": "/img/europe/latvia/radio-swh-8db82b5b.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/4/29504.v7.png",
     "source": "radio-browser:8db82b5b-4b50-4c65-9f22-6489b8068700"
   },
   "latvijas-radio-5": {
@@ -456,7 +460,8 @@
     "url": "https://pieci.lv//lv/lr5/",
     "cros": false,
     "stream": "https://muste.latvijasradio.lv/pieci/smil:k2.smil/playlist.m3u8",
-    "features": "/img/europe/latvia/latvijas-radio-5-monogram.svg",
+    "features": "/img/europe/latvia/latvijas-radio-5.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/5/29415.v5.png",
     "source": "radio-browser:2d916da8-1d21-44a8-b1cb-2457216714ad",
     "streams": [
       {
@@ -679,7 +684,8 @@
     "url": "https://topradio.tv3.lv/",
     "cros": false,
     "stream": "https://live.advailo.com/topradio/live/playlist.m3u8",
-    "features": "/img/europe/latvia/top-radio-lv-monogram.svg",
+    "features": "/img/europe/latvia/top-radio-lv.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/6/29426.v8.png",
     "source": "radio-browser:ada2c0a7-08b9-48dc-a6b7-d85d701a159e"
   },
   "ehr-dance": {
@@ -758,7 +764,8 @@
     "url": "https://jainaro.wixsite.com/jainaro",
     "cros": false,
     "stream": "https://c28.radioboss.fm:18234/stream",
-    "features": "/img/europe/latvia/your-city-padio-monogram.svg",
+    "features": "/img/europe/latvia/your-city-padio.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/7/100047.v5.png",
     "source": "radio-browser:1ffa1528-eea5-4b32-81c7-8098970678b5"
   },
   "tirkultura": {

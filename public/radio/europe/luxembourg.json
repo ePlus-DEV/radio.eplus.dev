@@ -437,7 +437,8 @@
     "url": "https://groovetime.lu/",
     "cros": true,
     "stream": "http://kotdt.com:8000/groovetime",
-    "features": "/img/europe/luxembourg/groovetime-monogram.svg",
+    "features": "/img/europe/luxembourg/groovetime.png",
+    "artwork_source_url": "https://groovetime.lu/",
     "source": "radio-browser:98cbddf8-51df-4bb4-8375-200c4eea618b"
   },
   "rtl-gold-82504e4e": {
@@ -493,7 +494,8 @@
     "url": "https://radio.radijacija.eu/",
     "cros": false,
     "stream": "https://a12.asurahosting.com/listen/radio_radijacija/radio.mp3",
-    "features": "/img/europe/luxembourg/radio-radijacija-monogram.svg",
+    "features": "/img/europe/luxembourg/radio-radijacija.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/9/155369.v2.png",
     "source": "radio-browser:67aedccf-ed18-47d9-8ad6-aa1098a3227a"
   },
   "rtl-today": {

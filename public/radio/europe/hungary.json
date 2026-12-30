@@ -723,8 +723,8 @@
     "url": "https://www.bdpstrock.hu/",
     "cros": true,
     "stream": "http://s2.audiostream.hu:8091/bdpstrock_FLAC",
-    "features": "/img/europe/hungary/bdpst-rock-radio-hi-fi-lossless-flac-logo.webp",
-    "artwork_source_url": "https://www.bdpstrock.hu/logo192.png",
+    "features": "/img/europe/hungary/bdpst-rock-radio-hi-fi-lossless-flac.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/6/81686.v15.png",
     "source": "radio-browser:54340297-7ceb-4ac0-80db-79bf534303ff"
   },
   "power-fm-rock-fm": {
@@ -813,7 +813,8 @@
     "url": "http://rockerradio.online/",
     "cros": true,
     "stream": "http://rockerradio.online/live.mp3",
-    "features": "/img/europe/hungary/rocker-radio-monogram.svg",
+    "features": "/img/europe/hungary/rocker-radio.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/7/76567.v9.png",
     "source": "radio-browser:4512f735-bea8-11e9-8502-52543be04c81"
   },
   "sunshine-fm-instant-audio": {
@@ -872,8 +873,8 @@
     "url": "https://bdpstrock.hu/",
     "cros": true,
     "stream": "http://s2.audiostream.hu/bdpstrock_320k",
-    "features": "/img/europe/hungary/bdpst-rock-radio-hi-fi-lossless-flac-logo.webp",
-    "artwork_source_url": "https://www.bdpstrock.hu/logo192.png",
+    "features": "/img/europe/hungary/bdpst-rock-320-kbit-s.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/6/81686.v15.png",
     "source": "radio-browser:83eb8d1e-beed-4802-8f5b-63575203f206"
   },
   "tilos-radio-fm-90-3": {
@@ -924,7 +925,8 @@
     "url": "https://radiohallgatas.hu",
     "cros": true,
     "stream": "http://discodiamond.radioca.st/stream",
-    "features": "/img/europe/hungary/disco-diamond-2-monogram.svg",
+    "features": "/img/europe/hungary/disco-diamond-2.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/1/92361.v12.png",
     "source": "radio-browser:f2a846a8-f211-498b-a59e-dd2445e25fb7"
   },
   "coolfm-filmzenek": {
@@ -1095,7 +1097,8 @@
     "url": "https://radiodikh.hu/",
     "cros": true,
     "stream": "http://icast.connectmedia.hu/6121/live.mp3",
-    "features": "/img/europe/hungary/radio-dikh-monogram.svg",
+    "features": "/img/europe/hungary/radio-dikh.png",
+    "artwork_source_url": "https://dikhmedia.hu/wp-content/themes/dikh/img/radio-dikh-logo-white.svg",
     "source": "radio-browser:830e106c-00a4-4bcc-a2a2-eb5e92c81011"
   },
   "danubius-957c4b96": {
@@ -1264,8 +1267,8 @@
     "url": "https://bestfmnyiregyhaza.hu/",
     "cros": false,
     "stream": "https://icast.connectmedia.hu/5115/live.mp3",
-    "features": "/img/europe/hungary/best-fm-nyiregyhaza-logo.webp",
-    "artwork_source_url": "https://bestfmnyiregyhaza.hu/images/radio.jpg",
+    "features": "/img/europe/hungary/best-fm-nyiregyhaza.png",
+    "artwork_source_url": "https://bestfmnyiregyhaza.hu/images/logo-white2.png",
     "source": "radio-browser:3c94be67-ad12-49d3-900a-59d06c9420e2"
   },
   "nota-fm-128k-mp3": {
@@ -1275,7 +1278,8 @@
     "url": "http://notafm.hu/",
     "cros": true,
     "stream": "http://live.notafm.hu:8000/notafm.mp3",
-    "features": "/img/europe/hungary/nota-fm-128k-mp3-monogram.svg",
+    "features": "/img/europe/hungary/nota-fm-128k-mp3.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/4/48264.v14.png",
     "source": "radio-browser:48812636-b158-49ea-9df4-f6f58b466658"
   },
   "radio-inside": {

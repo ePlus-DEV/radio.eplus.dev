@@ -69,6 +69,7 @@
     "cros": false,
     "stream": "https://stream.wbez.org/wbez64-web.aac",
     "features": "/img/north-america/united-states/wbez-91-5-fm.png",
+    "artwork_source_url": "https://cst.brightspotcdn.com/dims4/default/63beed1/2147483647/strip/true/crop/1000x571+0+215/resize/1461x834!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0f%2F70%2F2165bc80444cbbcb1407b2878fba%2Fwbez-square.png",
     "source": "radio-browser:55022ba0-465f-47d8-91bc-709b208afa0c",
     "technical": {
       "format": "AAC",
@@ -169,6 +170,7 @@
     "cros": false,
     "stream": "https://current.stream.publicradio.org/current.mp3",
     "features": "/img/north-america/united-states/the-current.png",
+    "artwork_source_url": "https://www.thecurrent.org/images/the-current-default-social-image.png",
     "source": "radio-browser:9a7a93aa-244a-4a94-8676-c43fc38d0be7",
     "technical": {
       "format": "MP3",
@@ -221,6 +223,7 @@
     "cros": false,
     "stream": "https://wwoz-sc.streamguys1.com/wwoz-hi.mp3",
     "features": "/img/north-america/united-states/wwoz-90-7-fm.png",
+    "artwork_source_url": "https://www.wwoz.org/sites/all/themes/custom/wwozui/images/wwoz-fb-logo.png",
     "source": "radio-browser:9ceb61e8-5101-11e9-a4d7-52543be04c81",
     "technical": {
       "format": "MP3",

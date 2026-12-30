@@ -842,7 +842,8 @@
     "url": "http://www.radiozodiac.com/",
     "cros": true,
     "stream": "http://www.radioking.com/play/radio-zodiac-ireland",
-    "features": "/img/europe/ireland/radio-zodiac-ireland-monogram.svg",
+    "features": "/img/europe/ireland/radio-zodiac-ireland.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/logo/5/145065.png",
     "source": "radio-browser:92d157ae-2a18-11e8-91bf-52543be04c81"
   },
   "radio-maria-ireland": {
@@ -852,7 +853,8 @@
     "url": "http://www.radiomaria.ie/",
     "cros": true,
     "stream": "http://dreamsiteradiocp2.com:8014/live",
-    "features": "/img/europe/ireland/radio-maria-ireland-monogram.svg",
+    "features": "/img/europe/ireland/radio-maria-ireland.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/1/98251.v4.png",
     "source": "radio-browser:9615f63a-0601-11e8-ae97-52543be04c81"
   },
   "easy-radio-ireland-easy-mix": {
@@ -862,7 +864,8 @@
     "url": "https://easy.radio/station/47/665",
     "cros": false,
     "stream": "https://streaming.exclusive.radio/uber/easymix/icecast.audio",
-    "features": "/img/europe/ireland/easy-radio-ireland-easy-mix-monogram.svg",
+    "features": "/img/europe/ireland/easy-radio-ireland-easy-mix.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/0/119750.v16.png",
     "source": "radio-browser:aae9455c-4af5-43c5-9d6d-bfbf7ec50c86"
   },
   "christmas-fm-instant-audio": {
@@ -1019,7 +1022,8 @@
     "url": "http://dhr.com/",
     "cros": true,
     "stream": "http://ec1.everestcast.host:1490/stream?xi1amefeqvksbquhue3jidp6boikushz",
-    "features": "/img/europe/ireland/deephouse-radio-monogram.svg",
+    "features": "/img/europe/ireland/deephouse-radio.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/6/7516.v9.png",
     "source": "radio-browser:cfb55d7d-9576-4dc8-ac00-e8e912e10578"
   },
   "freedom-fm": {
@@ -1050,8 +1054,8 @@
     "url": "http://www.wiredfm.ie/",
     "cros": false,
     "stream": "https://s2.radio.co/sf0986595a/listen",
-    "features": "/img/europe/ireland/wired-fm-fm-99-9-limerick-ireland-logo.webp",
-    "artwork_source_url": "http://www.wiredfm.ie/images/152x152/22178200/WIRED99.9FM_Emblems_RGB_1-6yevQx9txsJeSSh0J4ZtRw-6RGGcbHoUwkI-OomWLHZfA.png",
+    "features": "/img/europe/ireland/wired-fm-fm-99-9-limerick-ireland.png",
+    "artwork_source_url": "https://www.wiredfm.ie/images/1200x630/22176604/WIRED99.9FM_Wordmark_Reversed_Stacked_RGB-BGqCW1oGc5ji94EjaAw5LA.jpg",
     "source": "radio-browser:04cf4250-cc1b-4a50-98e9-886058ab3096"
   },
   "rte-2fm": {
@@ -1225,7 +1229,8 @@
     "url": "https://www.solidgoldradioireland.com/",
     "cros": false,
     "stream": "https://az11.yesstreaming.net:8020/radio.mp3",
-    "features": "/img/europe/ireland/solid-gold-radio-ireland-monogram.svg",
+    "features": "/img/europe/ireland/solid-gold-radio-ireland.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/5/83035.v10.png",
     "source": "radio-browser:5c153996-c2f7-4bdb-a326-5b45dc7816a5"
   },
   "gem-new-wave-radio-d42c11ea": {
@@ -1284,7 +1289,8 @@
     "url": "https://www.flirtfm.ie/",
     "cros": true,
     "stream": "http://streams.radiomast.io/89e24041-fdab-4b2d-95bd-830f5bfda900",
-    "features": "/img/europe/ireland/flirt-fm-101-3-monogram.svg",
+    "features": "/img/europe/ireland/flirt-fm-101-3.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/7/7637.v8.png",
     "source": "radio-browser:a67d4b9c-fc8f-482f-adeb-3c3d0a54c5fa"
   },
   "planetradioie": {
@@ -1412,7 +1418,8 @@
     "url": "https://www.totalcountryfm.com/",
     "cros": false,
     "stream": "https://totalcountry.radioca.st/stream",
-    "features": "/img/europe/ireland/total-country-inchicore-monogram.svg",
+    "features": "/img/europe/ireland/total-country-inchicore.png",
+    "artwork_source_url": "https://d2f0ora2gkri0g.cloudfront.net/24/ce/24ce4be9-4df5-401d-b34e-b5b361ff184f.png",
     "source": "radio-browser:4eddf8c5-0fe3-4009-8d0a-830b0f153dab"
   },
   "st-itas-hospital-radio": {
@@ -1468,7 +1475,8 @@
     "url": "https://www.solidgoldradioireland.com/",
     "cros": false,
     "stream": "https://a1.asurahosting.com:10000/radio.mp3",
-    "features": "/img/europe/ireland/solid-gold-radio-ireland-b42d1cbe-monogram.svg",
+    "features": "/img/europe/ireland/solid-gold-radio-ireland-b42d1cbe.png",
+    "artwork_source_url": "https://cdn.onlineradiobox.com/img/l/5/83035.v10.png",
     "source": "radio-browser:b42d1cbe-acf8-4a1f-a077-5675daefeab2"
   },
   "xt-independent-alternate": {
