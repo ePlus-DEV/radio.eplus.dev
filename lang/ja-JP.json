@@ -221,7 +221,7 @@
     "station_count": "{count} 局",
     "search_channels": "局を検索...",
     "no_channels": "局が見つかりません",
-    "filter_stations": "局名で絞り込む…",
+    "filter_stations": "局名、ジャンル、言語、コーデック、kbps…",
     "sort_default": "デフォルト順",
     "sort_az": "名前 A–Z",
     "sort_za": "名前 Z–A",
