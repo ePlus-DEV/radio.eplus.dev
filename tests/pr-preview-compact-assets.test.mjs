@@ -29,7 +29,7 @@ test('PR Preview keeps representative pages, flags, Global/Country artwork and H
       'img/europe/flags/france.png',
     ];
     for (const path of images) await add(path);
-    const result = await compactPrPreviewAssets(root);
+    const result = await compactPrPreviewAssets(root, []);
     assert.deepEqual(result, { before: 7, after: 5, removed: 2 });
     for (const kept of [images[0], ...images.slice(3)]) {
       await access(join(root, kept));
@@ -48,4 +48,21 @@ test('production and staging generation never call preview image pruning', async
   assert.match(generator, /if \(process\.env\.ONAIR_PR_PREVIEW === 'true'\)/);
   assert.match(generator, /await compactPrPreviewAssets\('\.output\/public'\)/);
   assert.match(generator, /await compactGeneratedSitemap\(/);
+});
+
+test('preview retains newly added and reused PR artwork outside representative pages', async () => {
+  const root = await mkdtemp(join(tmpdir(), 'onair-preview-artwork-'));
+  try {
+    const dir = join(root, 'img/europe/croatia');
+    await mkdir(dir, { recursive: true });
+    for (const name of ['new.webp', 'reused.png', 'unrelated.png']) {
+      await writeFile(join(dir, name), 'image');
+    }
+    await compactPrPreviewAssets(root, ['/img/europe/croatia/new.webp', '/img/europe/croatia/reused.png']);
+    await access(join(dir, 'new.webp'));
+    await access(join(dir, 'reused.png'));
+    await assert.rejects(access(join(dir, 'unrelated.png')));
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
 });
