@@ -128,3 +128,40 @@ test('probeStreamUrl blocks private hosts, handles failed HTTP status, and parse
     checkedAt: '2026-12-18T00:00:00.000Z',
   });
 });
+
+test('Icecast measurements must agree across repeated fields and aliases', () => {
+  const headers = new Headers({
+    'content-type': 'audio/aac',
+    'ice-audio-info': 'channels=2;samplerate=44100;bitrate=192',
+    'icy-br': '192, 192',
+  });
+  const verified = parseStreamResponseHeaders(headers);
+  assert.equal(verified.bitrateKbps, 192);
+  assert.equal(verified.sampleRateHz, 44100);
+  headers.set('icy-audio-info', 'bitrate=191');
+  const conflict = parseStreamResponseHeaders(headers);
+  assert.equal(conflict.bitrateKbps, null);
+  assert.equal(conflict.sampleRateHz, 44100);
+  headers.set('icy-sr', '48000');
+  assert.equal(parseStreamResponseHeaders(headers).provenance, 'http-content-type');
+  for (const invalid of ['64, 128', '64.3', '128kbps', '0x80', '1e2']) {
+    assert.equal(parseStreamResponseHeaders({ 'icy-br': invalid }).bitrateKbps, null);
+  }
+  assert.equal(parseStreamResponseHeaders({ 'ice-audio-info': 'bitrate=64junk' }).bitrateKbps, null);
+});
+
+test('MP4 container alone does not verify AAC', () => {
+  assert.equal(parseStreamResponseHeaders({ 'content-type': 'audio/mp4' }).codec, '');
+  assert.equal(parseStreamResponseHeaders({ 'content-type': 'audio/mp4; codecs="mp4a.40.2"' }).codec, 'AAC');
+});
+
+test('successful HTTP error pages cannot supply stream verification', async () => {
+  for (const mime of ['text/html', 'application/json']) {
+    const result = await probeStreamUrl('https://radio.example.com/live', {
+      fetchImpl: async () => new Response('offline', {
+        headers: { 'content-type': mime + '; codecs="mp4a.40.2"', 'icy-br': '128' },
+      }),
+    });
+    assert.equal(result, null);
+  }
+});

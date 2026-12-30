@@ -221,7 +221,7 @@
     "station_count": "{count} stations",
     "search_channels": "Search channels...",
     "no_channels": "No channels found",
-    "filter_stations": "Filter stations by name…",
+    "filter_stations": "Name, genre, language, codec or kbps…",
     "sort_default": "Default order",
     "sort_az": "Name A–Z",
     "sort_za": "Name Z–A",

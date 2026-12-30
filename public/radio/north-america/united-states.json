@@ -9,7 +9,14 @@
     "cros": false,
     "stream": "https://npr-ice.streamguys1.com/live.mp3",
     "features": "/img/north-america/united-states/npr-24-hour.png",
-    "source": "radio-browser:7ba4c184-fc2b-11e9-bbf2-52543be04c81"
+    "source": "radio-browser:7ba4c184-fc2b-11e9-bbf2-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 96,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:18Z"
+    }
   },
   "wnyc-93-9-fm": {
     "title": "WNYC 93.9 FM",
@@ -22,7 +29,13 @@
     "cros": false,
     "stream": "https://fm939.wnyc.org/wnycfm.aac",
     "features": "/img/north-america/united-states/wnyc-93-9-fm.png",
-    "source": "radio-browser:f34ae431-42cd-4ef1-8a24-f4eca8a70cc1"
+    "source": "radio-browser:f34ae431-42cd-4ef1-8a24-f4eca8a70cc1",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "provenance": "http-content-type",
+      "checkedAt": "2026-12-30T04:42:17Z"
+    }
   },
   "kqed-88-5-fm": {
     "title": "KQED 88.5 FM",
@@ -35,7 +48,14 @@
     "cros": false,
     "stream": "https://streams.kqed.org/kqedradio",
     "features": "/img/north-america/united-states/kqed-88-5-fm.png",
-    "source": "radio-browser:1917c8c0-c1d8-4da8-b5db-971e3ac39f13"
+    "source": "radio-browser:1917c8c0-c1d8-4da8-b5db-971e3ac39f13",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 32,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:18Z"
+    }
   },
   "wbez-91-5-fm": {
     "title": "WBEZ 91.5 FM",
@@ -48,7 +68,13 @@
     "cros": false,
     "stream": "https://stream.wbez.org/wbez64-web.aac",
     "features": "/img/north-america/united-states/wbez-91-5-fm.png",
-    "source": "radio-browser:55022ba0-465f-47d8-91bc-709b208afa0c"
+    "source": "radio-browser:55022ba0-465f-47d8-91bc-709b208afa0c",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "provenance": "http-content-type",
+      "checkedAt": "2026-12-30T04:42:19Z"
+    }
   },
   "kexp": {
     "title": "KEXP",
@@ -61,7 +87,14 @@
     "cros": false,
     "stream": "https://kexp.streamguys1.com/kexp160.aac",
     "features": "/img/north-america/united-states/kexp.png",
-    "source": "radio-browser:42c0308b-908d-4243-92e5-05d658ecb781"
+    "source": "radio-browser:42c0308b-908d-4243-92e5-05d658ecb781",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 162,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:19Z"
+    }
   },
   "kcrw-89-9-fm": {
     "title": "KCRW 89.9 FM",
@@ -74,7 +107,14 @@
     "cros": false,
     "stream": "https://streams.kcrw.com/kcrw_aac",
     "features": "/img/north-america/united-states/kcrw-89-9-fm.png",
-    "source": "radio-browser:8dab6197-8529-4ae7-9fa3-01bfa4f8a25a"
+    "source": "radio-browser:8dab6197-8529-4ae7-9fa3-01bfa4f8a25a",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 256,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:19Z"
+    }
   },
   "wfuv-90-7-fm": {
     "title": "WFUV 90.7 FM",
@@ -87,7 +127,14 @@
     "cros": false,
     "stream": "https://onair.wfuv.org/onair-aacplus",
     "features": "/img/north-america/united-states/wfuv-90-7-fm.png",
-    "source": "radio-browser:dedd26db-3215-4de4-8941-64d473ebaa5e"
+    "source": "radio-browser:dedd26db-3215-4de4-8941-64d473ebaa5e",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:24Z"
+    }
   },
   "wxpn-88-5-fm": {
     "title": "WXPN 88.5 FM",
@@ -100,7 +147,14 @@
     "cros": false,
     "stream": "https://wxpnhi.xpn.org/xpnhi",
     "features": "/img/north-america/united-states/wxpn-88-5-fm.png",
-    "source": "radio-browser:960dd7a5-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:960dd7a5-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:24Z"
+    }
   },
   "the-current": {
     "title": "The Current",
@@ -113,7 +167,14 @@
     "cros": false,
     "stream": "https://current.stream.publicradio.org/current.mp3",
     "features": "/img/north-america/united-states/the-current.png",
-    "source": "radio-browser:9a7a93aa-244a-4a94-8676-c43fc38d0be7"
+    "source": "radio-browser:9a7a93aa-244a-4a94-8676-c43fc38d0be7",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:24Z"
+    }
   },
   "kutx": {
     "title": "KUTX",
@@ -126,7 +187,14 @@
     "cros": false,
     "stream": "https://streams.kut.org/4430_56",
     "features": "/img/north-america/united-states/kutx.png",
-    "source": "radio-browser:0aaee48a-975a-45f1-b500-5928d3230d34"
+    "source": "radio-browser:0aaee48a-975a-45f1-b500-5928d3230d34",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 64,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:24Z"
+    }
   },
   "jazz24": {
     "title": "Jazz24",
@@ -151,7 +219,15 @@
     "cros": false,
     "stream": "https://wwoz-sc.streamguys1.com/wwoz-hi.mp3",
     "features": "/img/north-america/united-states/wwoz-90-7-fm.png",
-    "source": "radio-browser:9ceb61e8-5101-11e9-a4d7-52543be04c81"
+    "source": "radio-browser:9ceb61e8-5101-11e9-a4d7-52543be04c81",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:24Z"
+    }
   },
   "wqxr": {
     "title": "WQXR",
@@ -164,7 +240,14 @@
     "cros": false,
     "stream": "https://stream.wqxr.org/wqxr-web",
     "features": "/img/north-america/united-states/wqxr.png",
-    "source": "radio-browser:f4b99261-de24-4719-9126-19d31c3afc68"
+    "source": "radio-browser:f4b99261-de24-4719-9126-19d31c3afc68",
+    "technical": {
+      "format": "MP3",
+      "codec": "MP3",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:28Z"
+    }
   },
   "kusc-91-5-fm": {
     "title": "KUSC 91.5 FM",
@@ -177,7 +260,14 @@
     "cros": false,
     "stream": "https://15053.live.streamtheworld.com/KUSCAAC96_SC",
     "features": "/img/north-america/united-states/kusc-91-5-fm.png",
-    "source": "radio-browser:c624a501-939a-11e9-a605-52543be04c81"
+    "source": "radio-browser:c624a501-939a-11e9-a605-52543be04c81",
+    "technical": {
+      "format": "AAC",
+      "codec": "HE-AAC",
+      "bitrateKbps": 96,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:29Z"
+    }
   },
   "classical-king-fm": {
     "title": "Classical KING FM",
@@ -190,7 +280,15 @@
     "cros": false,
     "stream": "https://classicalking.streamguys1.com/king-fm-aac-128k",
     "features": "/img/north-america/united-states/classical-king-fm.png",
-    "source": "radio-browser:a3a37dbb-823d-49da-88f9-9d22e308c0c1"
+    "source": "radio-browser:a3a37dbb-823d-49da-88f9-9d22e308c0c1",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 256,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:30Z"
+    }
   },
   "somafm-groove-salad": {
     "title": "SomaFM Groove Salad",
@@ -202,7 +300,14 @@
     "cros": false,
     "stream": "https://ice6.somafm.com/groovesalad-128-aac",
     "features": "/img/north-america/united-states/somafm-groove-salad.png",
-    "source": "radio-browser:960cf833-0601-11e8-ae97-52543be04c81"
+    "source": "radio-browser:960cf833-0601-11e8-ae97-52543be04c81",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 128,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:29Z"
+    }
   },
   "radio-paradise": {
     "title": "Radio Paradise",
@@ -214,7 +319,15 @@
     "cros": false,
     "stream": "https://stream.radioparadise.com/aac-320",
     "features": "/img/north-america/united-states/radio-paradise.png",
-    "source": "radio-browser:c4b9884e-cf60-47f2-8643-18ff26cd54fd"
+    "source": "radio-browser:c4b9884e-cf60-47f2-8643-18ff26cd54fd",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 320,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:29Z"
+    }
   },
   "la-pegadera-digital": {
     "title": "La Pegadera Digital",
@@ -225,6 +338,49 @@
     "language": "Spanish",
     "cros": false,
     "stream": "https://s4.radio.co/s1d29c8a13/low",
-    "features": "/img/north-america/united-states/la-pegadera-digital.png"
+    "features": "/img/north-america/united-states/la-pegadera-digital.png",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 64,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T04:42:30Z"
+    }
+  },
+  "botflix-radioo": {
+    "title": "Botflix Radioo",
+    "description": "Botflix Records broadcasts original synth-pop, electronica and glitch rock around the clock from Los Angeles, California.",
+    "type": "audio/aac",
+    "url": "https://botflixradioo.com/",
+    "category": "Electronic music",
+    "language": "English",
+    "cros": false,
+    "stream": "https://streamer.radio.co/s9a23f1380/listen",
+    "technical": {
+      "format": "AAC",
+      "codec": "AAC",
+      "bitrateKbps": 192,
+      "sampleRateHz": 44100,
+      "provenance": "icy-headers",
+      "checkedAt": "2026-12-30T03:53:45Z"
+    },
+    "streams": [
+      {
+        "url": "https://streamer.radio.co/s9a23f1380/low",
+        "type": "audio/aac",
+        "source": "alternative",
+        "technical": {
+          "format": "AAC",
+          "codec": "AAC",
+          "bitrateKbps": 64,
+          "sampleRateHz": 44100,
+          "provenance": "icy-headers",
+          "checkedAt": "2026-12-30T03:53:44Z"
+        }
+      }
+    ],
+    "features": "/img/north-america/united-states/botflix-radioo.png",
+    "source": "https://github.com/ePlus-DEV/radio.eplus.dev/issues/582"
   }
 }

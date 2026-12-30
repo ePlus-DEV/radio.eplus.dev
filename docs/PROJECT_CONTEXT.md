@@ -53,7 +53,8 @@ data/world.ts                        Generated world metadata
 scripts/sync-instant-audio.mjs       Radio-data sync
 docs/instant-audio-sync.md           Sync design and safety model
 tests/theme-consistency.test.mjs     Dark/light regression guard
-tests/player-hls-startup.test.mjs    HLS lifecycle regression guard
+tests/player-hls-startup.test.mjs    Player startup and readiness checks
+tests/hls-session.test.mjs           HLS lifecycle regression guard
 tests/radio-source-plan.test.mjs     Source-plan regression guard
 tests/station-route-lifecycle.test.mjs Station-router state regression guard
 tests/station-schedule.test.mjs       Schedule-provider regression guard
@@ -262,7 +263,9 @@ Fixes now considered architectural rules:
 - native HLS only as fallback;
 - no immediate `play()` directly after `attachMedia()`;
 - wait for `MANIFEST_PARSED`/readiness;
-- HLS.js handles HLS recovery;
+- Give each source one session in `utils/hls-session.mjs`. Register handlers before attachment and mark the session disposed before destroying its engine. A replaced session must ignore late events.
+- Allow one network and one media recovery per session. Keep the overall retry limit in the player. Recheck source version, pause intent, connectivity and the reconnect preference before a delayed retry.
+- Remove the native `loadedmetadata` listener on teardown even when it uses `once`. A source can be replaced before that event fires.
 - do not duplicate retry scheduling from raw media errors while hls.js owns the MediaSource;
 - current startup probe window is 10 seconds;
 - no automatically generated generic-proxy variant for HLS manifests;

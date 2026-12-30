@@ -10,6 +10,7 @@ import {
   hasVerifiedQualityOptions,
   rankPlaybackSourcesByQuality,
   selectHlsAdaptivePlan,
+  applyHlsQuality,
 } from '../utils/station-quality.mjs';
 import {
   DEFAULT_LISTENER_PREFERENCES,
@@ -125,7 +126,7 @@ test('Settings, Player, NowPlaying, and all 7 locales integrate stream quality c
   assert.match(settings, /preferences\.setStreamQuality/);
   assert.match(player, /hasVerifiedQualityOptions/);
   assert.match(player, /rankPlaybackSourcesByQuality/);
-  assert.match(player, /selectHlsAdaptivePlan/);
+  assert.match(player, /watch\(\(\) => preferences.streamQuality, mode => applyHlsQuality/);
   assert.match(player, /v-if="hasQualityControl"/);
   assert.match(nowPlaying, /v-if="qualityItems\?\.length"/);
 
@@ -145,4 +146,25 @@ test('Settings, Player, NowPlaying, and all 7 locales integrate stream quality c
       assert.ok(typeof lang.listener_settings?.[key] === 'string' && lang.listener_settings[key].trim(), `${locale}: ${key}`);
     }
   }
+});
+
+test('live HLS changes quality on one instance and restores adaptive mode even with no buffered next level', () => {
+  const changes = [];
+  const hls = {
+    levels: [{ bitrate: 64000 }, { bitrate: 192000 }],
+    manualLevel: -1,
+    autoLevelCapping: -1,
+    get nextLevel() { return -1; },
+    set nextLevel(level) { this.manualLevel = level; changes.push(level); },
+  };
+  applyHlsQuality(hls, 'data-saver');
+  assert.equal(hls.autoLevelCapping, 0);
+  applyHlsQuality(hls, 'highest');
+  assert.equal(hls.autoLevelCapping, -1);
+  applyHlsQuality(hls, 'auto');
+  applyHlsQuality(hls, 'auto');
+  hls.levels.pop();
+  applyHlsQuality(hls, 'data-saver');
+  applyHlsQuality(null, 'highest');
+  assert.deepEqual(changes, [0, 1, -1]);
 });
